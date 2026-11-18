@@ -1,8 +1,8 @@
 #!/bin/bash
-# Stop all YJWQ server processes gracefully (per 使用说明: shut down before killing
-# so data flushes to MySQL)
-cd "$(dirname "$0")"
-for f in pid/*.pid; do
+# Stop all YJWQ server processes gracefully (shut down before killing so data
+# flushes to MySQL)
+BASE="$(cd "$(dirname "$0")" && pwd)"
+for f in "$BASE"/pid/*.pid; do
 	[ -f "$f" ] || continue
 	p=$(cat "$f")
 	name=$(basename "$f" .pid)
@@ -14,10 +14,10 @@ for f in pid/*.pid; do
 	fi
 done
 sleep 5
-for f in pid/*.pid; do
+for f in "$BASE"/pid/*.pid; do
 	[ -f "$f" ] || continue
 	p=$(cat "$f")
 	kill -0 "$p" 2>/dev/null && { echo "force-killing $p"; kill -9 "$p"; }
 done
-rm -f pid/*.pid status/*.start 2>/dev/null
+rm -f "$BASE"/pid/*.pid "$BASE"/status/*.start 2>/dev/null
 echo "all stopped"

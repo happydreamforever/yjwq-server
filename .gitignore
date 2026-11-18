@@ -10,3 +10,13 @@ server_release/
 
 # OS junk
 .DS_Store
+
+# runtime working area (built binaries + symlinks, not source)
+runtime/server/
+runtime/lib/
+status/
+pid/
+pidbackup/
+runlog/
+errlog/
+runtime/config/

@@ -1,0 +1,21 @@
+<GS>
+    <NetworkModule>
+        <JobQueueLength>102400</JobQueueLength>
+        <MaxPackageSize>1048576</MaxPackageSize>
+    </NetworkModule>
+    <InternalNetwork>
+        <JobQueueLength>102400</JobQueueLength>
+        <MaxPackageSize>1048576</MaxPackageSize>
+    </InternalNetwork>
+    <ClockModule>
+        <FPS>3</FPS>
+    </ClockModule>
+    <LogModule>
+        <LogLevel>4</LogLevel>
+        <LogTarget>1</LogTarget>
+    </LogModule>
+    <RMIModule>
+        <WriteLog>1</WriteLog>
+        <EraseTimeoutInterval>2000</EraseTimeoutInterval>
+    </RMIModule>
+</GS>
