@@ -1,0 +1,5 @@
+ALTER TABLE `role_attr_detail2`
+	CHANGE COLUMN `convert_record_data` `convert_record_data` VARBINARY(2048) NOT NULL DEFAULT '' AFTER `challenge_fb_data`;
+
+ALTER TABLE `accountgold`
+	ADD COLUMN `role_id` INT(11) NOT NULL DEFAULT '0' AFTER `plat_user_name`;

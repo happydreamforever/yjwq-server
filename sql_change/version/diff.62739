@@ -1,0 +1,4 @@
+#2017-12-22
+#增加零元礼包字段
+ALTER TABLE `role_attr_detail3`
+	ADD COLUMN `zero_gift_data` VARBINARY(256) NOT NULL AFTER `shenge_system_data`;

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+	<CrossServerAddr>
+		<Ip>127.0.0.1</Ip>						<!-- cross ip -->
+		<Port>10777</Port>						<!-- cross 端口 -->
+	</CrossServerAddr>
+	
+	<!-- 是否开启跨服 -->
+	<open_cross>1</open_cross>
+	
+	<!-- 是否是隐藏服 -->
+	<is_hidden_server>1</is_hidden_server>
+</config>
+

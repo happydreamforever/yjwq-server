@@ -1,0 +1,7 @@
+#2017-11-10
+#市场加阶数	
+ALTER TABLE `publicsale`
+	ADD COLUMN `order` INT(11) NOT NULL DEFAULT '0' COMMENT '装备阶数' AFTER `prof`;
+#2017-11-10
+#清空市场	
+TRUNCATE `publicsale`;

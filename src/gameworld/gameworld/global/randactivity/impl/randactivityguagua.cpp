@@ -1,0 +1,30 @@
+#include "randactivityguagua.hpp"
+#include "global/randactivity/randactivitymanager.hpp"
+
+RandActivityGuaGua::RandActivityGuaGua(RandActivityManager *rand_activity_manager)
+: RandActivity(rand_activity_manager, RAND_ACTIVITY_TYPE_GUAGUA)
+{
+
+}
+
+RandActivityGuaGua::~RandActivityGuaGua()
+{
+
+}
+
+void RandActivityGuaGua::Init(const RandActivityData &data)
+{
+	UNSTD_STATIC_CHECK(sizeof(ActivityData) < RandActivityData::DATA_LENGTH);
+
+	RandActivity::Init(data);
+	m_activity_data = *(ActivityData *)data.data;
+}
+
+void RandActivityGuaGua::GetInitParam(RandActivityData *data)
+{
+	UNSTD_STATIC_CHECK(sizeof(ActivityData) < RandActivityData::DATA_LENGTH);
+
+	RandActivity::GetInitParam(data);
+	*(ActivityData *)data->data = m_activity_data;
+}
+

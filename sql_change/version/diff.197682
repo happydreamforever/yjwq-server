@@ -1,0 +1,27 @@
+ALTER TABLE `worldstatus2` ADD COLUMN `cross_rand_activity_cloud_purchase_data`  varbinary(30720) NOT NULL DEFAULT '' AFTER `wedding_data`;
+ALTER TABLE `role_attr_detail6` MODIFY COLUMN `role_cross_rand_activity_data`  varbinary(1024) NOT NULL  DEFAULT '' AFTER `huguozhili`;
+ALTER TABLE `mail` MODIFY COLUMN `virtual_item_data`  varbinary(256) NOT NULL DEFAULT '' AFTER `item_param3`;
+ALTER TABLE `systemmail` MODIFY COLUMN `virtual_item_data`  varbinary(256) NOT NULL DEFAULT '' AFTER `item_param3`;
+
+CREATE TABLE `role_attr_detail7`  (
+  `role_attr_detail7_id` int(11) NOT NULL AUTO_INCREMENT,
+  `role_id` int(11) NOT NULL,
+  `mask_data` varbinary(512) NOT NULL DEFAULT '',
+  `xianbao_data` varbinary(512) NOT NULL DEFAULT '',
+  `lingzhu_data` varbinary(512) NOT NULL DEFAULT '',
+  `tianshenhuti_data` varbinary(512) NOT NULL DEFAULT '',
+  PRIMARY KEY (`role_attr_detail7_id`) USING BTREE,
+  KEY `role_id_idx`(`role_id`) USING BTREE
+) ENGINE = InnoDB CHARACTER SET = utf8 COLLATE = utf8_general_ci ROW_FORMAT = Compact;
+
+insert into role_attr_detail7(role_attr_detail7_id, role_id) select role_attr_detail6_id, role_id from role_attr_detail6 where role_id != 0;
+
+ALTER TABLE `worldstatus` MODIFY COLUMN `common_data` varbinary(5120) NOT NULL DEFAULT '' AFTER `xianmengzhan_mengzhu_id`;
+
+ALTER TABLE `worldstatus2` ADD COLUMN `drop_log_list_data` varbinary(5120) NOT NULL AFTER `cross_rand_activity_cloud_purchase_data`;
+
+ALTER TABLE `worldstatus2` MODIFY COLUMN `drop_log_list_data` varbinary(8192) NOT NULL AFTER `cross_rand_activity_cloud_purchase_data`;
+UPDATE worldstatus2 SET drop_log_list_data = '';
+
+ALTER TABLE `role_attr_detail7`
+	ADD COLUMN `cross_global_data` VARBINARY(1024) NOT NULL AFTER `tianshenhuti_data`;

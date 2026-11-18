@@ -1,0 +1,12 @@
+CREATE TABLE `role_attr_detail8` (
+`role_attr_detail8_id`  int(11) NOT NULL AUTO_INCREMENT ,
+`role_id`  int(11) NOT NULL ,
+`red_equip_collect_data`  varbinary(51200) NOT NULL ,
+PRIMARY KEY (`role_attr_detail8_id`)
+)
+ENGINE=InnoDB
+DEFAULT CHARACTER SET=utf8 COLLATE=utf8_general_ci
+ROW_FORMAT=Compact;
+INSERT into role_attr_detail8 (role_id) (select role_id from role where role_id > 0);
+
+ALTER TABLE `worldstatus2` ADD COLUMN `rand_activity_data2`  varbinary(12800) NOT NULL AFTER `drop_log_list_data`;

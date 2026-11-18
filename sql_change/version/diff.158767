@@ -1,0 +1,2 @@
+ALTER TABLE `role_attr_detail6` ADD COLUMN `card_data` varbinary(2048) NOT NULL AFTER `shengxingzhuli`;
+ALTER TABLE `personrank` ADD COLUMN `authority_type` tinyint(4) NOT NULL AFTER `flexible_ll`;

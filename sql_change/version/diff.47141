@@ -1,0 +1,4 @@
+#2017-10-25
+#增加符文系统
+ALTER TABLE `role_attr_detail4`
+	ADD COLUMN `rune_system` VARBINARY(9216) NOT NULL DEFAULT '' AFTER `gold_vip`;

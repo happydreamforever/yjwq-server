@@ -1,0 +1,24 @@
+#2017-12-2
+#神格
+ALTER TABLE `role_attr_detail3`
+ADD COLUMN `shenge_system_data` VARBINARY(4096) NOT NULL AFTER `baby_data`;
+
+#2017-12-4
+#神兵
+ALTER TABLE `role_attr_detail5`
+ADD COLUMN `shenbing` VARBINARY(128) NOT NULL AFTER `mojie`;
+
+#2017-12-13
+#星座 加长
+ALTER TABLE `role_attr_detail4`
+CHANGE COLUMN `chinese_zodiac_data` `chinese_zodiac_data` VARBINARY(8192) NOT NULL AFTER `equipment_data`;
+
+#2017-12-18
+#星座 加长
+ALTER TABLE `role_attr_detail4`
+CHANGE COLUMN `chinese_zodiac_data` `chinese_zodiac_data` VARBINARY(9216) NOT NULL AFTER `equipment_data`;
+
+#2017-12-19
+#扩展一折抢购
+ALTER TABLE `role_attr_detail3`
+CHANGE COLUMN `discount_buy_data` `discount_buy_data` VARBINARY(1536) NOT NULL DEFAULT '' AFTER `role_id`;

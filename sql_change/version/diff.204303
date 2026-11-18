@@ -1,0 +1,10 @@
+ALTER TABLE `role_attr_detail7` ADD COLUMN `lingchong_data`  varbinary(512) NOT NULL AFTER `cross_global_data`;
+ALTER TABLE `role_attr_detail7` ADD COLUMN `linggong_data`  varbinary(512) NOT NULL AFTER `lingchong_data`;
+ALTER TABLE `role_attr_detail7` ADD COLUMN `lingqi_data`  varbinary(512) NOT NULL AFTER `linggong_data`;
+
+ALTER TABLE `role_attr_detail7` ADD COLUMN `upgrade_card_buy_data` varbinary(256) NOT NULL AFTER `lingqi_data`;
+ALTER TABLE `role_attr_detail7` ADD COLUMN `dressing_room_data` VARBINARY(1024) NOT NULL AFTER `upgrade_card_buy_data`;
+ALTER TABLE `role_attr_detail7` ADD COLUMN `add_attr_item_data` VARBINARY(1024) NOT NULL AFTER `dressing_room_data`;
+ALTER TABLE `role_attr_detail7` ADD COLUMN `recent_single_chat_vip` varbinary(1024) NOT NULL AFTER `add_attr_item_data`;
+
+ALTER TABLE `role_attr_detail7` ADD COLUMN `xianzunka_data`  varbinary(128) NOT NULL AFTER `recent_single_chat_vip`;

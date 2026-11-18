@@ -1,0 +1,9 @@
+#2018-06-29
+#扩展装备数据
+ALTER TABLE `role_attr_detail4`
+	CHANGE COLUMN `equipment_data` `equipment_data` VARBINARY(512) NOT NULL AFTER `mitama_data`;
+
+#2018-06-29
+#扩展兑换记录
+ALTER TABLE `role_attr_detail2`
+	CHANGE COLUMN `convert_record_data` `convert_record_data` VARBINARY(4096) NOT NULL DEFAULT '' AFTER `challenge_fb_data`;

@@ -1,0 +1,7 @@
+ALTER TABLE `role_attr_detail6` ADD COLUMN `yaoshi_data` varbinary(512) NOT NULL AFTER `suoyaota_fb_data`;
+
+ALTER TABLE `role_attr_detail6` ADD COLUMN `toushi_data` varbinary(512) NOT NULL AFTER `yaoshi_data`;
+
+ALTER TABLE `role_attr_detail6` ADD COLUMN `qilinbi_data` varbinary(512) NOT NULL AFTER `toushi_data`;
+
+ALTER TABLE `role_attr_detail3` MODIFY COLUMN `discount_buy_data` varbinary(1700) NOT NULL DEFAULT '' AFTER `role_id`;

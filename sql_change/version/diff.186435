@@ -1,0 +1,5 @@
+ALTER TABLE `role_attr_detail6` ADD COLUMN `boss_handbook_data` varbinary(1024) NOT NULL AFTER `talent`;
+
+ALTER TABLE `role_attr_detail6` ADD COLUMN `suoyaota_fb_data` varbinary(20480) NOT NULL AFTER `boss_handbook_data`;
+
+UPDATE role_attr_detail5 SET tuitufb_data = '' where role_id > 0;

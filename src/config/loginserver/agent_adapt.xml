@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+  <agent_adapt>
+    <data>
+      <spid>alj</spid>
+      <close_new_role_h>61</close_new_role_h>
+    </data>
+  </agent_adapt>
+</config>

@@ -1,0 +1,13 @@
+ALTER TABLE `role_attr_detail5` DROP COLUMN `shizhuang_extend_param`;
+ALTER TABLE `role_attr_detail6` ADD COLUMN `shenqi_data`  varbinary(3264) NOT NULL AFTER `followboss_data`;
+ALTER TABLE `role_attr_detail6` ADD COLUMN `shizhuang_extend_data`  varbinary(1024) NULL DEFAULT '' AFTER `shenqi_data`;
+ALTER TABLE `worldstatus` MODIFY COLUMN `rand_activity_data`  varbinary(51200) NOT NULL DEFAULT '' AFTER `challenge_field_data`;
+ALTER TABLE `role_attr_detail6` ADD KEY `role_id_idx`(`role_id`) USING BTREE;
+
+ALTER TABLE `globalrole` MODIFY COLUMN `qingyuan_global_data` varbinary(2048) NOT NULL DEFAULT '' AFTER `role_fighting_data`;
+ALTER TABLE `role_attr_detail6` ADD COLUMN `greate_soldier_data` varbinary(4096) NOT NULL AFTER `shizhuang_extend_data`;
+ALTER TABLE `role_attr_detail6` ADD COLUMN `talent` varbinary(1024) NOT NULL AFTER `greate_soldier_data`;
+ALTER TABLE `worldstatus2` ADD COLUMN `wedding_data` varbinary(1024) DEFAULT NULL AFTER `cross_rand_activity_big_data`;
+
+ALTER TABLE `role_attr_detail6` MODIFY COLUMN `talent` varbinary(4096) NOT NULL AFTER `greate_soldier_data`;
+

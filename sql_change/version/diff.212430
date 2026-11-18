@@ -1,0 +1,9 @@
+ALTER TABLE `role_attr_detail5` CHANGE COLUMN `shenzhou_weapon_data` `shenzhou_weapon_data` VARBINARY(2500) NOT NULL AFTER `jingling_guanghuan`;
+ALTER TABLE `role_attr_detail8` ADD COLUMN `imp_guard_data`  varbinary(64) NOT NULL AFTER `red_equip_collect_data`;
+ALTER TABLE `role_attr_detail5` DROP COLUMN `lieming`;
+ALTER TABLE `role_attr_detail6` MODIFY COLUMN `greate_soldier_data`  varbinary(6144) NOT NULL AFTER `shizhuang_extend_data`;
+ALTER TABLE `role_attr_detail8` ADD COLUMN `new_lieming_data`  varbinary(512) NOT NULL AFTER `imp_guard_data`;
+
+ALTER TABLE `globalrole` ADD COLUMN `common_data_global_data` varbinary(1024) NOT NULL AFTER `qingyuan_global_data`;
+
+ALTER TABLE `role_attr_detail8` ADD COLUMN `special_stone_data`  varbinary(512) NOT NULL AFTER `new_lieming_data`;

@@ -1,0 +1,37 @@
+<GS>
+    <NetworkModule>
+        <JobQueueLength>102400</JobQueueLength>
+        <MaxPackageSize>1048576</MaxPackageSize>
+    </NetworkModule>
+    <InternalNetwork>
+        <JobQueueLength>102400</JobQueueLength>
+        <MaxPackageSize>1048576</MaxPackageSize>
+    </InternalNetwork>
+    <ClockModule>
+        <FPS>3</FPS>
+    </ClockModule>
+    <LogModule>
+        <LogLevel>4</LogLevel>
+        <LogTarget>1</LogTarget>
+    </LogModule>
+    <RMIModule>
+        <WriteLog>1</WriteLog>
+        <EraseTimeoutInterval>2000</EraseTimeoutInterval>
+    </RMIModule>
+    <ConfigDir>../config</ConfigDir>
+    <LoginServerModule>
+        <AllowIPPrefix>127.0.0.1</AllowIPPrefix>
+        <InnerComm>
+            <ForGameServer>
+                <Backlog>64</Backlog>
+            </ForGameServer>
+            <ForGateWay>
+                <Backlog>64</Backlog>
+            </ForGateWay>
+        </InnerComm>
+        <ForUser>
+            <Backlog>64</Backlog>
+        </ForUser>
+    </LoginServerModule>
+    <LogDir>log/</LogDir>
+</GS>

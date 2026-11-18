@@ -1,0 +1,17 @@
+#天神护体数据
+ALTER TABLE `role_attr_detail6` ADD COLUMN `huguozhili` varbinary(256) NOT NULL AFTER `card_data`;
+
+#角色跨服随机活动数据
+ALTER TABLE `role_attr_detail6` ADD COLUMN `role_cross_rand_activity_data` varbinary(64) NOT NULL AFTER `huguozhili`;
+
+#跨服随机活动全局字段
+CREATE TABLE `worldstatus2`  (
+  `idworldstatus2` bigint(20) NOT NULL AUTO_INCREMENT,
+  `FOR_INDEX` bigint(20) NOT NULL DEFAULT 0,
+  `cross_rand_activity_data` varbinary(1024) NOT NULL DEFAULT '',
+  `cross_rand_activity_big_data` varbinary(1024) NOT NULL DEFAULT '',
+  PRIMARY KEY (`idworldstatus2`) USING BTREE
+) ENGINE = InnoDB CHARACTER SET = utf8 COLLATE = utf8_general_ci ROW_FORMAT = Compact;
+
+#增加boss关注字段
+ALTER TABLE `role_attr_detail6` ADD COLUMN `followboss_data`  varbinary(2048) NULL DEFAULT NULL AFTER `role_cross_rand_activity_data`;

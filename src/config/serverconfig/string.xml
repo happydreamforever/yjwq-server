@@ -1,0 +1,1891 @@
+﻿<!--
+	传闻可视等级：{visible_level;role_level(%d)}
+				role_level->玩家能看到传闻的
+
+	角色信息：{r;rold_id(%d) role_name(%s) camp_id(%d)}
+				role_id->角色id
+				role_num->角色名
+				camp_id->阵营id
+
+	职业：{prof;%d}
+
+	角色位置信息:{point;scene_name(%s) pos_x(%d) pos_y(%d) scene_id(%d) line(%d)}
+					scene_name->场景名字
+					pos_x,pos_y->场景坐标
+					scene_id->场景id
+					line->线路（场景key）
+	物品信息：{i;item_id(%d)}
+				item_id->物品id
+
+	装备信息：{eq;equip_id(%d) param_str(%s)}
+				equip_id->物品id
+				param_str->装备参数串
+
+	装备品质：{eq_quality;quality(%d)}
+				quality->品质 1:普通品质，2：卓越品质，3：完美品质
+
+	神铸等级：{eq_shenzhu;level(%d)}
+				level-> 神铸等级
+
+	坐骑信息：{mount; grade(%d)}
+				mount_id->坐骑id
+			  {mountfly; grade(%d)}
+				mount_fly_id->坐骑id
+
+	骑兵信息: {qibing; grade(%d)}
+
+	羽翼信息:{wing;jinhua(%d)}
+	光环信息:{halo;jinhua(%d)}
+	神弓信息:{shengong;jinhua(%d)}
+	神翼信息:{shenyi;jinhua(%d)}
+	战斗坐骑信息:{fightmount;jinhua(%d)}
+	足迹信息:{footprint;jinhua(%d)}
+	披风信息{cloak;jinghua(%d)}
+
+	腰饰信息：{yaoshi; grade(%d)}
+	头饰信息：{toushi; grade(%d)}
+	麒麟臂信息：{qilinbi; grade(%d)}
+
+	面具信息：{mask; grade(%d)}
+	仙宝信息：{xianbao; grade(%d)}
+	灵珠信息：{lingzhu; grade(%d)}
+
+	角色等级:{role_level;level(%d)}
+
+	魔戒信息:{mojie;mojie_type(%d) mojie_level(%d)}
+			mojie_type->魔戒类型
+			mojie_level->魔戒等级
+
+	羽翼名称:{wing_name;jinhua(%d) prof(%d)}
+	法阵名称:{fazhen_name;%d}
+
+	仙女信息:{xiannv;id(%d) grade(%d) zizhi(%d) level(%d)}
+				 id->仙女id
+				 grade->仙女阶
+
+	仙女名字:{xiannv_name;id(%d)}
+				 id->仙女id
+
+	仙女光环: {xiannv_halo; level(%d)}
+			 	 level->仙女光环阶数
+
+	仙女缠绵称号
+			{xiannv_chanmian;title_id(%d)}
+
+            仙女神器（圣物）    {xiannv_shengwu;%d}
+	仙女神器技能（圣物）    {xiannv_shengwu_skill;%d}
+
+	仙剑信息:{xj;id(%d)}
+	剑魂信息:{jianhun;id(%d)}
+	卡组信息:{cardzu;cardzu_id(%d)}
+
+	通用数字转汉字{chinese_num;num(%d))
+
+	VIP信息:{vip;level(%d)}
+
+	颜色:{wordsColor;color(%s) string(%s)}
+
+	跨服团战，阵营名字： {cross_tuanzhan_side;%d}
+
+	领土战，领土名:{territory;%d}
+
+	神州六器，魂器名字：{shenzhou_weapon;%d}
+				技能名字：{shenzhou_skill;%d}
+				鉴定等级：{identify_level;%d;%d}
+				元素名字：{element_name;%d}
+
+	玄图，玄图名字：{shenge;%d}
+
+	玄图组合:{shenge_combine;%d}
+	星座套装:{xingzuo_suit;%d}
+	星座装备:{xingzuo_equip;%d}
+	一折礼包:{discount_buy;%d}
+	限购礼包:{time_limit_gift;%d}
+	天降财宝:{tianjiangcaibao_task;%d}
+	掌控阶级:{zhangkong;%d}
+	装备炼魂等级:{lianhun_level;%d;%d} // 部位 等级
+	装备炼魂套装:{lianhun_suit;%d}
+	灵宠：{lingchong;%d}
+	灵弓：{linggong;%d}
+	灵骑：{lingqi;%d}
+	橙装收集套装:{orange_equip_name;%d}
+
+	链接：{openLink;link_type}
+				link_type->链接类型
+									    "申请加入",    //     0-申请加入仙盟 ,点击后弹出仙盟申请界面
+                                        "批准",        //     1-空缺中。。。。
+                                    	"拒绝",        //     2-空缺中。。。。
+ 	                                    "我要强化",    //     3-装备强化，点击后弹出装备强化界面
+                                    	"我要进阶",    //     4-坐骑进阶，点击后弹出坐骑进阶界面
+                                    	"我要护送",    //     5-仙女护送，点击后传送到npc画仙处打开运镖界面
+                                    	"我要升星",    //     6-装备升星，点击后弹出装备升星界面
+                                    	"我要捐献",    //     7-我要捐献，点击后弹出仙盟捐献界面
+                                	    "我要附灵",    //     8-装备附灵，点击后弹出附灵界面
+                                    	"我要猎魂",    //     9-猎命到紫色，点击后弹出猎命界面
+                                    	"我要升级”，   //     10-精灵升级, 点击后弹出精灵界面
+                                    	"我要提升",    //     11-提升成就
+                                     	"我要继承",    //     12-装备继承
+                                    	"提升仙阶",    //     13-提升仙阶
+                                	    "我要挑战",    //     14-我要挑战
+                                    	"我要提升",    //     15-提升根骨
+                                      	"我要提升",    //     16-提升经脉
+                                    	"我要提升",    //     17-精灵升阶，点击后弹出精灵升阶界面
+                                        "我要升级"，   //     18 装备升级，点击后弹出装备升级的界面
+                                        "我要神铸"，   //     19-我要神铸，点击后弹出装备神铸界面
+                                        "我要镶嵌"，   //     20 宝石镶嵌，点击后弹出装备宝石的界面
+                                        "我要进阶"，   //     21 神装进阶
+                                        "我要进阶"，   //     22 羽翼进阶，点击后弹出羽翼进化的界面
+                                        "我要进阶"，   //     23 光环进阶，点击后弹出光环进化的界面
+                                        "我要进阶"，   //     24 神弓进阶，点击后弹出神弓进化的界面
+                                        "成为vip" ，   //     25 点击后弹出vip的界面
+                                        "我要进阶" ，  //     26 神翼进阶，点击后弹出神翼进化的界面
+                                        "我要进阶" ，  //     27 战斗坐骑进阶，点击后弹出战斗坐骑进化的界面
+                                        "立即前往" ，  //     28 点击进入跨服Boss界面
+                                        "立即前往" ，  //     29 点击前往仙盟女神
+                                        "前往击杀" ，  //     30 世界boss，点击后打开世界boss界面
+                                        "前往击杀" ，  //     31 精英boss，点击后打开精英boss界面
+                                        "我要寻宝" ，  //     32 点击后打开装备寻宝面板
+                                        "我要寻宝"，   //     33 点击后打开精灵寻宝面板
+                                        "打个招呼"，   //     34 仙盟入会提醒，点击后随机弹出欢迎祝词
+                                        "仙盟求救"，   //     35 护送，仙盟求救
+                                        "立即前往"，   //     36 仙盟试练-立即前往
+										"前往夺宝",	   //     37 点击后前往上古遗迹
+										"我要购买",	   //     38 购买至尊月卡
+										"我要抽奖",	   //     39 点击后打开幸运转盘面板
+										"我要前往",	   //     40 点击前往大富豪活动地图
+										"我要参加",    //	  41 点击后参加婚宴
+										"我要求婚",    //	  42 点击后打开求婚界面
+										"我要进阶"		//	  43 点击打开法阵进阶界面
+										"加入仙盟"		//	  44 加入仙盟
+										"我要飞升"		//	  45 点击打开坐骑飞升界面
+										"我要充值"		//	  46 点击打开首冲界面
+										"我要铸魂"		//	  47 点击打开铸魂界面
+										"查看活动"		//	  48 点击打开单笔充值活动界面
+										"我要附灵"		//	  49 空缺中。。
+										"珍宝阁活动"	//	  50 珍宝阁活动界面
+										"秘境寻宝"		//    52 秘境寻宝活动界面
+										"摇钱树"		//	  53 摇钱树界面
+										"陛下请翻牌"	//	  54 陛下请翻牌
+										"灵器"			//    55 灵器系统
+										"趣味挖矿"		//	  56 趣味挖矿
+										"天命卜卦"		//    57 天命卜卦
+										"翻翻乐"		// 	  58 翻翻乐
+										"牧场精灵"		// 	  59 牧场精灵
+										"双人坐骑"		//    60 双人坐骑进阶
+										"魔卡"			// 	  61 魔卡
+										"我要进阶"		// 	  62 精灵光环
+										"珍宝阁2"		//    63 珍宝阁2
+										"坐骑精魄"		//    64 坐骑精魄
+										"跨服组队"		//    65 跨服组队
+										"立即前往"		//    66 王陵探险
+										"我要进阶"		// 	  67 精灵光环
+										"我要飞升"		//	  68 转生装备
+										"我来瞅瞅"		//	  69 情缘结婚
+										"我要合成"		//	  70 锻造
+										"我要符文"		//	  71 符文寻宝
+										"我要闯关"		//	  72 点击打开"经验塔"
+										"我要升级"		//	  73 点击按钮打开"符文"
+										"立即前往"		//	  74 点击前往星座遗迹
+										"我要闯关"		//	  75 点击打开爬塔副本
+										"前往查看"		//	  76 点击打开开服累充
+										"前往查看"		//	  77 点击打开每日累充
+										“我要升级”		//	  78 点击打开神兵
+										”我要祈福“		//	  79 打开玄图的抽奖
+ 										”我要合成“		//	  80 打开玄图合成
+										”我要拼图“		//	  81 打开星图
+										"我要投资"		//	  82 点击打开等级投资
+										"我要投资"		//	  83 点击打开月卡投资
+										"我要领取"		//	  84 点击打开零元礼包
+										"我要封神"		//	  85 点击打开封神之路
+										"我要抢购"		//	  86 点击打开一折抢购
+										"我要抢购"		//	  87 点击打开限时礼包
+										"我要特价"		//	  88 点击打开个人抢购
+										"我要升级"		//    89 点击打开玄图镶嵌
+										"我要提升"		//    90 点击打开精灵悟性
+										"我要购买"		//    91 点击打开神秘商店
+										"加好友"		//    92 点击成为该角色好友
+										"我要进阶"		// 	  93 点击打开装备合成
+										"我要挑战"		// 	  94 点击打开1V1竞技场
+										"我要升级"		// 	  95 打开掌控
+										"我要投资"		// 	  96 打开聚宝盆
+										"升级永恒"		// 	  97 装备升级永恒
+										"我要升级"		//    98  打开圣物（法则）升级界面
+										"我要升级"		//    99  打开圣物共鸣升级界面
+										"立即前往"		//	  100 立即前往金猪召唤boss处
+										"我要投资"		//	  101 点击打开开服投资
+										"我要兑换"		//	  102 点击打开兑换
+										"我要进阶"		//    103 足迹进阶，点击后弹出足迹进化的界面
+										"地图寻宝"		//    104 地图寻宝，点击打开地图寻宝的界面
+										"限时秒杀"		//    105 打开限时秒杀
+										"我要进阶"		//    106 披风进阶，点击后弹出披风进化的界面
+										"我要捕捉"		//	  107 点击打开精灵奇遇
+										"我要唤灵"		//	  108 点击打开神兽-唤灵
+										"我要寻宝"		//    109 点击打开灯塔寻宝
+										"精英须臾幻境"  //	  114 点开打开精英须臾幻境
+										"精灵成长进阶"  //	  115  打开精灵成长进阶
+										"精灵悟性进阶"  //	  116  打开精灵悟性进阶
+										"我要淬炼"		//	  117 点击打开玄图淬炼
+										"我要炼魂"		//    118 打开装备炼魂
+										"挖矿"		  //    119 挖矿
+										"腰饰进阶"		//    120 点击后弹出腰饰进阶界面
+										"头饰进阶"		//    121 点击后弹出头饰进阶界面
+										"麒麟臂进阶"	   //    122 点击后弹出麒麟臂进阶界面
+										"面具进阶"		//    123 点击后弹出面具进阶界面
+										"仙宝进阶"		//    124 点击后弹出仙宝进阶界面
+										"灵珠进阶"		//    125 点击后弹出灵珠进阶界面
+										"我要传承"		//	  126 点击打开周末装备界面
+										"秘境寻宝3"		//    127 点击打开活动界面
+										"欢乐砸蛋" 		//    128 点击打开活动界面
+										"欢乐摇奖"		//    129 点击打开活动界面
+										"灵宠面板"		// 	  130 点开灵宠面板
+										"灵弓面板"		// 	  131 点开灵宠面板
+										"灵骑面板"		// 	  132 点开灵宠面板
+										"欢乐摇奖2"		//    133 点开欢乐摇奖2活动界面
+										“版本累计充值”  //    134 点开版本累计充值活动界面
+										"红装兑换"		//    135 红装兑换面板
+
+
+	国家：{camp;%d}
+			camp->国家类型
+
+	三界战场乱斗阵营：{qunxian_side:side(%d)}
+
+	只在某些国家的角色显示：{showcamp;%d;%d}
+
+	百分比: {percent;%d}
+
+	显示位置： {showpos;pos(%d)}	此标签必须出现在字符串最开始
+			pos->显示位置		    1-滚动条 2-聊天频道 3-两处同时显示
+
+	坐标： {activityPos;scene_id(%d);x(%d);y(%d);type}
+			type->描述类型	0:世界boss刷新 1：火速支援 3:前往掠夺
+
+	仙盟信息：{guildinfo;guild_id(%d);guild_name(%s)}
+	仙盟信息2：{guildinfo2;guild_id(%d);guild_name(%s);camp(%d)}
+	加入仙盟: {guildjoin;guild_id(%d);guild_name(%s)}
+	回仙盟驻地: {guildback;}
+	仙盟职位：{guildpost;guild_post(%d)}
+
+	称号： {title;title_id(%d)}
+
+	换行：{newline;}
+
+	时间戳: {time;%d}
+
+	怪物：{monster;%d}
+
+	采集物：{gather;%d}
+
+	根骨称号：{gengu_title;%d}	%d 根骨等级
+	经脉称号: {jingmai_title;%d}	%d 经脉等级
+	合体类型：{mentality_combine_type;%d}
+	合体等级：{mentality_combine_level;%d}
+	合体等级：{mentality_combine_skill;%d}
+
+	属性名称：{attr_type;%d} 33气血 35攻击 36防御 39暴击
+
+	角色技能名：{role_skill;%d}   角色技能id
+
+	出战场滚动传闻过滤：{zc_guolv;}
+
+	百分数转换成小数：{to_decimal;%d}   120 -> 1.2
+
+	/////////////////////////////////////////// 下面是邮件里面的标签 ////////////////////////////////////////////
+
+	直接购买:{buy;seller_uid(%d);sale_index(%d);item_id(%d);item_num(%d);coin_price(%d);gold_price(%d);sale_money(%d)}
+
+
+	金钱：{money;num(%d);type(%d)}
+			type->金钱类型 0：绑定铜币 1：绑定元宝 铜币 2：铜币 3：元宝
+
+	龙徽等级：{longhui;%d}
+
+	神魔之井任务物品：{zhuxie_task_item;%d}
+
+	活动：{act;%d}
+
+	宝石: {stone;%d}  部位号
+
+	鱼类: {fish;%d}  鱼类型
+
+	游戏名字：{gamename;} 客户端解析，如果是腾讯就叫仙侠奇谭，否则叫天天爱仙侠
+
+	红包: {red_paper;(typd)%d;(total_gold_num)%d;(can_fetch_times)%d}
+
+	活动类型：{activity;%d} 活动类型
+
+	卡牌：{card;%d;%d} card_id, prof
+	卡牌颜色：{card_color;%d}
+
+	合服子活动:{csa_sub_type;%d} 子活动类型
+
+	套装: {taozhuang;%d;%d}
+	挖矿:{mine;%d} 配置索引
+
+	魔卡信息： {magic_card;%d}
+
+	灵池捕鱼:  {fish;%d}
+	王陵探险：{wangling_task;%d}
+
+	精灵:{jingling;%d}
+	精灵悟性称号:{wuxing_title;%d}
+
+	开服投资类型:{invest_type;%d}
+	仙盟女神位置:{guild_xiannv_pos;%d;%d;%d;%d}
+	地图寻宝城市名字:{city;%d}
+	翻翻转字组名字:{fanfan;%d}
+	聚划算礼包名字:{xianyuan_seq;%d}
+	精华类型:{jinghua;%d}
+	头像框类型:{avatar;%d}
+	红装收集套装:{red_equip_name;%d}
+-->
+<GameString>
+	<CommonName>
+		<Country>
+		</Country>
+		<CountryPost>
+		</CountryPost>
+		<City>
+		</City>
+	</CommonName>
+
+	<Global>
+		<Mail>
+			<PublicSale>
+				<ItemFull>
+					<Subject>寄售物品已满通知</Subject>
+					<Content>非常抱歉，你寄售的物品数量已达上限，{i;%d} x {wordsColor;00ff00;%d}已通过附件返还，请查收。</Content>
+				</ItemFull>
+				<ItemCancel>
+					<Subject>取消出售通知</Subject>
+					<Content>你委托出售的{i;%d} x {wordsColor;00ff00;%d}已成功撤回，请查收。</Content>
+				</ItemCancel>
+				<ItemExpire>
+					<Subject>出售过期通知</Subject>
+					<Content>非常抱歉，你委托出售的{i;%d} x {wordsColor;00ff00;%d}已达到委托期限。</Content>
+				</ItemExpire>
+				<SellSucc>
+					<Subject>物品已出售通知</Subject>
+					<Content>恭喜，你委托出售的{i;%d} x {wordsColor;00ff00;%d}已成功售出，扣除{wordsColor;00ff00;%s}税收，获得{money;%d;%d}，请查收。</Content>
+				</SellSucc>
+				<BuySucc>
+					<Subject>物品购买通知</Subject>
+					<Content>恭喜，你成功购买了{i;%d} x {wordsColor;00ff00;%d}，花费了{money;%d;%d}。</Content>
+				</BuySucc>
+				<BuyFail>
+					<Subject>购买失败通知</Subject>
+					<Content>非常抱歉，你购买{i;%d} x {wordsColor;00ff00;%d}交易失败，返还{money;%d;%d}，请查收。</Content>
+				</BuyFail>
+			</PublicSale>
+
+			<Guild>
+				<CreateGuild>
+					<Subject>仙盟创建通知</Subject>
+					<Content>恭喜大侠创建仙盟，创建仙盟后可集结战友齐心协力，共创辉煌！</Content>
+				</CreateGuild>
+				<DismissGuild>
+				  <Subject>仙盟解散通知</Subject>
+				  <Content>非常遗憾，{wordsColor;ffd493;%s}解散了仙盟。你可创建或加入另外仙盟，寻找战友齐心协力，共创辉煌！</Content>
+				</DismissGuild>
+				<AutoDismissGuild>
+				  <Subject>仙盟自动解散通知</Subject>
+				  <Content>你所在的仙盟由于长期没人在线，已经自动解散。你可以加入其它仙盟，结识新的战友。</Content>
+				</AutoDismissGuild>
+				<GmDismissGuild>
+				  <Subject>仙盟解散通知</Subject>
+				  <Content>非常遗憾，{wordsColor;ffd493;%s}解散了仙盟。你可创建或加入另外仙盟，寻找战友齐心协力，共创辉煌！</Content>
+				</GmDismissGuild>
+				<GuildDownGrade>
+					<Subject>仙盟降级通知</Subject>
+					<Content>非常遗憾，你所在的仙盟由于建设度不足，已从%d级降到了%d级。</Content>
+				</GuildDownGrade>
+				<WarningDismiss>
+					<Subject>仙盟自动解散提醒</Subject>
+					<Content>你所在的仙盟长期无人在线，若{wordsColor;00ff00;%d}天后该仙盟仍然没人上线将自动解散，请留意！</Content>
+				</WarningDismiss>
+				<WarningDismissByNotEnoughExp>
+					<Subject>仙盟自动解散提醒</Subject>
+					<Content>尊敬的盟友，仙盟财富不足啦！周一6:00结算仙盟维护费用，仙盟财富不足%d的仙盟将被解散，请速度捐献财富</Content>
+				</WarningDismissByNotEnoughExp>
+				<UpgradeLevel>
+					<Subject>恭喜仙盟升级</Subject>
+					<Content>恭喜仙盟提升到{wordsColor;00ff00;%d}级，请继续加油，齐心协力，共创辉煌！</Content>
+				</UpgradeLevel>
+				<JoinGuild>
+				  <Subject>恭喜加入仙盟</Subject>
+				  <Content>恭喜你加入{wordsColor;ffd493;【%s】}仙盟，与战友齐心协力，共创辉煌！</Content>
+				</JoinGuild>
+				<BeKickedGuild>
+				  <Subject>被踢出仙盟通知</Subject>
+				  <Content>非常抱歉，你已经被踢出仙盟。你可创建或加入另外仙盟，寻找战友齐心协力，共创辉煌！</Content>
+				</BeKickedGuild>
+				<GuildTuanZhangAppointed>
+				  <Subject>新盟主上任通知</Subject>
+				  <Content>原盟主{wordsColor;ffd493;%s}退位让贤，浪迹天涯。恭喜{wordsColor;ffd493;%s}成为新任盟主，必将带领仙盟走向辉煌，齐心协力，共创辉煌！</Content>
+				</GuildTuanZhangAppointed>
+				<GuildTuanZhangDelated>
+				  <Subject>盟主弹劾通知</Subject>
+				  <Content>原盟主{wordsColor;ffd493;%s}由于多日不理事务，{wordsColor;ffd493;%s}通过盟主弹劾获得盟主之位，必将带领仙盟走向辉煌，齐心协力，共创辉煌！</Content>
+				</GuildTuanZhangDelated>
+			</Guild>
+			<Mail>
+				<ReceiverFull>
+				<Subject>邮件发送失败通知</Subject>
+				<Content>非常抱歉，由于对方邮箱已满，你的邮件发送失败！</Content>
+				</ReceiverFull>
+			</Mail>
+
+			<Item>
+				<invalid_subiect>物品过期通知</invalid_subiect>
+				<invalid_content>非常抱歉，你的【%s】已经过期，系统已自动删除！</invalid_content>
+			</Item>
+
+			<Knapsack>
+				<put_subiect>补发奖励通知</put_subiect>
+				<put_content>非常抱歉，由于你的背包已满，此次奖励通过邮件补发，请查收！</put_content>
+			</Knapsack>
+
+			<Money>
+				<chongzhi_subject>充值成功</chongzhi_subject>
+				<chongzhi_content>恭喜！你充值{wordsColor;ffff00;%d}元宝成功！元宝已经到账，打开背包可查看当前元宝。感谢你对我们游戏的支持，祝你游戏愉快！</chongzhi_content>
+			</Money>
+
+			<QunXianLuanDou>
+				<score_reward_subject>仙魔战场积分奖励</score_reward_subject>
+				<score_reward_content>鉴于你在仙魔战场活动中获得了{wordsColor;00ff00;%d}积分，给予{wordsColor;00ff00;%d}声望奖励！你可通过兑换面板，兑换相关物品！</score_reward_content>
+				<side_win_reward_subject>仙魔战场阵营胜利奖励</side_win_reward_subject>
+				<side_win_reward_content>一场激烈的战斗后，你所在的阵营在仙魔战场中取得胜利，特发放奖励，表示鼓励！</side_win_reward_content>
+				<side_lose_reward_subject>仙魔战场阵营失败奖励</side_lose_reward_subject>
+				<side_lose_reward_content>很遗憾，你的阵营在仙魔战场中战败。这是给予你的奖励，不要灰心，下次一定可以取得更好的成绩！</side_lose_reward_content>
+				<qunxian_open_server>恭喜你在本届仙魔战场中获得第一名，以下是你在本次开服争霸活动获得的奖励！</qunxian_open_server>
+			</QunXianLuanDou>
+		</Mail>
+
+		<MONSTER_INVADE>
+			<monster_refresh>一大批怪物正在入侵新仙界，请各位仙友前往消灭怪物</monster_refresh>
+		</MONSTER_INVADE>
+
+		<MILLIONAIRE>
+			<millionaire_boss_refresh>{monster;%d}携带着大量经验来到了大富豪，快去击杀抢夺经验球！！</millionaire_boss_refresh>
+			<millionaire_frozen>{r;%d;%s;%d}在{r;%d;%s;%d}背后偷偷发射急冻光线，将{r;%d;%s;%d}变成一座冰雕</millionaire_frozen>
+			<millionaire_gather_times>{r;%d;%s;%d}在活动中收集到{wordsColor;ffff00;%d}个宝箱，今日收获丰厚</millionaire_gather_times>
+			<millionaire_gather_good>{r;%d;%s;%d}在活动中幸运地采集到{gather;%d}，获得丰厚奖励</millionaire_gather_good>
+			<millionaire_kill_boss>{monster;%d}已被{r;%d;%s;%d}击杀，它的魂力散落在四周，收集后可获得巨额经验奖励</millionaire_kill_boss>
+		</MILLIONAIRE>
+
+		<MOVECHESS>
+			<get_good_item>{r;%d;%s;%d}运气爆棚，在幻境寻宝中幸运获得{i;%d}</get_good_item>
+		</MOVECHESS>
+
+		<QUESTION>
+			<question_rank_broadcast>恭喜 {r;%d;%s;%d} 在答题活动中取得第一名！</question_rank_broadcast>
+			<question_rank_reward>本次答题活动你的排名在榜外，以下是你本次活动的奖励！</question_rank_reward>
+			<fast_world_question_reward>恭喜{r;%d;%s;%d}、{r;%d;%s;%d}、{r;%d;%s;%d}在本次世界极速抢答中获得前三名，额外获得一份神秘大奖</fast_world_question_reward>
+			<fast_guild_question_reward>恭喜{r;%d;%s;%d}、{r;%d;%s;%d}、{r;%d;%s;%d}在本次仙盟极速抢答中获得前三名，额外获得一份神秘大奖</fast_guild_question_reward>
+			<fast_world_question_reward_mail>恭喜你在本次世界极速抢答中获得第%d名，额外获得一份神秘大奖</fast_world_question_reward_mail>
+			<fast_guild_question_reward_mail>恭喜你在本次仙盟极速抢答中获得第%d名，额外获得一份神秘大奖</fast_guild_question_reward_mail>
+			<guild_question_rank_reward>恭喜你在今日仙盟答题中荣获第%d名，特此奖励</guild_question_rank_reward>
+			<guild_question_rank_other_reward>恭喜你在今日仙盟答题中获得参与奖，特此奖励</guild_question_rank_other_reward>
+			<question_system_message_world>天神智者正在寻找大智之人，这里有一道题目：{wordsColor;ffff00;%s}答对之人即可获得智者的奖励</question_system_message_world>
+			<question_system_message_guild>天神智者正在寻找大智之人，这里有一道题目：{wordsColor;ffff00;%s}答对之人即可获得智者的奖励</question_system_message_guild>
+		</QUESTION>
+
+		<Guild>
+		  <CreateGuildSuccPublicNotice>{showpos;2}[{r;%d;%s;%d}]胸怀天下，创立了【{wordsColor;ffff37;%s}】仙盟，诚邀各位大侠火速加盟，齐心协力，共创辉煌！{openLink;0;%d}</CreateGuildSuccPublicNotice>
+		  <CreateLv2GuildSuccPublicNotice>{showpos;2}[{r;%d;%s;%d}] 胸怀天下，创立了【{wordsColor;ffff37;%s}】{wordsColor;ffff37;%d级}仙盟，诚邀各位大侠火速加盟，齐心协力，共创辉煌！{openLink;0;%d}</CreateLv2GuildSuccPublicNotice>
+		  <MsgJoinGuild>欢迎 {r;%d;%s;%d} 加入仙盟，齐心协力，共创辉煌！{openLink;34}</MsgJoinGuild>
+		  <MsgLeaveGuild>{r;%d;%s;%d} 离开了仙盟！</MsgLeaveGuild>
+		  <MsgAppointedSubject>任命通知</MsgAppointedSubject>
+		  <MsgFutuanzhangBeAppointed>恭喜 {r;%d;%s;%d} 被任命为副盟主！</MsgFutuanzhangBeAppointed>
+		  <MsgZhanglaoBeAppointed>恭喜 {r;%d;%s;%d} 被任命为长老！</MsgZhanglaoBeAppointed>
+		  <MsgJingyingBeAppointed>恭喜 {r;%d;%s;%d} 被任命为护法！</MsgJingyingBeAppointed>
+		  <MsgHufaBeAppointed>恭喜 {r;%d;%s;%d} 被任命为精英成员！</MsgHufaBeAppointed>
+		  <MsgGuildLeavePost>{r;%d;%s;%d} 退位让贤，成为普通成员！</MsgGuildLeavePost>
+		  <GuildRenameNotice>仙盟{guildinfo2;%d;%s;%d}已正式改名为{guildinfo2;%d;%s;%d}，请大家奔走相告！</GuildRenameNotice>
+		  <killBeastContent>仙盟{guildinfo2;%d;%s;%d}众志成城，成功击退凶兽，获得大量奖励！</killBeastContent>
+		  <GuildRenameSubject>仙盟改名通知</GuildRenameSubject>
+		  <GuildRenameContent>你所在的仙盟{wordsColor;ffd493;【%s】}已改名为{wordsColor;ffd493;【%s】}。</GuildRenameContent>
+		  <callBeastContent>凶兽{monster;%d}出现在仙盟领地，请各仙盟成员前往将其击杀，获得大量奖励。</callBeastContent>
+		  <MsgGuildJuanxianBygold>{r;%d;%s;%d}慷慨解囊，成功为仙盟捐献{wordsColor;ffff37;%d}元宝，增加%d仙盟建设度！ {openLink;7}</MsgGuildJuanxianBygold>
+		  <MsgMemberJuanxianByItem>{r;%d;%s;%d}慷慨解囊，成功为仙盟捐献大量物资，增加{wordsColor;ffff37;%d}仙盟资金！ {openLink;7}</MsgMemberJuanxianByItem>
+		  <MsgMemberJuanxianByCoin>{r;%d;%s;%d}慷慨解囊，成功为仙盟捐献{wordsColor;ffff37;%d}铜币，增加{wordsColor;ffff37;%d}仙盟贡献！ {openLink;7}</MsgMemberJuanxianByCoin>
+		  <GuildUpLevel>{wordsColor;ffd493;【%s】}仙盟众人活跃，万马奔腾，共同将{wordsColor;ffff00;仙盟等级}升到了{wordsColor;00ff00;%d级}！</GuildUpLevel>
+		  <GuildOpenBonfire>{wordsColor;ffd493;【%s】}仙盟的篝火出现在{wordsColor;ffff00;【%s】}，万众瞩目!{guild_xiannv_pos;%d;%d;%d;%d}</GuildOpenBonfire>
+		  <GuildOpenGuildFB>仙盟试炼已经开启，众人赶紧前往仙盟试炼，协助守卫，勇敢杀敌！!{openLink;36}</GuildOpenGuildFB>
+		  <GuildBoxAssistSubject>仙盟宝箱协助奖励</GuildBoxAssistSubject>
+		  <GuildBoxAssistContent>你协助{r;%d;%s;%d}的宝箱成功，获得奖励。</GuildBoxAssistContent>
+		  <GuildBoxOpenContent>你有未领取的仙盟宝箱奖励。</GuildBoxOpenContent>
+		  <GuildBossCallContent>你召唤了超级仙盟BOSS，获得奖励。</GuildBossCallContent>
+		  <GuildBossRewardContent>通过众仙盟成员的努力，最终消灭了仙盟BOSS，盟主大喜，特发以下奖励。</GuildBossRewardContent>
+		  <MsgGuildWelcome1>不怕新人水，就怕不求罩！{face;016}</MsgGuildWelcome1>
+		  <MsgGuildWelcome2>欢迎新人！友情提醒，保护费交给我！{face;003}</MsgGuildWelcome2>
+		  <MsgGuildWelcome3>从未见过如此帅气的新人！{face;002}</MsgGuildWelcome3>
+		  <MsgGuildWelcome4>热情围观新人中...</MsgGuildWelcome4>
+		  <MsgGuildWelcome5>老司机在此，来不及解释了，新人快上车！{face;006}</MsgGuildWelcome5>
+		  <MsgGuildWelcome6>朝辞白帝彩云间，新人坐在小溪边{face;015}</MsgGuildWelcome6>
+		  <MsgGuildWelcome7>欢迎新人，么么哒！</MsgGuildWelcome7>
+		  <MsgGuildWelcome8>欢迎来到全服颜值之巅！{face;024}</MsgGuildWelcome8>
+		  <GuildSoSHusong>{r;%d;%s;%d}护送仙女过程中受到袭击，请求支援！</GuildSoSHusong>
+		  <GuildMemberKilled>{r;%d;%s;%d}走在路上，被{guildinfo2;%d;%s;%d}{r;%d;%s;%d}偷袭，伤势严重，急需支援！{point;%s;%d;%d;%d;%d}</GuildMemberKilled>
+		  <GuildBossCreate>{wordsColor;f08229;仙盟BOSS}{wordsColor;b7d3f9;已经被召唤，请前往仙盟驻地进行击杀，击杀会掉落大量绑定元宝！！！}{guildback;}</GuildBossCreate>
+		  <GuildSupperBossCreate>{wordsColor;f08229;仙盟超级BOSS}{wordsColor;b7d3f9;已经被召唤，请前往仙盟驻地进行击杀，击杀会掉落大量绑定元宝！！！}{guildback;}</GuildSupperBossCreate>
+		  <GuildCallIn>{guildinfo;%d;%s}仙盟正在招贤纳士! {openLink;44;%d}</GuildCallIn>
+		  <GuildStoragePutItem>{r;%d;%s;%d}往仓库放入了{eq;%d;%s}</GuildStoragePutItem>
+		  <GuildStorageTakeItem>{r;%d;%s;%d}从仓库取出了{eq;%d;%s}</GuildStorageTakeItem>
+		  <GuildBossRedbag>通过大家的努力，今天仙盟合力击杀BOSS达到{wordsColor;00ff00;%d}个，盟主特发红包，希望大家再接再厉!</GuildBossRedbag>
+		  <GuildPaoSaizi>{r;%d;%s;%d}掷了{wordcolor;00ff00;%d}，累计{wordcolor;00ff00;%d}点，当前仙盟掷骰总积分排名{wordcolor;00ff00;%d}</GuildPaoSaizi>
+		  <GuildPaoSaiziRank3>今日掷骰排名前三：{wordsColor;ffff00;%s}({wordcolor;00ff00;%d})，{wordsColor;ffff00;%s}({wordcolor;00ff00;%d})，{wordsColor;ffff00;%s}({wordcolor;00ff00;%d})，明日再战！</GuildPaoSaiziRank3>
+		  <GuildPaoSaiziRank2>今日掷骰排名前二：{wordsColor;ffff00;%s}({wordcolor;00ff00;%d})，{wordsColor;ffff00;%s}({wordcolor;00ff00;%d})，明日再战！</GuildPaoSaiziRank2>
+		  <GuildPaoSaiziRank1>今日掷骰排名前一：{wordsColor;ffff00;%s}({wordcolor;00ff00;%d})，明日再战！</GuildPaoSaiziRank1>
+		  <GuildSaiziRankMsg1>{wordsColor;ffff00;%s}现在正处于骰子榜第一名，共计{wordcolor;00ff00;%d}点</GuildSaiziRankMsg1>
+		  <GuildSaiziRankMsg2>{wordsColor;ffff00;%s}现在正处于骰子榜第一名，共计{wordcolor;00ff00;%d}点，{wordsColor;ffff00;%s}紧随其后</GuildSaiziRankMsg2>
+		  <GuildSaiziRewardMail>你在仙盟掷骰子活动中获得了第%d名，特发此奖励！</GuildSaiziRewardMail>
+		  <GuildMazeRankReward>恭喜你在仙盟迷宫中获得第%d名，以下是你的奖励！</GuildMazeRankReward>
+		  <GuildSignUp>{r;%d;%s;%d}在仙盟签到，获得丰厚签到奖励。总签到{wordcolor;00ff00;%d}人，签到人数达到{wordcolor;00ff00;%d}人可获得{wordcolor;0000f1;万众一心}称号。</GuildSignUp>
+		  <GuildRedPacket>{r;%d;%s;%d}发了一个仙盟红包，大家快来领吧！！{open_guild;前往领取}</GuildRedPacket>
+		  <guild_flag_first_be_hit>{monster;%d}正遭受攻击，请速去查看！</guild_flag_first_be_hit>
+		  <guild_flag_be_attacked_notice>{monster;%d}血量已低于%d%!</guild_flag_be_attacked_notice>
+		  <guild_flag_be_occupied>{monster;%d}已被占领！请再接再厉！</guild_flag_be_occupied>
+		  <officer_be_killed_notice_content>仙盟{guildpost;%d}{r;%d;%s;%d}壮烈牺牲，请速速支援！</officer_be_killed_notice_content>
+		  <chenyuan_be_killed_notice_content>仙盟成员{r;%d;%s;%d}英勇奋战，虎落{point;%s;%d;%d;%d;%d}</chenyuan_be_killed_notice_content>
+		</Guild>
+
+		<PublicSale>
+			<SellToWorld>{showpos;2} {r;%d;%s;%d} 寄售了物品{i;%d}  x {wordsColor;00ff00;%d}, 售价为{wordsColor;ffff37;%d}{i;%d}，欲购从速！{buy;%d;%d;%d;%d;%d}</SellToWorld>
+		</PublicSale>
+
+		<Boss>
+			<kill_world_boss>{r;%d;%s;%d}成功击杀福利BOSS({monster;%d})，从身上搜出了极其珍贵的宝物！</kill_world_boss>
+			<person_hurt_reward>福利BOSS个人伤害排名奖励！</person_hurt_reward>
+			<guild_hurt_reward>福利BOSS仙盟伤害排名奖励！</guild_hurt_reward>
+			<week_rank_reward>福利BOSS周榜击杀数排名奖励！</week_rank_reward>
+			<red_paper_reward>福利BOSS</red_paper_reward>
+			<hudun_reward>福利BOSS护盾奖励！</hudun_reward>
+			<hudun_reward_broadcast>{r;%d;%s;%d}人品爆发，摇到{wordsColor;00ff00;%d}点，获得了{monster;%d}第{wordsColor;00ff00;%d}层护盾奖励！</hudun_reward_broadcast>
+			<world_boss_refresh>福利BOSS带着珍贵宝物出现了，请各位大侠速速将其擒拿！</world_boss_refresh>
+			<world_boss_join_reward_content>感谢你参与福利BOSS的击杀，特此给你送上参与大礼包</world_boss_join_reward_content>
+			<cross_boss_enter_notice>{r;%d;%s;%d}进入{wordsColor;ffff00;异界}{chinese_num;%d}{wordsColor;ffff00;层}，大家快来助他一臂之力！{openLink;28}</cross_boss_enter_notice>
+			<dabao_boss_refresh_notice>{visible_level;2000}夺宝BOSS第{wordsColor;ffff00;%d}层{wordsColor;ffff00;Boss}已全部{wordsColor;ffff00;刷新}，大量{wordsColor;ffff00;套装石}等你来拿，大家快来夺宝吧！！！</dabao_boss_refresh_notice>
+			<precious_boss_refresh>秘藏BOSS无敌大魔王已刷新，喜欢探险的大侠，请用他的鲜血证明你的荣耀！</precious_boss_refresh>
+			<xianjie_boss_refresh_notice>{visible_level;2000}仙缘BOSS{wordsColor;ffff00;%d}{wordsColor;ffff00;Boss}已全部{wordsColor;ffff00;刷新}，大量{wordsColor;ffff00;仙缘材料}等你来拿，大家快来击杀吧！！！</xianjie_boss_refresh_notice>
+			<xianjie_boss_join_times_context>参与仙缘boss击杀奖励，本日还剩下{wordsColor;ffff00;%d}次！！！</xianjie_boss_join_times_context>
+			<boss_family_gather_reward_mail_context>以下是你在BOSS死亡后的挖掘墓碑得到的奖赏，但背包空间不足，现在以邮件方式补发。</boss_family_gather_reward_mail_context>
+			<miku_boss_join_reward_mail_context>这是你在{wordsColor;ffff00;%s}中参与击杀BOSS的奖励，请及时领取！</miku_boss_join_reward_mail_context>
+			<active_boss_rank_reward_mail_context>活跃boss伤害排名第{wordsColor;ffff00;%d}名，特发奖励！请注意查收！</active_boss_rank_reward_mail_context>
+		</Boss>
+
+		<Rank>
+			<top_new_first_broadcast>{showpos;3} 惊天地，泣鬼神！恭喜{r;%d;%s;%d}获得称号{title;%d}！快来顶礼膜拜吧！</top_new_first_broadcast>
+			<top_change_first_broadcast>{showpos;3} 风云变色，王者易主！{r;%d;%s;%d}取代{r;%d;%s;%d}，获得称号{title;%d}！快来顶礼膜拜吧！</top_change_first_broadcast>
+			<g_toprank_capability_top_user_changed_notice>{showpos;3} {r;%d;%s;%d}战力飙升，取代{r;%d;%s;%d}成为新一代王者至尊，快来顶礼膜拜吧！</g_toprank_capability_top_user_changed_notice>
+			<top_capability_user_login>{showpos;1}天空电闪雷鸣，天下至尊{r;%d;%s;%d}重临仙侠世界！</top_capability_user_login>
+			<top_ten_capability_user_login>战力排名第{wordsColor;00ff00;%d}的绝世大侠---{wordsColor;00ff00;%s}降临仙侠世界，引起万人围观！</top_ten_capability_user_login>
+			<g_meilirank_capability_user_login>倾倒众生！魅力排行榜第一的玩家{r;%d;%s;%d}上线了，赶快去一睹风采吧！</g_meilirank_capability_user_login>
+			<man_charm_rank_title>恭喜你昨日获得魅力排行榜第一名，获得魅力称号：{wordsColor;ffff37;玉树临风}！</man_charm_rank_title>
+			<girl_charm_rank_title>恭喜你昨日获得魅力排行榜第一名，获得魅力称号：{wordsColor;ffff37;闭月羞花}！</girl_charm_rank_title>
+			<lose_charm_rank_title>很遗憾！你失去魅力排行榜的称号！</lose_charm_rank_title>
+			<add_world_question_rank_title>恭喜你昨天获得世界答题排行榜第一名，获得独享称号：{wordsColor;ffff37;贤能智者}！</add_world_question_rank_title>
+			<lose_world_question_rank_title>很遗憾！你失去答题排行榜的称号！</lose_world_question_rank_title>
+		</Rank>
+
+		<Shop>
+			<buy_open_game_shop_limit_item>{r;%d;%s;%d} 大手一挥，从商城特惠专区购得了{i;%d}！</buy_open_game_shop_limit_item>
+		</Shop>
+
+		<Marry>
+			<ReserveSubject>结婚祝福</ReserveSubject>
+			<ReserveContent>恭喜你和{r;%d;%s;%d}情定三生，喜结连理，最终走入婚姻的殿堂。我们特为你准备了至尊贺礼，愿这对新人，能携手到老！</ReserveContent>
+			<ZhunBeiNotice>{r;%d;%s;%d}{wordsColor;F540F1;和}{r;%d;%s;%d}{wordsColor;F540F1;的}{marry_level;%d}{wordsColor;F540F1;将在整点准时举行，望亲朋好友准时参加}{marryzhunbei}</ZhunBeiNotice>
+			<ZhunBeiSubject>婚宴倒计时</ZhunBeiSubject>
+			<ZhunBeiContent>亲爱的玩家，婚礼即将于整点开启，请安排好你的时间，和你的伴侣共同见证浪漫一刻</ZhunBeiContent>
+			<HunyanInviteSubject>结婚请柬</HunyanInviteSubject>
+			<HunyanInviteContent>{r;%d;%s;%d}和{r;%d;%s;%d}的婚宴将于3分钟后开启，进入宴会场景可获得大量经验。</HunyanInviteContent>
+			<HunyanZhunbeiNotice>{r;%d;%s;%d}和{r;%d;%s;%d}的婚宴将于3分钟后开启，进入宴会场景可获得{wordsColor;ffff37;大量经验}。</HunyanZhunbeiNotice>
+			<HunyanBlessSubject>新婚贺礼</HunyanBlessSubject>
+			<ReserveReqSucc>{r;%d;%s;%d}与{r;%d;%s;%d}预约了{marry_level;%d}，获得了{i;%d}，战斗力突飞猛进。</ReserveReqSucc>
+			<BaiTianDiStart>{r;%d;%s;%d}与{r;%d;%s;%d}正在举行{wordsColor;ffff37;拜天地仪式}，请亲朋好友速来围观祝福。</BaiTianDiStart>
+			<BaiTianDiFinish>{r;%d;%s;%d}与{r;%d;%s;%d}正在举行{wordsColor;ffff37;婚车巡游}，追随迎亲队伍可拾取新人抛洒的{i;28551}。</BaiTianDiFinish>
+			<hunyan_zhufu1>{r;%d;%s;%d}{wordsColor;F9A5CE;给新人送上祝福，祝你们永结同心，百年好合！}</hunyan_zhufu1>
+			<hunyan_zhufu2>{r;%d;%s;%d}{wordsColor;F9A5CE;祝福新人百年恩爱结连理，一生幸福永同心！}</hunyan_zhufu2>
+			<hunyan_zhufu3>{r;%d;%s;%d}{wordsColor;F9A5CE;祝福新人永远相爱，携手共渡美丽人生！}</hunyan_zhufu3>
+			<hunyan_sahua>{r;%d;%s;%d}{wordsColor;F9A5CE;挥撒一把绚丽花瓣，祝新人生活红红火火，甜甜蜜蜜！}</hunyan_sahua>
+		</Marry>
+
+		<Dating>
+			<give_present_subject>仙侣情缘赠礼</give_present_subject>
+			<give_present_content>恭喜你在仙侣情缘中获得了一份礼物!</give_present_content>
+		</Dating>
+	</Global>
+
+	<GameWorld>
+		<welcom_notice_mail_content>温馨提示：请勿相信游戏中交易贵重道具，线下买卖交易账号，折扣返利之类谣言，以及加陌生人提供的微信，QQ等等，谨防被骗，保障好自己的账号安全。</welcom_notice_mail_content>
+		<Link>
+			<upstar>{r;%d;%s;%d}将{eq;%d;%s}打星到{wordsColor;ffff37;%d级}，令人羡慕！{openLink;6}</upstar>
+			<fuling>{r;%d;%s;%d}附灵成功，获得{eq;%d;%s}，战力暴涨！{openLink;8}</fuling>
+			<lieming>{r;%d;%s;%d}猎魂获得{hunshou;%d}，令人羡慕！{openLink;9}</lieming>
+			<jingling_uplevel>{r;%d;%s;%d}提升{eq;%d;%s}到{wordsColor;ffff37;%d级}，战力狂飙！{openLink;10}</jingling_uplevel>
+			<jingling_upgrade>{r;%d;%s;%d}将仙宠飞升进阶到{wordsColor;ffff37;%d阶}，获得了{jinglingyun;%d}，实力暴涨，羡煞旁人！！！{openLink;17}</jingling_upgrade>
+			<chengjiu_title>{r;%d;%s;%d}提升成就成功，获得{chengjiu_title;%d}称号！{openLink;11}</chengjiu_title>
+			<xianjie>{r;%d;%s;%d}将仙阶称号提升为{xianjie;ffff37;%d}！{openLink;13}</xianjie>
+			<inherit>{r;%d;%s;%d}通过继承获得{eq;%d;%s}，战力狂飙！{openLink;12}</inherit>
+			<jingling_strength>{r;%d;%s;%d}将仙宠装备提升为{jinglingslot;%d;%d}，战力狂飙,令人胆寒！！！{openLink;19}</jingling_strength>
+			<jingling_phantom>{r;%d;%s;%d}将仙宠幻化提升到 %d，战力狂飙,令人胆寒！！！</jingling_phantom>
+			<jingling_soul>{r;%d;%s;%d}的图鉴等级提升至 %d，战力狂飙,令人心惊胆寒！！！</jingling_soul>
+		</Link>
+
+		<ChestShop>
+			<ChujiEquipGetItemBroadcast>仙女圣光照耀大地！{r;%d;%s;%d} 受到仙女指引，发现了远古宝藏%s，让人羡慕不已！{openLink;32}</ChujiEquipGetItemBroadcast>
+			<ChujiJinglingGetItemBroadcast>号外号外！{r;%d;%s;%d} 在仙宠获取中人品爆发，抽中%s，战力已遥遥领先！{openLink;33}</ChujiJinglingGetItemBroadcast>
+			<GaojiGetItemBroadcast>天降异象，宝物出世！{r;%d;%s;%d} 前往至尊寻宝，得到了%s，让人羡慕不已！{openLink;32}</GaojiGetItemBroadcast>
+			<GetXiannvCardNotice>{r;%d;%s;%d}绝地逆袭，人品爆发！在绝地寻宝中寻到了携带眩晕技能的{i;%d}！洛神仙子向全服发幸运礼包一份，普天同庆！</GetXiannvCardNotice>
+			<GetXiannvCardContent>{r;%d;%s;%d}绝地逆袭，人品爆发！在绝地寻宝中寻到了携带眩晕技能的{i;%d}！下个会是你吗？</GetXiannvCardContent>
+		</ChestShop>
+
+		<Monster>
+			<KillCommonSceneBoss>{showpos;2}{r;%d;%s;%d} 实力超群，横扫千军，终于将{wordsColor;ffff37;%s}头颅斩落！</KillCommonSceneBoss>
+			<KillFBBoss>{showpos;2}%s 实力超群，横扫千军，终于将 {wordsColor;ffff37;%s} 头颅斩落！</KillFBBoss>
+			<RefreshBoss>{showpos;3}邪恶的大BOSS {wordsColor;ffff37;%s} 携带着大量宝物卷土重来{wordsColor;ffff37;%s}，请各位大侠速速将其擒拿。</RefreshBoss>
+			<PickBodyDrop>{r;%d;%s;%d} 在{monster;%d}的残骸上挖掘出珍稀的{i;%d}，仙友快{activityPos;%d;%d;%d;2}</PickBodyDrop>
+			<PickBodyDropEquipment>{r;%d;%s;%d} 仙游在{monster;%d}的残骸上挖掘出珍稀的{eq;%d;%s}，仙友快{activityPos;%d;%d;%d;2}</PickBodyDropEquipment>
+		</Monster>
+
+		<Combat>
+			<KillRole>{showpos;2} {guildinfo2;%d;%s;%d}{r;%d;%s;%d} 手起刀落，轻松将 {guildinfo2;%d;%s;%d}{guildpost;%d}{r;%d;%s;%d} 斩于马下，威震天下！</KillRole>
+		</Combat>
+
+		<Hotspring>
+			<action_use_snow> {r;%d;%s;%d} 在泉边捡起雪球，将 {r;%d;%s;%d} 直接砸成一个雪人!</action_use_snow>
+			<action_use_massage> {r;%d;%s;%d} 正在与 {r;%d;%s;%d} 对酒当歌，愉悦无比!</action_use_massage>
+			<rank_first_player>文曲星下凡！{r;%d;%s;%d}博学多才，正处于答题榜榜首。</rank_first_player>
+			<find_lover>双修成功！{r;%d;%s;%d}与{r;%d;%s;%d}相互倾心，增进感情，结伴共处。</find_lover>
+		</Hotspring>
+
+		<Item>
+			<equip_up_star>{showpos;2} {r;%d;%s;%d} 一声怒吼，把{eq;%d;%s}升星到{wordsColor;ffff37;%d级}，战力大幅提升！{openLink;6}</equip_up_star>
+			<equip_upstar_total>{showpos;3} {r;%d;%s;%d} 一声怒吼，将全身装备升星到{wordsColor;ffff37;%d级}，激活了{taozhuang;%d;%d}！{openLink;6}</equip_upstar_total>
+		    <equip_shenzhu_total>{showpos;3} {r;%d;%s;%d} 一声怒吼，将全身装备神铸到{wordsColor;ffff37;%d级}！{openLink;19}</equip_shenzhu_total>
+		    <equip_shenzhu_up_shen_level>{r;%d;%s;%d}一声怒吼，将{eq;%d;%s}神铸至{wordsColor;ffff37;%d}级，装备属性提升{wordsColor;ffff37;%d}%%</equip_shenzhu_up_shen_level>
+			<equip_strengthen>{showpos;2} {r;%d;%s;%d} 一声怒吼，把{eq;%d;%s}强化到{wordsColor;ffff37;%d级}，战力大幅提升！{openLink;3}</equip_strengthen>
+			<equip_uplevel>{showpos;2} {r;%d;%s;%d} 一声怒吼，装备升级成功获得了{eq;%d;%s}，来顶礼膜拜吧！{openLink;18}</equip_uplevel>
+			<pick>{r;%d;%s;%d}人品爆发！获得了{monster;%d;ffff37}掉落的{i;%d}！令人羡慕！</pick>
+			<pick_equipment>{r;%d;%s;%d}人品爆发！获得了{monster;%d;ffff37}掉落的{eq;%d;%s}！令人羡慕！</pick_equipment>
+			<pick_equipment_send_to_guild>{r;%d;%s;%d}在{point;%s;%d;%d;%d;%d}击杀{monster;%d}，爆出{eq;%d;%s}，快来膜拜我吧！</pick_equipment_send_to_guild>
+			<equip_strength_total>{showpos;3} {r;%d;%s;%d} 一声怒吼，将全身装备强化到{wordsColor;ffff37;%d级}，激活了{taozhuang;%d;%d}！{openLink;3}</equip_strength_total>
+			<equip_compound_1>{r;%d;%s;%d}将{eq;%d;%s}进阶为{eq;%d;%s}，战力大幅提升！{openLink;93}</equip_compound_1>
+			<equip_compound_2>{r;%d;%s;%d}将{eq;%d;%s}进阶为%d星{eq;%d;%s}，战力大幅提升！{openLink;93}</equip_compound_2>
+			<stone_up_level>突破自我！{r;%d;%s;%d}成功激活%d级宝石套装，战力再度突飞猛进！{openLink;20}</stone_up_level>
+			<stone_up_level_single_part>{showpos;3} {r;%d;%s;%d} 一声怒吼，把{stone;%d}升级到{wordsColor;ffff37;%d级}，战力大幅提升！{openLink;20}</stone_up_level_single_part>
+			<stone_up_level_consume_has_diamond>本次升级消耗:元宝*%d</stone_up_level_consume_has_diamond>
+			<stone_up_level_consume>本次升级消耗:</stone_up_level_consume>
+			<eternity_up_level>{r;%d;%s;%d}锻造{eq;%d;%s}到套装%d阶，战力超凡！{openLink;97}</eternity_up_level>
+			<eternity_suit>{r;%d;%s;%d}激活了%d转套装，战力大幅提升！{openLink;97}</eternity_suit>
+			<lianhun_uplevel>一发入魂，{r;%d;%s;%d}将{lianhun_level;%d;%d}升级为{lianhun_level;%d;%d}，战力超凡！{openLink;118}</lianhun_uplevel>
+			<lianhun_suit_uplevel>惊天地泣鬼神！{r;%d;%s;%d}激活一套{lianhun_suit;%d}装备，习得超强鬼魂技能，战力巨幅提升！{openLink;118}</lianhun_suit_uplevel>
+		</Item>
+
+		<Role>
+			<zhuanzhi>天地变色，风起云涌！{r;%d;%s;%d} 完成了飞仙试炼，转职成为{prof;%d}！</zhuanzhi>
+			<change_prof>风起云涌、天雷地动，{r;%d;%s;%d}{prof;%d}领法旨浴火重生，转职成为{prof;%d},请大家奔走相告。</change_prof>
+		</Role>
+
+		<Mount>
+			<mount_upgrade>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的坐骑成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}【{mount;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;4}</mount_upgrade>
+			<mount_fly_up>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的坐骑成功飞升至{chinese_num;%d}{wordsColor;ffff00;阶}【{mountfly;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;45}</mount_fly_up>
+			<qibing_upgrade>{showpos;2} 风云突变,{r;%d;%s;%d}坐骑精魄打造成功，将坐骑精魄进阶为{chinese_num;%d}{wordsColor;ffff00;阶}·{qibing;%d}，战力大幅提升！{openLink;64}</qibing_upgrade>
+			<mount_active_content>恭喜{r;%d;%s;%d}获得{mount;%d}的认可，成为他忠实的伙伴！</mount_active_content>
+		</Mount>
+
+		<YaoShi>
+			<yaoshi_upgrade>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的腰饰成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}【{yaoshi;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;120}</yaoshi_upgrade>
+		</YaoShi>
+
+		<TouShi>
+			<toushi_upgrade>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的头饰成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}【{toushi;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;121}</toushi_upgrade>
+		</TouShi>
+
+		<QiLinBi>
+			<qilinbi_upgrade>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的麒麟臂成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}【{qilinbi;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;122}</qilinbi_upgrade>
+		</QiLinBi>
+
+		<Mask>
+			<mask_upgrade>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的面具成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}【{mask;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;123}</mask_upgrade>
+		</Mask>
+
+		<XianBao>
+			<xianbao_upgrade>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的仙宝成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}【{xianbao;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;124}</xianbao_upgrade>
+		</XianBao>
+
+		<LingZhu>
+			<lingzhu_upgrade>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的灵珠成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}【{lingzhu;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;125}</lingzhu_upgrade>
+		</LingZhu>
+
+		<Mojie>
+			<mojie_uplevel>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的{mojie;%d;%d}成功升级至{wordsColor;00ff00;%d}{wordsColor;00ff00;级}，战斗力直线飙升，来顶礼膜拜吧！</mojie_uplevel>
+		</Mojie>
+
+		<WingInfo>
+			<wing_upgrade>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的羽翼成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}【{wing;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;22}</wing_upgrade>
+			<wing_active_content>恭喜{r;%d;%s;%d}激活{wing;%d}，战力急速暴涨！</wing_active_content>
+			<jinhua_upgrade_content>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的羽翼成功进阶至{chinese_num;%d}{wordsColor;ffff37;阶}【{wing;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;22}</jinhua_upgrade_content>
+		</WingInfo>
+
+		<XiannvInfo>
+			<xiannv_active_content>恭喜{r;%d;%s;%d}遇到{xiannv_name;%d}，陪伴他闯荡仙侠世界！</xiannv_active_content>
+			<xiannv_shengwu_miling>{r;%d;%s;%d}人品大爆发，在神器觅灵中集齐六个灵，获得%d灵液，真是振奋人心！</xiannv_shengwu_miling>
+			<xiannv_shengwu_upgrade>恭喜{r;%d;%s;%d}，伙伴神器中的{xiannv_shengwu;%d}提升到了{wordsColor;ffff00;%d级}，获得伙伴的眷顾，增加大量战力{openLink;98}</xiannv_shengwu_upgrade>
+			<xiannv_shengwu_skill_upgrade>技能觉醒，{r;%d;%s;%d}把神器技能：{xiannv_shengwu_skill;%d}提升到了{wordsColor;ffff00;%d级}，太强大了！！{openLink;98}</xiannv_shengwu_skill_upgrade>
+			<xiannv_gongming_upgrade>恭喜{r;%d;%s;%d}，伙伴共鸣升到了{wordsColor;ffff00;%d级}，伙伴产生了共鸣，属性大幅度地提升{openLink;99}</xiannv_gongming_upgrade>
+		</XiannvInfo>
+
+		<HaloInfo>
+			<halo_upgrade>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的光环成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}【{halo;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;23}</halo_upgrade>
+		</HaloInfo>
+
+		<ShengongInfo>
+			<shengong_upgrade>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的光环成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}【{shengong;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;24}</shengong_upgrade>
+		</ShengongInfo>
+
+		<ShenyiInfo>
+			<shenyi_upgrade>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的法阵成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}【{shenyi;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;26}</shenyi_upgrade>
+		</ShenyiInfo>
+
+		<FightMountInfo>
+			<fight_mount_upgrade>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的战骑成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}【{fightmount;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;27}</fight_mount_upgrade>
+		</FightMountInfo>
+
+		<FootPrint>
+			<footprint_upgrade>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的足迹成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}【{footprint;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;103}</footprint_upgrade>
+		</FootPrint>
+
+		<ImgFuling>
+			<skill_level_up>{r;%d;%s;%d}成功激活了%d个{img_fuling_type;%d}幻化形象，激活了{img_fuling_skill_index;%d}技能，战斗力大幅提升{openLink;111}</skill_level_up>
+			<level_up>{r;%d;%s;%d}的{img_fuling_type;%d}赋灵等级提升到了%d级，战力大幅提升{openLink;111}</level_up>
+		</ImgFuling>
+		<Cloak>
+			<cloak_uplevel>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的披风等级提升至%d级，战斗力直线飙升，来顶礼膜拜吧！{openLink;106}</cloak_uplevel>
+			<cloak_image>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的披风等级提升至%d级，激活形象【{cloak;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;106}</cloak_image>
+		</Cloak>
+
+		<ShenBingInfo>
+			<shenbing_level_up>{r;%d;%s;%d}将神兵升级到%d级，战斗力大幅提升！{openLink;78}</shenbing_level_up>
+			<upgrade_content>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的神兵成功进阶至{chinese_num;%d}{wordsColor;ffff00;阶}，战斗力直线飙升，来顶礼膜拜吧！</upgrade_content>
+		</ShenBingInfo>
+
+		<LingChong>
+			<upgrade_content>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的灵童等级提升至%d阶，激活形象【{lingchong;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;130}</upgrade_content>
+		</LingChong>
+
+		<LingGong>
+			<upgrade_content>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的灵弓等级提升至%d阶，激活形象【{linggong;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;131}</upgrade_content>
+		</LingGong>
+
+		<LingQi>
+			<upgrade_content>{showpos;2} 惊闻一声天雷，{r;%d;%s;%d} 的灵骑等级提升至%d阶，激活形象【{lingqi;%d}】，战斗力直线飙升，来顶礼膜拜吧！{openLink;132}</upgrade_content>
+		</LingQi>
+
+		<Mentality>
+			<gengu_broadcast>{showpos;2} {r;%d;%s;%d} 天赋绝顶，全身根骨达到{wordsColor;ffff37;%d级}，突破到{gengu_title;%d}，战力直线飙升！令人妒忌！{openLink;15}</gengu_broadcast>
+			<mentality_upgrade_max>{showpos;2} {r;%d;%s;%d} 真气充沛，全身经脉达到{wordsColor;ffff37;%d级}，达到{jingmai_title;%d}境界，战力直线飙升！令人向往！{openLink;16}</mentality_upgrade_max>
+			<mentality_combine_upgrade>{showpos;2} {r;%d;%s;%d}与{mentality_combine_type;%d}销魂合体，亲密度达到{mentality_combine_level;%d}，羡煞旁人。{openLink;10}</mentality_combine_upgrade>
+			<mentality_combine_learn_skill>{showpos;2} {r;%d;%s;%d}令{mentality_combine_type;%d}娇喘连连，亲密度达到{mentality_combine_level;%d}，激活了{mentality_combine_skill;%d}仙女技能。{openLink;10}</mentality_combine_learn_skill>
+		</Mentality>
+
+		<Sundry>
+			<helpful_reward_subject>好人奖励</helpful_reward_subject>
+			<helpful_reward_content>由于你在组队副本中乐于助人，甘于奉献，积极帮助低等级玩家成长，系统奖励你好人礼包一份！</helpful_reward_content>
+			<bekilled_notice_subject>被杀通知</bekilled_notice_subject>
+			<bekilled_notice_content>你被玩家{r;%d;%s;%d}杀死了，来日必将报仇雪恨！</bekilled_notice_content>
+			<evil_bekilled_notice_content>你被玩家{r;%d;%s;%d}杀死了，损失了%d经验。对方获得大量经验，来日必将报仇雪恨！</evil_bekilled_notice_content>
+			<flower_notice>{showpos;1} {r;%d;%s;%d}被{r;%d;%s;%d}的魅力倾倒，向{r;%d;%s;%d}赠送了{i;%d}，向全世界宣告对{r;%d;%s;%d}的倾慕之情。</flower_notice>
+			<flower_notice_anonymity>{showpos;1} {wordsColor;F540F1;鲜花漫天飞舞，神秘人向}{r;%d;%s;%d}{wordsColor;F540F1;赠送了}{i;%d}{wordsColor;F540F1;，代表着浓浓的爱意}</flower_notice_anonymity>
+			<be_killed_and_drop_sz_mail_content>玩家{r;%d;%s;%d}击杀了你，夺走了你的仙缘装备{i;%d}x%d！君子报仇，十年未晚！</be_killed_and_drop_sz_mail_content>
+		</Sundry>
+
+		<OpenRandGift>
+			<randgift_1>{r;%d;%s;%d} 欢欢喜喜的打开一颗 {i;%d} ，意外发现了里面含有珍贵的 {i;%d} ，真是人品爆发啊！</randgift_1>
+			<randgift_2>{r;%d;%s;%d} 小心翼翼地拆开 {i;%d} ，意外发现了珍贵的 {i;%d} ，真是鸿运当头啊！</randgift_2>
+		</OpenRandGift>
+
+		<SuccNotice>
+			<mentility_lift>{r;%d;%s;%d}人品爆发，修炼根骨成功，将{mentality;%d}{wordsColor;ffff37;根骨}提升到{wordsColor;ffff37;%d级}{openLink;15}</mentility_lift>
+		</SuccNotice>
+		<ErrorNotice>
+			<enter_scene_limit_level>您未达到等级要求，无法进入该场景</enter_scene_limit_level>
+			<enter_fb_limit_level>需要{role_level;%d}才能进入该副本！</enter_fb_limit_level>
+			<lack_item>{i;%d}不足</lack_item>
+		</ErrorNotice>
+
+		<RoleResetName>
+			<role_rename_notice>玩家[{r;%d;%s;%d}]已改名为[{r;%d;%s;%d}]，请大家奔走相告！</role_rename_notice>
+			<role_rename_subject>好友改名通知</role_rename_subject>
+			<role_rename_content>你的好友{wordsColor;ffd493;[%s]}已改名为{wordsColor;ffd493;[%s]}。</role_rename_content>
+		</RoleResetName>
+
+		<RoleSetSex>
+			<role_set_sex_notice>{wordsColor;F540F1;天地雷动，逆转阴阳，}{r;%d;%s;%d}{wordsColor;F540F1;成功变为异性职业！}</role_set_sex_notice>
+			<role_set_sex_subject>好友变性通知</role_set_sex_subject>
+			<role_set_sex_content>你的好友{r;%d;%s;%d}已经成功变性，开启了一段新的仙途</role_set_sex_content>
+		</RoleSetSex>
+
+		<FamousMan>
+			<famous_man_type_1>祝贺玩家{r;%d;%s;%d}等级最先达到{role_level;%d}级，登入名人堂，垂名青史</famous_man_type_1>
+			<famous_man_type_2>祝贺玩家{r;%d;%s;%d}坐骑最先达到{chinese_num;%d}阶，登入名人堂，垂名青史</famous_man_type_2>
+			<famous_man_type_3>祝贺玩家{r;%d;%s;%d}羽翼最先达到{chinese_num;%d}阶，登入名人堂，垂名青史</famous_man_type_3>
+			<famous_man_type_4>祝贺玩家{r;%d;%s;%d}最先集齐{chinese_num;%d}件{chinese_num;%d}阶红色装备，登入名人堂，垂名青史</famous_man_type_4>
+			<famous_man_type_5>祝贺玩家{r;%d;%s;%d}爬塔最先通关%d层，登入名人堂，垂名青史</famous_man_type_5>
+			<famous_man_type_6>祝贺玩家{r;%d;%s;%d}最先激活伙伴{xiannv_name;%d}，登入名人堂，垂名青史</famous_man_type_6>
+			<famous_man_type_tuitu>玩家{r;%d;%s;%d}一路斩妖除魔，成功获得稀有称号{title;%d}</famous_man_type_tuitu>
+			<famous_man_type_suoyaota>玩家{r;%d;%s;%d}一路斩妖除魔，成功获得稀有称号{title;%d}</famous_man_type_suoyaota>
+		</FamousMan>
+
+		<HuSong>
+			<accept_notice>{r;%d;%s;%d}仙女护送，开始护送{wordsColor;ffff00;红色仙女}，财运大增，羡煞旁人！{openLink;5} </accept_notice>
+			<double_reward>{r;%d;%s;%d}人品爆发，护送翻牌获得{wordsColor;ffff00;暴击奖励}，羡煞旁人。{openLink;5}</double_reward>
+			<rob_notice>{r;%d;%s;%d}成功截杀{r;%d;%s;%d}的护送的仙女，获得丰厚奖励！</rob_notice>
+			<berob_mail>
+				<subject>被拦截通知</subject>
+				<content>很不幸，你护送仙女时，被{r;%d;%s;%d}盯上，拦截了你护送的仙女，抢走你部分奖励。希望你早日增强实力，加油！</content>
+			</berob_mail>
+			<rob_mail>
+				<subject>护送拦截通知</subject>
+				<content>你成功拦截了{r;%d;%s;%d}护送的仙女，获得了丰厚奖励！</content>
+			</rob_mail>
+			<overtime_mail>
+				<subject>护送超时通知</subject>
+				<content>很遗憾！你在护送的时候太拖拉了，仙女货物已经过期！只能获得一半奖励了呢，下次记得要按时护送达目的地哦！</content>
+			</overtime_mail>
+			<refresh_comsume>共消耗%d个刷镖令，%d元宝</refresh_comsume>
+		</HuSong>
+
+		<EquipFB>
+			<team_jump_mail_subject>跳层礼包</team_jump_mail_subject>
+			<team_jump_mail_content>您在【须臾幻境副本】中成功跳过%d~%d层，获得【{i;%d}】。</team_jump_mail_content>
+			<team_notice>%s大展身手，顺利通关{wordsColor;#ffff00;须臾幻境%d层}，斩获大量宝物！{openLink;114}</team_notice>
+			<equip_fb_subject>通关奖励</equip_fb_subject>
+			<equip_fb_mail_content>你在【剧情副本】中成功通过 第 %d 章 第 %d 关，请接收奖励</equip_fb_mail_content>
+		</EquipFB>
+
+		<pvp_zhanchang>
+			<liangzhan_notice1>{showpos;2} {r;%d;%s;%d} {wordsColor;b7d3f9;正在大杀特杀,连续斩杀}{wordsColor;33e45d;%d名}{wordsColor;b7d3f9;对手!}{zc_guolv;5;8;9}</liangzhan_notice1>
+			<liangzhan_notice2>{showpos;1} {r;%d;%s;%d} {wordsColor;b7d3f9;已经主宰比赛,连续斩杀}{wordsColor;33e45d;%d名}{wordsColor;b7d3f9;对手!}{zc_guolv;5;8;9}</liangzhan_notice2>
+			<liangzhan_notice3>{showpos;2} {r;%d;%s;%d} {wordsColor;b7d3f9;杀人如麻,连续斩杀}{wordsColor;33e45d;%d名}{wordsColor;b7d3f9;对手!}{zc_guolv;5;8;9}</liangzhan_notice3>
+			<liangzhan_notice4>{showpos;1} {r;%d;%s;%d} {wordsColor;b7d3f9;已经无人能挡,连续斩杀}{wordsColor;33e45d;%d名}{wordsColor;b7d3f9;对手!}{zc_guolv;5;8;9}</liangzhan_notice4>
+			<liangzhan_notice5>{showpos;2} {r;%d;%s;%d} {wordsColor;b7d3f9;正在疯狂杀戮,连续斩杀}{wordsColor;33e45d;%d名}{wordsColor;b7d3f9;对手!}{zc_guolv;5;8;9}</liangzhan_notice5>
+			<liangzhan_notice6>{showpos;1} {r;%d;%s;%d} {wordsColor;b7d3f9;如妖怪般杀戮,连续斩杀}{wordsColor;33e45d;%d名}{wordsColor;b7d3f9;对手!}{zc_guolv;5;8;9}</liangzhan_notice6>
+			<liangzhan_notice7>{showpos;2} {r;%d;%s;%d} {wordsColor;b7d3f9;如神般杀戮,连续斩杀}{wordsColor;33e45d;%d名}{wordsColor;b7d3f9;对手!}{zc_guolv;5;8;9}</liangzhan_notice7>
+			<liangzhan_notice8>{showpos;1} {r;%d;%s;%d} {wordsColor;b7d3f9;已经超神了,连续斩杀}{wordsColor;33e45d;%d名}{wordsColor;b7d3f9;对手!}{zc_guolv;5;8;9}</liangzhan_notice8>
+			<lianzhan_notice>{wordsColor;b7d3f9;战神降临！}{r;%d;%s;%d}{wordsColor;b7d3f9;取得}{wordsColor;ffff00;%d}{wordsColor;b7d3f9;连决胜，连斩}{wordsColor;ffff00;%d}{wordsColor;b7d3f9;名对手！}</lianzhan_notice>
+			<stop_lianzhan_notice>{showpos;2} {wordsColor;b7d3f9;胜者为王！}{r;%d;%s;%d} {wordsColor;b7d3f9;终结了}{r;%d;%s;%d} {wordsColor;b7d3f9;的}{wordsColor;ffff00;%d}{wordsColor;b7d3f9;连杀，威武霸气！}{zc_guolv;5;8;9}</stop_lianzhan_notice>
+		</pvp_zhanchang>
+
+		<XianMengZhan>
+			<reward_subject>仙盟争锋奖励</reward_subject>
+			<reward_content>恭喜你的仙盟获得仙盟争锋{wordsColor;ffff00;第%d名}， 发放奖励以表鼓励！</reward_content>
+			<reward_guild_in_rank_content>为了表彰你所在的仙盟在仙盟争锋排行榜中夺得了第{chinese_num;%d}名，特此给仙盟参与成员发放奖励。</reward_guild_in_rank_content>
+			<reward_guild_not_in_rank_content>感谢你参与此次的仙盟争锋活动，由于你所在的仙盟未能取得奖励排名，特此发放安慰奖励。</reward_guild_not_in_rank_content>
+			<occupy_center_area_notice>{wordsColor;ffff00;【%s】}成功占领了{wordsColor;ffff00;中央大据点}，其所有成员将可持续获得大量积分！{zc_guolv;17}</occupy_center_area_notice>
+			<occupy_defend_area_notice>{wordsColor;ffff00;【%s】}成功占领了{defend_area;%d}{wordsColor;ffff00;之据点}，其所有成员将可持续获得积分！{zc_guolv;17}</occupy_defend_area_notice>
+			<occupy_guild_defend_area_notice>{wordsColor;ffff00;【%s】}成功占领{wordsColor;ffff00;【%s】}的{defend_area;%d}{wordsColor;ffff00;之据点}，其所有成员将可持续获得积分！{zc_guolv;17}</occupy_guild_defend_area_notice>
+			<call_danyao_boss_notice>{showpos;1}{wordsColor;ffff00;【%s】}召唤了{monster;%d}，{monster;%d}将为{wordsColor;ffff00;【%s】}的成员带来胜利！{zc_guolv;17}</call_danyao_boss_notice>
+			<use_danyao_notice>提交丹药成功，获得%d积分，%d仙力</use_danyao_notice>
+			<kill_notice>击杀一名敌人，获得%d积分</kill_notice>
+			<xianmengzhan_standy>{wordsColor;ffff00;仙盟争锋}即将开始，请各仙盟的盟友做好战斗准备！</xianmengzhan_standy>
+			<xianmengzhan_start>{wordsColor;ffff00;仙盟争锋}已经开始，请各仙盟的仙友火速进战场！夺取{wordsColor;ffff00;海量仙盟贡献}和{wordsColor;ffff00;仙魂}！</xianmengzhan_start>
+			<xianmengzhan_close>{wordsColor;ffff00;仙盟争锋}已经结束，恭喜仙盟{wordsColor;ffff00;【%s】}夺得冠军！各位仙友获得的贡献可前往升级仙术！</xianmengzhan_close>
+			<join_reward_subject>仙盟积分奖</join_reward_subject>
+			<join_reward_content>感谢你参与仙盟战，给予仙盟巨大的帮助！</join_reward_content>
+			<relive_cd_left>%d秒后可原地复活</relive_cd_left>
+			<lost_defend_notice>你的据点被%s仙盟占领了</lost_defend_notice>
+		</XianMengZhan>
+
+		<GuildBattle>
+			<guildbattle_close>{wordsColor;ffff00;仙盟争霸}已经结束，恭喜仙盟{wordsColor;ffff00;【%s】}夺得本届仙盟霸主！</guildbattle_close>
+			<guildbattle_rankreward_guild>恭喜你的仙盟在本届仙盟争霸中获得第{chinese_num;%d}名，以下是你在本次活动获得的奖励！</guildbattle_rankreward_guild>
+			<guildbattle_rankreward_person>以下是你在本届仙盟争霸活动获得的积分奖励！</guildbattle_rankreward_person>
+			<guildbattle_rankreward_open_server>恭喜你的仙盟在本届仙盟争霸中获得第一名，以下是你在本次开服争霸活动获得的奖励！</guildbattle_rankreward_open_server>
+			<monster_refresh_prepare_notice>{wordsColor;33e45d;%d}{wordsColor;f08229;秒后刷新}{monster;%d}</monster_refresh_prepare_notice>
+			<monster_refresh_notice>{monster;%d}{wordsColor;f08229;已刷新}</monster_refresh_notice>
+			<kill_boss_notice>{wordsColor;b7d3f9;经过一番血战，}{wordsColor;ffff00;%s}{wordsColor;b7d3f9;仙盟成功占据了一处}{wordsColor;ffff00;据点}{wordsColor;b7d3f9;！}</kill_boss_notice>
+			<get_glod_box_notice>{r;%d;%s;%d}{wordsColor;b7d3f9;手起刀落，将}{r;%d;%s;%d}{wordsColor;b7d3f9;当场击杀，成功抢得}{wordsColor;f08229;黄金宝箱}</get_glod_box_notice>
+			<commit_glod_box_notice>{r;%d;%s;%d}{wordsColor;b7d3f9;成功护送}{wordsColor;f08229;黄金宝箱}{wordsColor;b7d3f9;，为仙盟获得大量物资积分}</commit_glod_box_notice>
+			<first_guild>{wordsColor;b7d3f9;各大仙盟正在浴血厮杀！当前处于领先的位置的是}{wordsColor;ffff00;%s}{wordsColor;b7d3f9;仙盟。}</first_guild>
+			<best_killer>杀人如麻！{r;%d;%s;%d}如杀神附体，击杀了{wordsColor;ffff00;%d}个对手。</best_killer>
+			<fetch_target_reward>{wordsColor;b7d3f9;经过一番血战！恭喜}{r;%d;%s;%d}{wordsColor;b7d3f9;积分达}{wordsColor;ffff00;%d}{wordsColor;b7d3f9;,领取了丰厚个人奖励！}</fetch_target_reward>
+			<point_boss_blood_notice>{wordsColor;ffff00;%s}{wordsColor;b7d3f9;仙盟据点血量低于}{wordsColor;ffff00;20%}{wordsColor;b7d3f9;，请立即前往争夺！}</point_boss_blood_notice>
+			<server_reward_content>你的仙盟在跨服六界战场中表现良好，获得了参与奖励</server_reward_content>
+			<guild_reward_content>你的仙盟在跨服六界战场中表现出色，成功占领了城邦，获得了占领奖励</guild_reward_content>
+	  	    <on_attack_warning>{wordsColor;ff0000;仙盟占领的旗帜正在受到攻击，请及时前往守卫！}</on_attack_warning>
+			<on_flag_hp_warning>{wordsColor;ff0000;旗帜血量剩余%d%%，请及时前往守卫！}</on_flag_hp_warning>
+		</GuildBattle>
+
+		<TerritoryWar>
+			<territorywar_kill_role>{r;%d;%s;%d}击杀了{r;%d;%s;%d}</territorywar_kill_role>
+			<territorywar_result>恭喜你仙盟在领土战中成功占领了{territory;%d}，请查收奖励！</territorywar_result>
+			<territorywar_rankreward_open_server>恭喜你的仙盟在本届领土战中获得第一名，以下是你在本次开服争霸活动获得的奖励！</territorywar_rankreward_open_server>
+			<monster_build_be_attack>{monster;%d}{wordsColor;f08229;正在受到攻击，请立即支援}</monster_build_be_attack>
+			<monster_build_be_kill>{monster;%d}{wordsColor;f08229;已被摧毁}</monster_build_be_kill>
+			<center_build_be_occupy_my_side>{wordsColor;f08229;我方已成功占领}{monster;%d}</center_build_be_occupy_my_side>
+			<center_build_be_occupy_other_side>{wordsColor;f08229;敌方已占领}{monster;%d}</center_build_be_occupy_other_side>
+			<first_guild>强强对决！当前处于领先的位置的是%s阵营。</first_guild>
+			<best_killer>杀人如麻！{r;%d;%s;%d}如杀神附体，击杀了%d个对手。</best_killer>
+			<fetch_target_reward>厚积薄发！恭喜{r;%d;%s;%d}积分达%d,领取了丰厚个人奖励！</fetch_target_reward>
+		</TerritoryWar>
+
+		<NationalBoss>
+			<reward_subject>魔神禁域奖励</reward_subject>
+			<reward_content_top10>恭喜你在魔神禁域活动中伤害排名第%d，对你发放以下奖励！</reward_content_top10>
+			<reward_content_other>你在魔神禁域活动中表现出色，对你发放以下奖励！</reward_content_other>
+			<kill_boss>{r;%d;%s;%d}奋力一击，击杀了{monster;%d}！</kill_boss>
+			<task_reward_subject>魔神禁域任务奖励</task_reward_subject>
+			<task_reward_content>恭喜你在魔神禁域活动中，造成%d伤害，达成%d档奖励，对你发放以下奖励！</task_reward_content>
+			<ActivityBossEnd>魔神禁域活动已经结束，对BOSS伤害最高的前%d位仙友分别是%s</ActivityBossEnd>
+		</NationalBoss>
+
+		<VipInfo>
+			<vip_uplevel>{showpos;2} {r;%d;%s;%d}豪掷万金，成为尊贵的{wordsColor;ffff00;VIP %d}，获得大量特权！{openLink;25}</vip_uplevel>
+			<vip_uplevel_personal>恭喜你成为VIP%d！</vip_uplevel_personal>
+			<gold_vip_active_content> 恭喜{r;%d;%s;%d}激活“{wordsColor;ffff00;黄金会员}”，获得{wordsColor;00ff00;50%%经验加成、自动拾取功能、极品称号}等会员资格！</gold_vip_active_content>
+			<time_limit_vip_active_content> 恭喜{r;%d;%s;%d}激活“{wordsColor;ffff00;体验VIP}”，获得{wordsColor;00ff00;30%%经验加成、自动传送功能}，仙侠世界任我遨游！</time_limit_vip_active_content>
+			<channel_chat_vip_limit_tips>{wordsColor;ffff00;请充值提升至vip%d级开启聊天}</channel_chat_vip_limit_tips>
+		</VipInfo>
+
+		<ActivityZhuxie>
+			<boss_flush>{showpos;3} 突然天地变色，{wordsColor;ffff37;%s}率领众妖前来神魔之井抢夺资源！请众仙友合力将其击杀！{activityPos;%d;%d;%d;1}</boss_flush>
+			<kill_boss>{r;%d;%s;%d}大显神通，斩杀了神魔之井妖魔将领{wordsColor;ffff37;%s}，从身上搜出了极其珍贵的宝物！</kill_boss>
+			<task_reward_subject>神魔之井任务奖励</task_reward_subject>
+			<task_reward_content>你在神魔之井中完成了任务但未领取奖励，现给你补发奖励！</task_reward_content>
+			<rob_task_notice>{r;%d;%s;%d}击杀了{r;%d;%s;%d}，并抢走其背包中的{zhuxie_task_item;%d}，距完成任务又进了一步！</rob_task_notice>
+		</ActivityZhuxie>
+
+		<TurnTable>
+				<get_great_gift>恭喜 {r;%d;%s;%d}鸿运当头，在{i;%d}中抽到{i;%d}</get_great_gift>
+				<millionaire>恭喜 {r;%d;%s;%d}鸿运当头，在大富豪活动中抽到大富豪</millionaire>
+		</TurnTable>
+
+		<DailyTask>
+			<task_finish_subject>日常任务完成额外奖励</task_finish_subject>
+			<task_finish_content>你已经完成今日所有日常任务，以下是你获得的额外奖励！</task_finish_content>
+		</DailyTask>
+
+		<PaohuanTask>
+			<task_phase_finish_subject>跑环任务阶段奖励</task_phase_finish_subject>
+			<task_phase_finish_content>以下是你在跑环中额外获得的奖励！</task_phase_finish_content>
+			<task_finish_notice>恭喜{r;%d;%s;%d}完成每日跑环任务，获得大量女娲石和珍贵商城道具奖励！</task_finish_notice>
+		</PaohuanTask>
+
+		<WeekPaohuan>
+			<finish_reward_mail_content>亲爱的玩家，您完成周跑环任务的奖励，由于背包空间不足，特此邮件补发！请注意查收！</finish_reward_mail_content>
+			<extra_reward_mail_content>亲爱的玩家，以下是您完成周跑环任务的额外奖励！</extra_reward_mail_content>
+		</WeekPaohuan>
+
+		<GongChengZhan>
+			<finish_occupy_notice>{showpos;3} {wordsColor;ffff00;【攻城战】}已经结束，{guildinfo;%d;%s}成功占领王城！{r;%d;%s;%d}成为了新的{wordsColor;ffff00;王城城主}，令人羡慕！</finish_occupy_notice>
+			<zhangong_reward_content>恭喜你在攻城战中达到战功：%d，对你发放以下奖励。</zhangong_reward_content>
+			<win_huiyuan_reward_content>恭喜你所在的仙盟占据王城，为表彰你的战功，对你发放会员奖励。</win_huiyuan_reward_content>
+			<win_huizhang_reward_content>恭喜你的仙盟占据王城雄霸天下，斩获大量资源，请再接再厉，再创佳绩。</win_huizhang_reward_content>
+			<last_chenzhu_reward_content>恭喜你所在的仙盟在攻城战中最后守住了战旗，为表彰你的战功，对你发放以下奖励。</last_chenzhu_reward_content>
+			<fail_reward_content>鉴于你参与攻城战为仙盟做出的巨大贡献，特此对你发放以下奖励。</fail_reward_content>
+			<gcz_rankreward_open_server>恭喜你的仙盟在本届攻城战中获得第一名，以下是你在本次开服争霸活动获得的奖励！</gcz_rankreward_open_server>
+			<gcz_pomen_shou_notice>{wordsColor;f08229;城门已被攻破，请立即回访，守护旗帜。}</gcz_pomen_shou_notice>
+			<gcz_pomen_gong_notice>{wordsColor;f08229;城门已被攻破，请前往城池中央争夺旗帜。}</gcz_pomen_gong_notice>
+			<gcz_zhanqi_notice>{wordsColor;f08229;恭喜}{guildinfo;%d;%s}{wordsColor;f08229;仙盟玩家齐心协力成功占领皇城！}</gcz_zhanqi_notice>
+			<first_guild>强强对决！当前处于领先的位置的是%s阵营。</first_guild>
+			<best_killer>杀人如麻！{r;%d;%s;%d}如杀神附体，击杀了%d个对手。</best_killer>
+			<fetch_target_reward>厚积薄发！恭喜{r;%d;%s;%d}积分达%d,领取了丰厚个人奖励！</fetch_target_reward>
+		</GongChengZhan>
+
+		<Shenge>
+			<chou_jiang_msg>心诚则灵！{r;%d;%s;%d}在玄图祈福中获得{shenge;%d}，掌控玄力，战力大涨！{openLink;79}</chou_jiang_msg>
+			<shenge_combine_msg>{r;%d;%s;%d}人品爆炸，通过玄图合成获得{shenge;%d}！{openLink;80}</shenge_combine_msg>
+			<shenge_total_level>厚积薄发！恭喜{r;%d;%s;%d}把玄图总等级提升至%d，战力大大提升！{openLink;89}</shenge_total_level>
+			<shenge_active_new_page>突破桎梏！恭喜{r;%d;%s;%d}玄图总等级达%d，激活第%d玄图页，开启新的篇章！</shenge_active_new_page>
+			<shenge_active_combine>拨弄乾坤！{r;%d;%s;%d}巧用神力，激活{shenge_combine;%d}组合，获得海量百分比战力加成！</shenge_active_combine>
+			<shenge_zhangkong_system_msg>{r;%d;%s;%d}将{zhangkong;%d}提升到%d阶，提高了对玄图的掌控能力，战力大幅提升！{openLink;95}</shenge_zhangkong_system_msg>
+			<shenge_xilian_system_msg>{r;%d;%s;%d}在{wordsColor;ffff00;玄图玄籍}中获得{wordsColor;00ff00;3}条最佳属性，激活特殊加成，战力涨不停，快来膜拜！{openLink;110}</shenge_xilian_system_msg>
+			<xuantu_cuilian_system_msg>恭喜{r;%d;%s;%d}玩家成功把{shenge;%d}玄图淬炼到%d级，战力再次突飞猛进！{openLink;117}</xuantu_cuilian_system_msg>
+		</Shenge>
+
+		<Xingzuo>
+			<xintu_finish_combine>{r;%d;%s;%d}机灵过人，拼出了灵阵{wordsColor;ffff37;%s}！{openLink;81}</xintu_finish_combine>
+			<xintu_finish_chapter>{r;%d;%s;%d}天马行空，完成了灵阵章节{wordsColor;ffff37;%s}！{openLink;81}</xintu_finish_chapter>
+			<xingzuo_update_limit>%s等级不足{wordsColor;DC143C;%d}，不能升级</xingzuo_update_limit>
+			<xingzuo_taozhuang>恭喜{r;%d;%s;%d}激活%d级套装{xingzuo_suit;%d},掌控星辰之力，实力飙升！</xingzuo_taozhuang>
+			<xingzuo_equip_level>{r;%d;%s;%d}精益求精，提升{xingzuo_equip;%d}装备总等级到%d级，战力再度突破！</xingzuo_equip_level>
+		</Xingzuo>
+
+		<runesystem>
+			<one_xunbao_notice>恭喜{r;%d;%s;%d}在符文铭刻中获得{i;%d}{openLink;71}</one_xunbao_notice>
+			<ten_xunbao_notice>恭喜{r;%d;%s;%d}在符文铭刻十次中获得{i;%d}{openLink;71}</ten_xunbao_notice>
+			<pass_layer>{r;%d;%s;%d}勇猛无敌，以横扫之势通关经验塔%d层，霸气凌然，令人敬服。</pass_layer>
+			<up_level_send_to_world>水滴石穿！{r;%d;%s;%d}成功把{i;%d}升至%d级，战力大增！</up_level_send_to_world>
+			<zhuling>{r;%d;%s;%d}成功将一个符文祭炼到{rune_zhuling;%d;%d}阶，战力大幅提升！{openLink;112}</zhuling>
+			<best_rune_activate>风云变色，符文醍醐灌顶，{r;%d;%s;%d}成功激活超级符文，符文基础属性暴涨%d%%，鬼神无不辟易！</best_rune_activate>
+			<rune_small_target>恭喜您在超级符文活动中完成小目标，这是您未领取的奖励，请注意查收！</rune_small_target>			
+		</runesystem>
+		
+		<xiannvsystem>
+			<xiannv_small_target>恭喜您在伙伴活动中完成小目标，这是您未领取的奖励，请注意查收！</xiannv_small_target>			
+		</xiannvsystem>
+
+		<GoldTurntable>
+			<gold_turntable_notice>恭喜{r;%d;%s;%d}在元宝转盘中获得海量元宝，一秒变土豪！快来看看吧！</gold_turntable_notice>
+		</GoldTurntable>
+
+		<MoJieFb>
+			<jinglingpian_reward_content>达成魔戒第%d章节任务%d：%s</jinglingpian_reward_content>
+		</MoJieFb>
+
+		<CombineServerActivity>
+			<all_role_subject>合服嘉年华全民奖励</all_role_subject>
+			<all_role_content>由于你的合服嘉年华全民奖励尚未领取，现系统给与自动发放！祝你游戏愉快~</all_role_content>
+			<DayChongzhiRewardSubject>合服每日充值奖励</DayChongzhiRewardSubject>
+			<DayChongzhiRewardContent>恭喜你今日累计充值满%d元宝，获得{i;%d}一份，内含珍贵道具奖励，祝你游戏愉快！</DayChongzhiRewardContent>
+			<DayChongzhiNotice>{r;%d;%s;%d}今日累计充值满%d元宝，获得{i;%d}一份！誓要放手大干！</DayChongzhiNotice>
+
+			<rank_reward_content>你在{csa_sub_type;%d}中获得了第%d名，特发此奖励！</rank_reward_content>
+			<rank_reward_notice_qianggou>恭喜%s在合服抢购活动中夺得第一，获得{i;%d}，羡煞旁人</rank_reward_notice_qianggou>
+
+			<gcz_winner_reward_content>恭喜你在合服活动第一场战争中夺得城主之位，获得全服唯一奖励，请及时查收！</gcz_winner_reward_content>
+			<gcz_winner_lover_reward_content>恭喜你的伴侣在合服活动第一场战争中夺得城主之位，获得全服唯一奖励，请及时查收！</gcz_winner_lover_reward_content>
+			<gcz_camp_reward_content>恭喜你所在的阵营在合服活动第一场攻城战争中夺得胜利，特发奖励，请及时查收！</gcz_camp_reward_content>
+			<xmz_winner_reward_content>恭喜你在合服活动第一场战争中夺得城主之位，获得全服唯一奖励，请及时查收！</xmz_winner_reward_content>
+			<xmz_guild_reward_content>恭喜你所在的仙盟在合活动第一场仙盟战争中夺得胜利，特发奖励，请及时查收！</xmz_guild_reward_content>
+			<gcz_winner_notice>发传闻：恭喜{r;%d;%s;%d}在合服活动第一场战争中夺得城主之位，获得全服唯一奖励，特此通报！</gcz_winner_notice>
+			<xmz_winner_notice>恭喜{r;%d;%s;%d}在合服活动第一仙盟争锋中成为最强盟主，获得全服唯一奖励，特此通报！</xmz_winner_notice>
+			<single_charge_reward_content>你在合服单笔充值活动中充值%d元宝，特此发放活动礼包奖励，请注意查收！</single_charge_reward_content>
+			<charge_reward_double_content>你在合服双倍充值活动中充值%d元宝，特此发放等额元宝奖励，请注意查收！</charge_reward_double_content>
+			<roll_reward_notice>{r;%d;%s;%d}人品爆发，在合服幸运转盘活动中获得{i;%d}，下一个会是你吗！</roll_reward_notice>
+			<boss_guild_rank_master_reward>恭喜你的仙盟在合服BOSS仙盟击杀榜荣获第一，特发此盟主奖励</boss_guild_rank_master_reward>
+			<boss_guild_rank_member_reward>恭喜你的仙盟在合服BOSS仙盟击杀榜荣获第一，特发此仙盟奖励</boss_guild_rank_member_reward>
+			<touzijihua_reward>你好，你在{wordsColor;ffff00;合服投资计划}中累计奖励未领取，现通过邮件发送，请注意查收！</touzijihua_reward>
+		</CombineServerActivity>
+
+		<QunXianLuanDou>
+			<WeakSideProtectNotice>{showpos;3} {qunxian_side;%d}和{qunxian_side;%d}开始结盟，击杀{qunxian_side;%d}的对手可获得双倍战场积分奖励！</WeakSideProtectNotice>
+			<ShengShiDisappear>{r;%d;%s;%d} 成功提交神石，获得了大量荣誉奖励！</ShengShiDisappear>
+			<first_side>强强对决！当前处于领先的位置的是{qunxian_side;%d}{wordsColor;ffff00;阵营}。</first_side>
+		</QunXianLuanDou>
+
+		<OpenGameActivity>
+			<Capability_Rank_Reward_Subject>开服活动战力排名奖励</Capability_Rank_Reward_Subject>
+			<Capability_Rank_Reward_Content>恭喜你在开服活动中战力排名第{wordsColor;ffff00;%d},特发此奖励表示鼓励！~</Capability_Rank_Reward_Content>
+
+			<Guild_Level_Rank_Reward_Content>恭喜你在开服活动中仙盟等级排名第{wordsColor;ffff00;%d},特发此奖励表示鼓励！~</Guild_Level_Rank_Reward_Content>
+			<Guild_World_Boss_Rank_Reward_Content>恭喜你在开服活动中仙盟击杀Boss排名第{wordsColor;ffff00;%d},特发此奖励表示鼓励！~</Guild_World_Boss_Rank_Reward_Content>
+		</OpenGameActivity>
+
+		<Shop>
+			<shop_buy_notice>{r;%d;%s;%d} 大手一挥，从商城购得了{i;%d}！</shop_buy_notice>
+		</Shop>
+
+		<YaoJiang>
+			<yaojiang_notice>{r;%d;%s;%d}人品大爆发！在{wordsColor;ffff37;幸运轮盘}中抽到了{i;%d}，旁人投来羡慕的眼光！</yaojiang_notice>
+		</YaoJiang>
+
+		<Marry>
+			<MarrySuccess>{showpos;1} {wordsColor;F540F1;恭喜}{r;%d;%s;%d}{wordsColor;F540F1;和}{r;%d;%s;%d}{wordsColor;F540F1;喜结连理，在游戏中找到了心中的TA}{marryzhunbei}</MarrySuccess>
+			<marry_reward_subject>结婚奖励</marry_reward_subject>
+			<marry_reward_content>一生中只有一次美梦实现的奇迹，你们的整个世界顿时变得绚丽新奇。我们在此为你送上{i;%d}，祝你婚姻幸福!</marry_reward_content>
+		</Marry>
+
+		<MonthCard>
+			<RewardSubjectOnBuy>至尊会员购买奖励标题</RewardSubjectOnBuy>
+			<RewardContentOnBuy>至尊会员购买奖励已发放，敬请查收。</RewardContentOnBuy>
+			<RewardSubjectPerDay>至尊会员每日奖励标题</RewardSubjectPerDay>
+			<RewardContentPerDay>至尊会员每日奖励已发放，感谢你对游戏的支持！</RewardContentPerDay>
+			<BuyMonthCard>{r;%d;%s;%d}豪气冲天，成了至尊会员，从此漫漫仙途，快意恩仇。{openLink;38}</BuyMonthCard>
+		</MonthCard>
+
+		<ChallengeField>
+			<LuckRewardSubject>排名竞技场幸运奖励</LuckRewardSubject>
+			<LuckRewardContent>排名竞技场幸运奖励内容</LuckRewardContent>
+
+			<RankRewardSubject>排名竞技场排名奖励</RankRewardSubject>
+			<RankRewardContent>恭喜你在竞技场中排第%d，先给你发放排名奖励！</RankRewardContent>
+
+			<RankDropSubject>排名竞技场排名掉落</RankDropSubject>
+			<RankDropContent>你在竞技场中的排位被{wordsColor;0000ff;%s}抢走！不是我的丝毫不取，是我的别人抢不走！</RankDropContent>
+
+			<RankPosNotice>本次竞技场排名前三的玩家分别是%s。</RankPosNotice>
+			<RankPosFirstChanged>{showpos;3} {r;%d;%s;%d}在1V1竞技场中击败了第%d名的{r;%d;%s;%d}，令人佩服！{openLink;94}</RankPosFirstChanged>
+			<LianShengNotice>{r;%d;%s;%d}越战越勇，在1V1竞技场中获得%d连胜！{openLink;94}</LianShengNotice>
+			<BestRankRewardContent>恭喜你在竞技场中挑战第%d名成功，上升%d名，特此发放挑战奖励</BestRankRewardContent>
+		</ChallengeField>
+		<Fighting>
+			<ChallengeRankRewardContent>恭喜你在决斗场的比赛中，表现突出，获得{wordsColor;ffff00;第%d名}，为此对你发放以下奖励！</ChallengeRankRewardContent>
+		</Fighting>
+		<Chongzhi>
+			<chongzhi_reward_subject>充值回馈</chongzhi_reward_subject>
+			<chongzhi_reward_content>恭喜！你成功充值{wordsColor;ffff00;%d}元宝， 额外获得{wordsColor;ffff00;%d}绑定元宝奖励，祝你游戏愉快~</chongzhi_reward_content>
+			<chongzhi_reward_gold_content>恭喜！你成功充值{wordsColor;ffff00;%d}元宝， 额外获得{wordsColor;ffff00;%d}绑定元宝奖励，祝你游戏愉快~</chongzhi_reward_gold_content>
+			<chongzhi_reward_coin_content>恭喜！你成功充值%d， 获得%d铜币额外奖励，祝你游戏愉快~</chongzhi_reward_coin_content>
+			<special_first_recharge_reward_content>这是你的首次充值奖励，请查收！</special_first_recharge_reward_content>
+			<daily_first_recharge_reward_content>你昨天每日首冲奖励未领取，特此补发！</daily_first_recharge_reward_content>
+			<daily_total_recharge_reward_content>这是你的累计充值奖励，请查收！</daily_total_recharge_reward_content>
+			<daily_total_recharge_send_to_world>天降大礼！{r;%d;%s;%d}今日累计充值达到%d，获得大量物品馈赠！令人羡慕！{openLink;77}</daily_total_recharge_send_to_world>
+			<first_chongzhi_reward_content>{r;%d;%s;%d}{wordsColor;ffff37;豪掷万金，获赠极致光武、清凉时装，威势滔天！}{openLink;46}</first_chongzhi_reward_content>
+			<zai_chongzhi_reward_content>{r;%d;%s;%d}{wordsColor;ffff37;再次豪掷万金，获得绝版光环足迹，威势滔天！}{openLink;46}</zai_chongzhi_reward_content>
+			<san_chongzhi_reward_content>{r;%d;%s;%d}{wordsColor;ffff37;再次豪掷万金，获得极品萌宠、珍品金蚕，威势滔天！}{openLink;46}</san_chongzhi_reward_content>
+			<total_chongzhi_reward_content>{r;%d;%s;%d}豪气冲天，累计充值达到了%d元宝，获得{i;%d}一份！誓要放手大干！</total_chongzhi_reward_content>
+			<danbi_chongzhi_reward_content>{r;%d;%s;%d}充值了%d元宝，领取了{i;%d}！{openLink;48}</danbi_chongzhi_reward_content>
+			<weeekday_chongzhi_reward_content>你昨天每日累计充值奖励未领取，特此补发！</weeekday_chongzhi_reward_content>
+			<daily_recharge_reward2_content>这是你的每日充值奖励，请查收！</daily_recharge_reward2_content>
+			<touzi>
+				<touzi_level>洞察先机！恭喜{r;%d;%s;%d}快人一步进行等级投资，10倍返利为冲级保驾护航！{openLink;82}</touzi_level>
+				<touzi_month_card>稳稳的幸福！恭喜{r;%d;%s;%d}进行月卡投资，每天登录满满的绑元送上门！{openLink;83}</touzi_month_card>
+			</touzi>
+			<zero_gift>无本生利！恭喜{r;%d;%s;%d}到达了170级，领取了0元礼包，闷声发大财！{openLink;84}</zero_gift>
+			<discount_buy>{r;%d;%s;%d}把握机会购买了一折{discount_buy;%d}，大大增强了战力，各位还在等什么？心动不如行动！{openLink;86}</discount_buy>
+			<discount_buy_mail_content>亲爱的玩家，{discount_buy;%d}已经开启，限时一折，赶紧行动吧！</discount_buy_mail_content>
+			<time_limit_gift>{r;%d;%s;%d}抓住机遇，购置了礼包限购的豪华{time_limit_gift;%d}，已跻身强者行列！{openLink;87}</time_limit_gift>
+			<panic_buy>天天特价！{r;%d;%s;%d}精明聪慧，购买了个人抢购的每天特惠，小花销，大收获！{openLink;88}</panic_buy>
+		</Chongzhi>
+
+		<Camp>
+			<enery_invade_campstation_notice>{camp;%d}的{r;%d;%s;%d}偷偷潜入我方师门，图谋不轨！{openLink;17}。</enery_invade_campstation_notice>
+			<gongxun_rank_content>恭喜！你在师门功勋排行榜中第%d名，系统发放以下奖励！</gongxun_rank_content>
+			<gongxun_value_content>恭喜！你的师门功勋值达到%d，系统发放以下奖励！</gongxun_value_content>
+			<campdefend_sf_reward_subject>守方奖励</campdefend_sf_reward_subject>
+			<campdefend_sf_reward_content>由于你在守卫师门雕像时，奋勇作战，获得%d功勋奖励</campdefend_sf_reward_content>
+			<campdefend_gf_reward_subject>攻方奖励</campdefend_gf_reward_subject>
+			<campdefend_gf_reward_content>由于你在进攻师门雕像时，奋勇作战，获得%d功勋奖励</campdefend_gf_reward_content>
+			<campdefend_diaoxiang_bekilled>{camp;%d}派{r;%d;%s;%d}的雕像被{camp;%d}派{r;%d;%s;%d}破坏了，损失大量物资，实在是可惜！！</campdefend_diaoxiang_bekilled>
+		</Camp>
+
+		<TeamFB>
+			<open_reward_content>你作为开启者，消灭了%d波怪物，给予奖励</open_reward_content>
+			<assist_reward_content>你作为协助者，消灭了%d波怪物，给予奖励</assist_reward_content>
+			<teammate_can_not_enter>{r;%d;%s;%d}不能进入</teammate_can_not_enter>
+			<teammate_assist_times_limit>{r;%d;%s;%d}协助次数不足</teammate_assist_times_limit>
+			<teammate_level_limit>{r;%d;%s;%d}等级不足</teammate_level_limit>
+			<assist_reward_mail_content>亲爱的玩家，你参与了组队副本获得协助礼包一份，请注意查收！</assist_reward_mail_content>
+		</TeamFB>
+
+		<RoleGoal>
+			<reward_mail_content>灭世之战已经结束，魔龙现世，驱散了大陆的黑暗，迎来光明，为你颁发“魔龙勇士”称号！</reward_mail_content>
+		</RoleGoal>
+
+		<TitleManage>
+			<get_title>恭喜,你获得%s称号</get_title>
+			<lost_title>很遗憾,你失去了%s称号</lost_title>
+			<get_patafb_title>{r;%d;%s;%d}成功通关爬塔%d层，获得{title;%d}称号！{openLink;14}</get_patafb_title>
+		</TitleManage>
+
+		<JiLian>
+			<reward_subject>祭炼仙丹奖励！</reward_subject>
+			<reward_content>恭喜你完成祭炼仙丹，获得奖励！</reward_content>
+		</JiLian>
+
+		<GuildTask>
+			<reward_subject>仙盟任务完成奖励</reward_subject>
+			<reward_content>恭喜你完成仙盟任务，获得奖励</reward_content>
+		</GuildTask>
+
+		<CiShaTask>
+			<reward_subject>敌国刺探任务完成奖励</reward_subject>
+			<reward_content>恭喜你完成敌国刺探任务，获得奖励</reward_content>
+		</CiShaTask>
+
+		<Qingyuan>
+			<marry_reward_content>你们正如童话故事中的王子和公主，祝你们永远幸福快乐!我们在此送上礼物，祝你婚姻幸福!</marry_reward_content>
+			<marry_succ>{showpos;1} {wordsColor;F9A5CE;恭喜}{r;%d;%s;%d}{wordsColor;F9A5CE;和}{r;%d;%s;%d}{wordsColor;F9A5CE;甜蜜誓约，奏响爱的乐章，在游戏中找到了心中的TA，成为本服第%d对夫妻。}</marry_succ>
+			<fb_teammate_can_not_enter>{r;%d;%s;%d}不能进入副本</fb_teammate_can_not_enter>
+			<up_level_notice> {r;%d;%s;%d}将{i;%d}提升到%d级，战力大幅提升!</up_level_notice>
+			<up_quality_notice_1> {r;%d;%s;%d}一声怒吼，成功将{i;%d}提升为{i;%d}，快来顶礼膜拜吧！</up_quality_notice_1>
+			<up_quality_notice_2> {r;%d;%s;%d}一声怒吼，装备了{i;%d}，快来顶礼膜拜吧！</up_quality_notice_2>
+			<mail_divorce_subject>离婚通知</mail_divorce_subject>
+			<mail_divorce_content>你已与{wordsColor;ffd493;%s}解除婚姻关系，希望在日后的冒险之旅上你能找到更加适合的另一半。祝你幸福。</mail_divorce_content>
+			<divorce_notice>{wordsColor;ffff37;%s}与{wordsColor;ffff37;%s}婚姻破裂，劳燕分飞，各自踏上新的命途。</divorce_notice>
+			<hongbao_notice>{r;%d;%s;%d}感谢众位仙友前来参加婚礼，特抛下众多奖励绣球，聊表谢意。</hongbao_notice>
+			<hunyan_invite>{r;%d;%s;%d}与{r;%d;%s;%d}诚邀各位仙盟好友赏光参加婚宴。{openLink;41;%d}</hunyan_invite>
+			<open_hunyan> 恭喜{r;%d;%s;%d}和{r;%d;%s;%d}喜结连理，他们的婚宴即将开始，愿他们相守白头、不离不弃。</open_hunyan>
+			<person_yanhui>{r;%d;%s;%d}的宴会即将开始，欢迎大家来参加！</person_yanhui>
+			<hunyan_zhufu_notice>{r;%d;%s;%d}对{r;%d;%s;%d} 和 {r;%d;%s;%d} 的婚礼进行了祝福，祝愿他们新婚快乐。</hunyan_zhufu_notice>
+			<marry_seeking_notice>{r;%d;%s;%d} 向全世界发出了征婚信息，期望在茫茫人海找到心中的Ta，共谱仙缘！{openLink;42;%d;%s;%d}</marry_seeking_notice>
+			<active_card_notice>{r;%d;%s;%d}在情缘圣地邂逅{qingyuan_card;%d;%d}，令人羡慕！{openLink;50}</active_card_notice>
+			<hunyan_zhufu_reward_notice>{r;%s}祝福你们新婚快乐，以下是祝福奖励，请注意查收！</hunyan_zhufu_reward_notice>
+			<hunyan_subject_notice>婚宴奖励</hunyan_subject_notice>
+			<qingyuan_tuodan1>{r;%d;%s;%d}发布脱单宣言，在仙侠世界寻找可以陪伴一生的伴侣，各位帅哥可以去瞧瞧{openLink;69}</qingyuan_tuodan1>
+			<qingyuan_tuodan2>{r;%d;%s;%d}发布脱单宣言，在仙侠世界寻找可以陪伴一生的伴侣，各位美女可以去瞧瞧{openLink;69}</qingyuan_tuodan2>
+			<hunyan_reward_notice>欢乐的宴会已经开启，我们在此为你送上一份祝福，祝你度过一段美好的时光。</hunyan_reward_notice>
+			<lovecontract_finish>已经领取完《爱情契约》所有的奖励，</lovecontract_finish>
+			<marry_zhufu1>{wordsColor;F9A5CE;祝你们永结同心，百年好合！新婚愉快，甜甜蜜蜜！}</marry_zhufu1>
+			<marry_zhufu2>{wordsColor;F9A5CE;祝你们百年恩爱结连理，一生幸福永同心!}</marry_zhufu2>
+			<marry_zhufu3>{wordsColor;F9A5CE;祝你们永远相爱，携手共渡美丽人生！}</marry_zhufu3>
+			<marry_songhua>{wordsColor;F9A5CE;为你们献上一束玫瑰花，愿你们永浴爱河，祝你俩幸福与年俱增！！}</marry_songhua>
+			<hunyan_question_rank_content>亲爱的玩家，您在婚宴答题排行中达到第%d名，特此奖励，请注意查收！</hunyan_question_rank_content>
+			<wedding_baitang_content>新郎新娘开始拜堂！大家快送上自己的祝福吧！</wedding_baitang_content>
+			<wedding_stand_by_notice_content>全服第{wordsColor;fea700;%d}对仙侣{r;%d;%s;%d}和{r;%d;%s;%d}的豪华婚礼即将开始，希望大家踊跃参加，献上美好祝福，还有丰富奖励哦！</wedding_stand_by_notice_content>
+			<wedding_start_notice_content>全服第{wordsColor;fea700;%d}对仙侣{r;%d;%s;%d}和{r;%d;%s;%d}的豪华婚礼开始了，让我们共聚一堂，献上最美好的祝愿！</wedding_start_notice_content>
+		</Qingyuan>
+
+		<Shengxingzhuli>
+			<ShengxingzhuliMount>
+			{r;%d;%s;%d}一掷千金，获得了系统升星助力，将坐骑升到{chinese_num;%d}阶%d星。
+			</ShengxingzhuliMount>
+			
+			<ShengxingzhuliWing>
+			{r;%d;%s;%d}一掷千金，获得了系统升星助力，将羽翼升到{chinese_num;%d}阶%d星。
+			</ShengxingzhuliWing>
+			
+			<ShengxingzhuliFightMount>
+			{r;%d;%s;%d}一掷千金，获得了系统升星助力，将足迹升到{chinese_num;%d}阶%d星。
+			</ShengxingzhuliFightMount>
+			
+			<ShengxingzhuliHalo>
+			{r;%d;%s;%d}一掷千金，获得了系统升星助力，将主角光环升到{chinese_num;%d}阶%d星。
+			</ShengxingzhuliHalo>
+			
+			<ShengxingzhuliPifeng>
+			{r;%d;%s;%d}一掷千金，获得了系统升星助力，将伙伴法阵升到{chinese_num;%d}阶%d星。
+			</ShengxingzhuliPifeng>
+			
+			<ShengxingzhuliJinglingFazhen>
+			{r;%d;%s;%d}一掷千金，获得了系统升星助力，将战骑升到{chinese_num;%d}阶%d星。
+			</ShengxingzhuliJinglingFazhen>
+			
+			<ShengxingzhuliJinglingHalo>
+			{r;%d;%s;%d}一掷千金，获得了系统升星助力，将伙伴光环升到{chinese_num;%d}阶%d星。
+			</ShengxingzhuliJinglingHalo>
+			
+			<ShengxingzhuliAutoGetRewardMailSubject>
+			升星助力奖励发放
+			</ShengxingzhuliAutoGetRewardMailSubject>
+			
+			<ShengxingzhuliAutoGetRewardMailContent>
+			亲爱的玩家，您在升星助力活动中的奖励已发放！
+			</ShengxingzhuliAutoGetRewardMailContent>
+		</Shengxingzhuli>
+
+		<ActivityLuckRoll>
+			<reward_item_notice>{r;%d;%s;%d}在我要转转中开出了{i;%d}！{openLink;39}</reward_item_notice>
+			<reward_gold_notice>{r;%d;%s;%d}在我要转转中开出了%d元宝！{openLink;39}</reward_gold_notice>
+		</ActivityLuckRoll>
+
+		<ActivityTianJiangCaiBao>
+			<reward_notice>{r;%d;%s;%d}击杀了{wordcolor;ffff00;巨型钱多多}，得到绑元%d，一夜暴富！</reward_notice>
+			<reflush_qianduoduo_notice>{wordsColor;33e45d;%d}{wordsColor;f08229;秒后刷新钱多多！} </reflush_qianduoduo_notice>
+			<reflush_bigqian_notice>{wordsColor;33e45d;%d}{wordsColor;f08229;秒后刷新巨型钱多多！} </reflush_bigqian_notice>
+			<already_reflush_bigqian_notice>{wordsColor;ffff00;巨型钱多多}刷新了，击杀能获得巨额声望奖励！ </already_reflush_bigqian_notice>
+			<already_reflush_qianduoduo_notice>一大波钱多多刷新了，击杀能获得大量声望奖励！ </already_reflush_qianduoduo_notice>
+			<goblin_reflush_notice>一大波钱多多刷新了，击杀能获得大量绑元奖励！</goblin_reflush_notice>
+			<kill_goblin>恭喜{r;%d;%s;%d}击杀了钱多多，获得大量绑元，离富豪更近一步。</kill_goblin>
+			<finish_task>稳扎稳打！{r;%d;%s;%d}完成了{tianjiangcaibao_task;%d}任务，获得了丰厚回报！</finish_task>
+		</ActivityTianJiangCaiBao>
+
+		<ActivityWangLingExplore>
+			<reflush_notice>{wordsColor;33e45d;%d}{wordsColor;f08229;秒后刷新}{monster;%d}</reflush_notice>
+			<already_reflush_notice>{monster;%d}{wordsColor;f08229;已刷新}</already_reflush_notice>
+			<kill_boss>{r;%d;%s;%d}{wordsColor;b7d3f9;所率队伍成功击杀}{monster;%d}{wordsColor;b7d3f9;，宝箱散落一地，大家快来抢啊！}</kill_boss>
+			<wangling_boss_come>一股强大的气息出现了！{monster;%d}携带珍宝出现在战场！</wangling_boss_come>
+			<finish_task>{r;%d;%s;%d}完成了{wordsColor;ffff00;【奇遇】}{wangling_task;%d}，离神秘奖励更近一步！</finish_task>
+			<finish_task_getgift>激动人心！{r;%d;%s;%d}完成了全部{wordsColor;ffff00;奇遇}任务，获得神秘奖励！</finish_task_getgift>
+
+		</ActivityWangLingExplore>
+
+		<XingzuoYiji>
+			<refresh_notice>{visible_level;%d}{wordsColor;ffff37;魔龙遗迹}的远古魔龙守护者出现了，少侠们一起去征讨它们，共同夺取生肖秘宝吧！{openLink;74}</refresh_notice>
+			<box_refresh_notice>{visible_level;%d}{wordsColor;ffff37;生肖遗迹}出现大量宝箱，其中隐藏着珍贵的{wordsColor;e40000;魔龙宝箱}！{openLink;74}</box_refresh_notice>
+			<normal_end_notice>{visible_level;%d}生肖之门已经关闭，新的远古魔龙守护者不再出现！</normal_end_notice>
+			<good_end_notice>{visible_level;%d}通过大侠们的奋力围剿，远古魔龙守护者已被击退，{wordsColor;ffff37;生肖遗迹}重归宁静！</good_end_notice>
+			<gather_common_box>{visible_level;%d}{r;%d;%s;%d}在{wordsColor;ffff37;生肖遗迹}发现了藏有生肖秘密的宝箱，传说开启宝箱可以获得大量奖励！{openLink;74}</gather_common_box>
+			<gather_molong_box>{visible_level;%d}{r;%d;%s;%d}受到幸运女神的眷顾，在众多宝箱中发现魔龙宝箱，获得大量奖励！</gather_molong_box>
+		</XingzuoYiji>
+
+		<RandActivity>
+			<consume_gold_fanli_reward_content>你在消费返利活动中消费%d元宝，特此返还%d元宝，请及时领取。</consume_gold_fanli_reward_content>
+			<equipstrengthen_reward_content>你在装备强化活动中将装备强化至{wordsColor;ffff00;%d}，特此发放奖励，请及时领取。</equipstrengthen_reward_content>
+			<chongzhi_rank_reward_content>你在充值排名活动中充值了{wordsColor;ffff00;%d},排名第{wordsColor;ffff00;%d}，特此发放奖励，请及时领取。</chongzhi_rank_reward_content>
+			<chongzhi_rank_reward_content_reserve>你在充值排名活动中充值了%d，充值额度未达到第%d名要求,实际排名第%d，特此发放奖励，请及时领取。</chongzhi_rank_reward_content_reserve>
+			<consume_gold_rank_reward_content>你在消费排名活动中消费了%d元宝,排名第%d，特此发放奖励，请及时领取。</consume_gold_rank_reward_content>
+			<consume_gold_rank_reward_content_reserve>你在消费排名活动中消费了%d元宝，充值额度未达到第%d名要求,实际排名第%d，特此发放奖励，请及时领取。</consume_gold_rank_reward_content_reserve>
+			<day_chongzhi_fanli_reward_content>你在每日充值返利活动中充值%d元宝，特此发放奖励，请及时领取。</day_chongzhi_fanli_reward_content>
+			<day_consume_gold_reward_content>你在每日消费活动中消费%d元宝，特此发放奖励，请及时领取。</day_consume_gold_reward_content>
+			<total_consume_gold_reward_content>你在累计消费活动中消费%d元宝，特此发放奖励，请及时领取。</total_consume_gold_reward_content>
+			<day_active_degree_reward_content>你在活跃奖励活动中活跃度达到%d，特此发放奖励，请及时领取。</day_active_degree_reward_content>
+			<stone_total_level>你在宝石升级活动中将宝石总等级提升至%d，特此发放奖励，请及时领取。</stone_total_level>
+			<xiannv_chanmian_uplevel>你在仙女缠绵活动中与仙女缠绵至%d级，特此发放奖励，请及时领取。</xiannv_chanmian_uplevel>
+			<mount_upgrade>你在坐骑进阶活动中将坐骑进阶至{mount;%d}，特此发放奖励，请及时领取。</mount_upgrade>
+			<qibing_upgrade>你在骑兵升级活动中将骑兵进阶至%d阶，特此发放奖励，请及时领取。</qibing_upgrade>
+			<mentality_total_level>你在根骨提升活动中将根骨总等级提升至%d级，特此发放奖励，请及时领取。</mentality_total_level>
+			<wing_upgrade>你在羽翼进化活动中将羽翼进化至{wing;%d}，特此发放奖励，请及时领取。</wing_upgrade>
+			<kill_boss_reward_content>你在BOSS狩猎活动中击杀%d个BOSS，特此发放奖励，请及时领取。</kill_boss_reward_content>
+			<day_online_gift_reward_content>恭喜你成为在线好礼活动中的幸运儿！请查收礼物！</day_online_gift_reward_content>
+			<day_online_gift_reward_notice>天降祥福，%s幸运地获得了{i;%d}，令人羡慕!</day_online_gift_reward_notice>
+			<chestshop>你在奇珍异宝活动中寻宝%d次，特此发放奖励，请及时领取。</chestshop>
+			<quanmin_qifu>你在全民祈福活动中祈福%d次，特此发放奖励，请及时领取。</quanmin_qifu>
+			<xianmeng_bipin>你所在的仙盟在仙盟比拼活动中排名第%d，特此发放奖励，请及时领取。</xianmeng_bipin>
+			<xianmeng_jueqi>你所在的仙盟在仙盟崛起活动中排名第%d，特此发放奖励，请及时领取。</xianmeng_jueqi>
+			<login_gift>你在登录领奖活动中累计登录了%d天，特此发放奖励，请及时领取。</login_gift>
+			<bipin_rank_reward_content>恭喜你在{activity;%d}中取得第%d名，赠送你绝版礼物作为奖励！</bipin_rank_reward_content>
+			<bipin_rank_reward_notice>恭喜%s在{activity;%d}中独占鳌头，夺得绝版{i;%d}，羡煞旁人!</bipin_rank_reward_notice>
+			<bipin_all_reward_content>亲爱的玩家，你在{activity;%d}的奖励未领取，现在给你邮件补发。</bipin_all_reward_content>
+			<bipin_day_change_mail_content>亲爱的玩家，全民比拼活动正在如火如荼的进行当中，今天比拼结算的是{activity;%d}，奖励是{i;%d}记得参与哦！</bipin_day_change_mail_content>
+			<single_charge_reward_content>你在单笔充值活动中充值%d元宝，特此发放活动礼包奖励，请注意查收！</single_charge_reward_content>
+			<single_charge_reward_content2>你在单笔大放送活动中充值%d元宝，特此发放活动礼包奖励，请注意查收！</single_charge_reward_content2>
+			<single_charge_reward_content3>你在单充豪礼活动中充值%d元宝，特此发放活动礼包奖励，请注意查收！</single_charge_reward_content3>
+			<single_charge_reward_content4>你在单充回馈活动中充值%d元宝，特此发放活动礼包奖励，请注意查收！</single_charge_reward_content4>
+			<single_charge_reward_content5>你在单笔充值送好礼活动中充值%d元宝，特此发放活动礼包奖励，请注意查收！</single_charge_reward_content5>
+			<bipin_all_reward_content>恭喜你在{activity;%d}的奖励未领取，补发！</bipin_all_reward_content>
+			<bipin_topuser_change_notice>在今日结算的{activity;%d}中，{r;%d;%s;%d}轻松超越{r;%d;%s;%d}，荣登榜首，有很大机会获得{i;%d}！！</bipin_topuser_change_notice>
+			<bipin_topuser_change_content>在今日结算的{activity;%d}中，{r;%d;%s;%d}轻松超越你，荣登榜首，有很大机会获得{i;%d}！！</bipin_topuser_change_content>
+			<cornucopia_reward_content>恭喜{r;%d;%s;%d}在聚宝盆中收获{wordsColor;ffff00;%d元宝}，从此走上发家致富的道路{openLink;96}</cornucopia_reward_content>
+			<new_cornucopia_reward_content>聚宝盆元宝返还！</new_cornucopia_reward_content>
+			<double_charge_content>你已成功充值{wordsColor;ffff00;%d}元宝！狂返元宝活动期间，额外赠送你{wordsColor;ffff00;%d}元宝！</double_charge_content>
+			<total_charge_day_reward_content>你在{activity;%d}中，第{wordsColor;ffff00;%d}天奖励未领取，特此补发奖励，请注意查收！</total_charge_day_reward_content>
+			<tomorrow_reward_content>恭喜{r;%d;%s;%d}在活跃福利活动中抽到{i;%d}</tomorrow_reward_content>
+			<day_chongzhi_rank_reward_content>恭喜你在{activity;%d}中充值了%d元宝，排名{wordsColor;ffff00;%d}, 特发此奖励！</day_chongzhi_rank_reward_content>
+			<day_consume_rank_reward_content>恭喜你在{activity;%d}中消费了%d元宝，排名{wordsColor;ffff00;%d}, 特发此奖励！</day_consume_rank_reward_content>
+			<total_charge_bu_reward_content>你在{activity;%d}中有奖励未领取！补发此奖励！</total_charge_bu_reward_content>
+			<total_charge_reward_chuanwen_content>璀璨夺目！{r;%d;%s;%d}在开服累充中累计充值达到%d！获赠大量物品奖励！{openLink;76}</total_charge_reward_chuanwen_content>
+			<version_total_charge_reward_chuanwen_content>璀璨夺目！{r;%d;%s;%d}在中秋活动中累计充值达到%d！获赠大量物品奖励！{openLink;134}</version_total_charge_reward_chuanwen_content>
+			<level_lottery_reward_content>恭喜{r;%d;%s;%d}在{activity;%d}中获得珍稀物品{i;%d}！</level_lottery_reward_content>
+			<chongzhi_niuegg_reward_content>恭喜{r;%d;%s;%d}在{activity;%d}中获得珍稀奖励{i;%d}，羡煞旁人!</chongzhi_niuegg_reward_content>
+			<zhenbaoge_zhenxi_reward_content>{r;%d;%s;%d}在{activity;%d}中刷到了珍稀物品{i;%d}，真是太幸运了！{openLink;50}</zhenbaoge_zhenxi_reward_content>
+			<xianyuan_treas_mail_content>你在活动中购买的{xianyuan_seq;%d} 礼包返利, 请及时领取</xianyuan_treas_mail_content>
+			<xianyuan_treas_all_buy_mail_content>这是你在{activity;%d}活动中获得的额外礼包，请注意查收！</xianyuan_treas_all_buy_mail_content>
+			<mijingxunbao_zhenxi_reward_content>{r;%d;%s;%d}在活动中淘到了珍稀物品{i;%d}，真是太幸运了！{openLink;52}</mijingxunbao_zhenxi_reward_content>
+			<mijingxunbao3_zhenxi_reward_content>{r;%d;%s;%d}在{activity;%d}活动中淘到了珍稀物品{i;%d}，真是太幸运了！{openLink;127}</mijingxunbao3_zhenxi_reward_content>
+			<huanlezadan_zhenxi_reward_content>{r;%d;%s;%d}在{activity;%d}活动中淘到了珍稀物品{i;%d}，真是太幸运了！{openLink;128}</huanlezadan_zhenxi_reward_content>
+			<huanleyaojiang_zhenxi_reward_content>{r;%d;%s;%d}在{activity;%d}活动中淘到了珍稀物品{i;%d}，真是太幸运了！{openLink;129}</huanleyaojiang_zhenxi_reward_content>
+			<huanleyaojiang_2_zhenxi_reward_content>{r;%d;%s;%d}在{activity;%d}活动中淘到了珍稀物品{i;%d}，真是太幸运了！{openLink;133}</huanleyaojiang_2_zhenxi_reward_content>
+			<expense_nice_gift_reward_mail_content>亲爱的玩家，在消费好礼活动中获取物品，由于你背包空间不足，特此邮件补发！</expense_nice_gift_reward_mail_content>
+			<jisuchongzhan_reward_content>你在急速冲战活动中充值%d元宝，特此发放活动礼包奖励，请注意查收！</jisuchongzhan_reward_content>
+			<money_tree_reward_content_item>恭喜{r;%d;%s;%d}在{activity;%d}中幸运的抽到了{i;%d}！！{openLink;53}</money_tree_reward_content_item>
+			<money_tree_reward_content_gold>恭喜{r;%d;%s;%d}在{activity;%d}中幸运的抽到了{wordsColor;ffff00;%d}元宝!！{openLink;53}</money_tree_reward_content_gold>
+			<daily_love_reward_content_gold>你在每日爱一次返元宝活动中充值{wordsColor;ffff00;%d}元宝，额外赠送你{wordsColor;ffff00;%d}元宝！</daily_love_reward_content_gold>
+			<king_draw_reward_content>恭喜{r;%d;%s;%d}在大奖翻翻乐活动中抽到了{i;%d}{openLink;54}</king_draw_reward_content>
+			<king_draw_return_reward_content>你在大奖翻翻乐活动中累计抽奖达到%d次，累抽奖励未领取，现通过邮件发放给你。请注意查收。</king_draw_return_reward_content>
+			<total_charge3_reward_content>你在活动中累计充值{wordsColor;ffff00;%d}元宝，特此发放奖励，请注意查收！</total_charge3_reward_content>
+			<appearace_rank_reward_content>你在变身活动中变身次数获得第%d名，特此发放参与奖励，请注意查收！</appearace_rank_reward_content>
+			<appearace_rank_join_reward_content>你参与了变身活动，特此发放参与奖励，请注意查收！</appearace_rank_join_reward_content>
+			<appearace_passive_rank_reward_content>你在变身活动中，被变次数达到第%d名，特此发放参与奖励，请注意查收！</appearace_passive_rank_reward_content>
+			<appearace_passive_rank_join_reward_content>你在变身活动中被变次数达到一次以上，特此发放参与奖励，请注意查收！</appearace_passive_rank_join_reward_content>
+			<total_charge4_reward_content>你在奇珍三重奏活动中累计充值%d元宝，特此发放奖励，请注意查收！</total_charge4_reward_content>
+			<total_charge5_reward_content>你在吉祥三宝活动中累计充值%d元宝，特此发放奖励，请注意查收！</total_charge5_reward_content>
+			<mine_server_reward_content>千古盛事，普天同庆！今日全服刷矿达到%d次，特为所有%d级以上玩家献上礼包一份，请速前往领取！{openLink;56}</mine_server_reward_content>
+			<mine_role_refresh_content>{r;%d;%s;%d}人品大爆发，狩猎时刷到了{mine;%d}，可喜可贺！{openLink;56}</mine_role_refresh_content>
+			<mine_exchange_reward_content>你在黄金猎场活动中兑换了锦囊，请注意查收</mine_exchange_reward_content>
+			<tian_ming_divination_reward_content>恭喜{r;%d;%s;%d}在天命卜卦活动中卜卦到了{i;%d}，并触发了10倍奖励, 可喜可贺！{openLink;57}</tian_ming_divination_reward_content>
+			<fanfan_reward_item_content>恭喜{r;%d;%s;%d}在寻字好礼活动中抽到了{i;%d}{openLink;58}</fanfan_reward_item_content>
+			<fanfan_exchange_word_reward_content>恭喜你在寻字好礼活动中集齐了字组{fanfan;%d}，特此发放活动奖励，请注意查收！</fanfan_exchange_word_reward_content>
+			<continue_chongzhi_reward_content>亲爱的玩家，你在{activity;%d}的奖励未领取，现在给你邮件补发。</continue_chongzhi_reward_content>
+			<continue_consume_reward_content>亲爱的玩家，你在{activity;%d}的奖励未领取，现在给你邮件补发。</continue_consume_reward_content>
+			<army_day_win_army_reward_content>亲爱的玩家，你在军歌嘹亮活动中处于胜利方，获得额外奖励，请查收！</army_day_win_army_reward_content>
+			<circulation_chongzhi_reward_content>亲爱的玩家，你在{activity;%d}的奖励未领取，现在给你邮件补发。</circulation_chongzhi_reward_content>
+			<extreme_lucky_reward_content>命运之轮，转出大惊喜。恭喜{r;%d;%s;%d}在命运之轮活动中，获得了珍稀物品{i;%d}！</extreme_lucky_reward_content>
+			<extreme_lucky_return_reward_content>命运之轮，转出大惊喜。恭喜{r;%d;%s;%d}在命运之轮活动中，累积抽奖达{wordsColor;00ff00;%d}次，获得了珍稀物品！</extreme_lucky_return_reward_content>
+			<mijingxunbao2_zhenxi_reward_content>{r;%d;%s;%d}在灵墟宝藏活动中寻找到了珍稀物品{i;%d}，真是太幸运了！</mijingxunbao2_zhenxi_reward_content>
+			<money_tree2_reward_content_item>恭喜{r;%d;%s;%d}在{activity;%d}中祈福获得{i;%d}！！</money_tree2_reward_content_item>
+			<money_tree2_reward_content_gold>恭喜{r;%d;%s;%d}在{activity;%d}中祈福获得{wordsColor;ffff00;%d}元宝!！</money_tree2_reward_content_gold>
+			<zhenbaoge2_zhenxi_reward_content>{r;%d;%s;%d}在{activity;%d}活动中刷到了珍稀物品{i;%d}，真是太幸运了！{openLink;63}</zhenbaoge2_zhenxi_reward_content>
+			<promoting_position_reward_item_content>恭喜{r;%d;%s;%d}，在幸运棋活动中，抽中了珍惜物品{i;%d}！</promoting_position_reward_item_content>
+			<promoting_position_reward_gold_content>恭喜{r;%d;%s;%d}，在幸运棋活动中，获得了%d元宝！</promoting_position_reward_gold_content>
+			<black_market_give_item_content>恭喜你在黑市拍卖活动中，成功竞拍到{i;%d}！</black_market_give_item_content>
+			<black_market_return_gold_content>亲爱的玩家，你在黑市竞拍活动中竞拍了物品{i;%d}，但被其它玩家以更高的价格拍走了，现返还元宝给你！</black_market_return_gold_content>
+			<black_market_final_get_reward>恭喜！{r;%d;%s;%d}在黑市拍卖中出手阔绰，一掷千金，以{wordsColor;ffff00;%d}元宝的价格成功拍到心仪之物{i;%d}。</black_market_final_get_reward>
+			<role_uplevel_content>你在开服活动-冲级大礼中有未领取奖励，现通过邮件补发给你。</role_uplevel_content>
+			<pata_content>你在开服活动-勇者之塔中有未领取奖励，现通过邮件补发给你。</pata_content>
+			<exp_fb_content>你在开服活动-经验副本中有未领取奖励，现通过邮件补发给你。</exp_fb_content>
+			<upgrade_mount_content>你在开服活动-坐骑进阶中有未领取奖励，现通过邮件补发给你。</upgrade_mount_content>
+			<upgrade_footprint_content>你在开服活动-足迹进阶中有未领取奖励，现通过邮件补发给你。</upgrade_footprint_content>
+			<upgrade_wing_content>你在开服活动-羽翼进阶中有未领取奖励，现通过邮件补发给你。</upgrade_wing_content>
+			<upgrade_shengong_content>你在开服活动-光环进阶中有未领取奖励，现通过邮件补发给你。</upgrade_shengong_content>
+			<upgrade_shenyi_content>你在开服活动-法阵进阶中有未领取奖励，现通过邮件补发给你。</upgrade_shenyi_content>
+			<equip_strength_total_level_content>亲爱的大侠，你在装备强化活动中有奖励未领取，现补发给你！</equip_strength_total_level_content>
+			<stone_total_level_content>亲爱的大侠，你在宝石升级活动中有奖励未领取，现补发给你！</stone_total_level_content>
+			<first_charge_tuan_content>你在开服活动-首充团购中有未领取奖励，现通过邮件补发给你。</first_charge_tuan_content>
+			<day_total_charge_content>你在开服活动-每日累计充值中有未领取奖励，现通过邮件补发给你。</day_total_charge_content>
+			<upgrade_mount_total_content>你在开服活动-全服坐骑进阶中有未领取奖励，现通过邮件补发给你。</upgrade_mount_total_content>
+			<upgrade_footprint_total_content>你在开服活动-全服足迹进阶中有未领取奖励，现通过邮件补发给你。</upgrade_footprint_total_content>
+			<upgrade_wing_total_content>你在开服活动-全服羽翼进阶中有未领取奖励，现通过邮件补发给你。</upgrade_wing_total_content>
+			<upgrade_shengong_total_content>你在开服活动-全服光环进阶中有未领取奖励，现通过邮件补发给你。</upgrade_shengong_total_content>
+			<upgrade_shenyi_total_content>你在开服活动-全服法阵进阶中有未领取奖励，现通过邮件补发给你。</upgrade_shenyi_total_content>
+			<upgrade_mount_rank_content>你在开服活动-坐骑进阶排行榜中排行第{chinese_num;%d}，特发奖励。</upgrade_mount_rank_content>
+			<upgrade_footprint_rank_content>你在开服活动-足迹进阶排行榜中排行第{chinese_num;%d}，特发奖励。</upgrade_footprint_rank_content>
+			<upgrade_wing_rank_content>你在开服活动-羽翼进阶排行榜中排行第{chinese_num;%d}，特发奖励。</upgrade_wing_rank_content>
+			<upgrade_shengong_rank_content>你在开服活动-光环进阶排行榜中排行第{chinese_num;%d}，特发奖励。</upgrade_shengong_rank_content>
+			<upgrade_shenyi_rank_content>你在开服活动-法阵进阶排行榜中排行第{chinese_num;%d}，特发奖励。</upgrade_shenyi_rank_content>
+			<halo_capability_rank_content>你在开服活动-光环战力排行榜中排行第{chinese_num;%d}，特发奖励</halo_capability_rank_content>
+			<stone_total_level_rank_content>你在开服活动-宝石总等级排行榜中排行第{chinese_num;%d}，特发奖励</stone_total_level_rank_content>
+			<xiannv_cap_rank_content>你在开服活动-伙伴战力排行榜中排行第{chinese_num;%d}，特发奖励</xiannv_cap_rank_content>
+			<jingling_cap_rank_content>你在开服活动-仙宠战力排行榜中排行第{chinese_num;%d}，特发奖励</jingling_cap_rank_content>
+			<upgrade_fight_mount_rank_content>你在开服活动-战斗坐骑进阶排行榜中排行第{chinese_num;%d}，特发奖励</upgrade_fight_mount_rank_content>
+			<total_cap_rank_content>你在开服活动-总战力排行榜中排行第{chinese_num;%d}，特发奖励</total_cap_rank_content>
+			<boss_killer_content>亲爱的大侠，你在boss猎手活动中有奖励未领取，现补发给你！</boss_killer_content>
+			<upgrade_mount_rank_unclaimed_content>你在开服活动-坐骑进阶排行榜中有奖励未领取，现补发给你！</upgrade_mount_rank_unclaimed_content>
+			<upgrade_wing_rank_unclaimed_content>你在开服活动-羽翼进阶排行榜中有奖励未领取，现补发给你！</upgrade_wing_rank_unclaimed_content>
+			<upgrade_shengong_rank_unclaimed_content>你在开服活动-光环进阶排行榜中有奖励未领取，现补发给你！</upgrade_shengong_rank_unclaimed_content>
+			<upgrade_shenyi_rank_unclaimed_content>你在开服活动-法阵进阶排行榜中有奖励未领取，现补发给你！</upgrade_shenyi_rank_unclaimed_content>
+			<upgrade_footprint_rank_unclaimed_content>你在开服活动-足迹进阶排行榜中有奖励未领取，现补发给你！</upgrade_footprint_rank_unclaimed_content>
+			<upgrade_stone_rank_unclaimed_content>你在开服活动-全身宝石总等级排行榜中有奖励未领取，现补发给你！</upgrade_stone_rank_unclaimed_content>
+			<upgrade_equip_rank_unclaimed_content>你在开服活动-光环战力比拼排行榜中有奖励未领取，现补发给你！</upgrade_equip_rank_unclaimed_content>
+			<xiannv_cap_rank_unclaimed_content>你在开服活动-伙伴战力排行榜中有奖励未领取，现补发给你！</xiannv_cap_rank_unclaimed_content>
+			<jingling_cap_rank_unclaimed_content>你在开服活动-仙宠战力排行榜中有奖励未领取，现补发给你！</jingling_cap_rank_unclaimed_content>
+			<upgrade_fight_mount_rank_unclaimed_content>你在开服活动-战斗坐骑进阶排行榜中有奖励未领取，现补发给你！</upgrade_fight_mount_rank_unclaimed_content>
+			<total_cap_rank_unclaimed_content>你在开服活动-总战力排行榜中有奖励未领取，现补发给你！</total_cap_rank_unclaimed_content>
+
+			<marry_me>恭喜玩家喜结良缘，获得绝版限定称号{title;%d}，祝你在游戏中能够和和美美每一天！</marry_me>
+			<rand_activity_bipin>全民{activity;%d}战况激烈，一番角逐之后，{r;%d;%s;%d}正处于领先位置！</rand_activity_bipin>
+			<rand_activity_bipin_two>全民{activity;%d}战况激烈，一番角逐之后，{r;%d;%s;%d}正处于领先位置！{r;%d;%s;%d}紧随其后！</rand_activity_bipin_two>
+
+			<rand_activity_summon_golden_pig>大哥{r;%d;%s;%d}给全服玩家送福利了，大家快去击杀{monster;%d}，参与马上拿奖励！{openLink;100;%d}</rand_activity_summon_golden_pig>
+			<rand_activity_hurt_golden_pig>{monster;%d}生命值低于{wordsColor;ffff00;%d%%}，给在场所有大侠送上一份超级大礼</rand_activity_hurt_golden_pig>
+			<rand_activity_kill_golden_pig>{r;%d;%s;%d}一刀将{monster;%d}砍翻在地，大肆搜刮一番后获得丰厚奖励</rand_activity_kill_golden_pig>
+			<rand_activity_summon_golden_pig_reward_content>恭喜你成功召唤了{monster;%d}，以下是你的奖励，请查收</rand_activity_summon_golden_pig_reward_content>
+			<rand_activity_kill_golden_reward_content>恭喜你成功击败了{monster;%d}，以下是你的奖励，请查收</rand_activity_kill_golden_reward_content>
+
+			<rand_activity_openserver_invest>{r;%d;%s;%d}豪掷万金，抢购了一份{invest_type;%d}，过上躺着赚钱的生活{openLink;101}</rand_activity_openserver_invest>
+			<rand_activity_openserver_invest_reward>{r;%d;%s;%d}从{invest_type;%d}中收获丰厚奖励，赚钱就是这么容易{openLink;101}</rand_activity_openserver_invest_reward>
+			<single_chongzhi_reward_content>亲爱的玩家,你在单返豪礼活动中充值%d元宝的奖励未领取，现在给你邮件补发。</single_chongzhi_reward_content>
+			<rush_buying_begin_content>噔噔噔！{activity;%d}已经开始了，快来淘好货哟！{openLink;105}</rush_buying_begin_content>
+
+			<map_hunt_get_rare_city_content>恭喜{r;%d;%s;%d}在宝藏猎人中找到宝藏古城,真是天选之人!!{openLink;104}</map_hunt_get_rare_city_content>
+
+			<randactivity_check_reward>你好，你在{activity;%d}中累计奖励未领取，现通过邮件发送，请注意查收！</randactivity_check_reward>
+
+			<light_tower_explore_reward_content>恭喜{r;%d;%s;%d}在极品宝塔活动中寻到珍稀物品{i;%d}!!{openLink;109}</light_tower_explore_reward_content>
+			<magic_shop_reward_content>这是你在上一天你充我送达到累计充值额度且未领取的奖励</magic_shop_reward_content>
+			<time_limit_gift_reward_content>{r;%d;%s;%d}充值{wordsColor;00ff00;%d元宝}在{wordsColor;ffc000;限时礼包}获得{wordsColor;ff0000;%d元宝}和{wordsColor;ff0000;%d元宝大礼包}，奖励丰厚，无法想象，机不可失失不再来！</time_limit_gift_reward_content>
+			<time_limit_gift_reward_mail>您在限时礼包活动中充值达标，但没有领取奖励。现通过邮件发放，请注意查收！</time_limit_gift_reward_mail>
+			<halo_upgrade_reward_content>亲爱的玩家，你在{activity;%d}中光环进阶至%d阶奖励未领取，特此补发！</halo_upgrade_reward_content>
+			<footprint_upgrade_reward_content>亲爱的玩家，你在{activity;%d}中足迹进阶至%d阶奖励未领取，特此补发！</footprint_upgrade_reward_content>
+			<fightmount_upgrade_reward_content>亲爱的玩家，你在{activity;%d}中战斗坐骑进阶至%d阶奖励未领取，特此补发！</fightmount_upgrade_reward_content>
+			<shengong_upgrade_reward_content>亲爱的玩家，你在{activity;%d}中伙伴光环进阶至%d阶奖励未领取，特此补发！</shengong_upgrade_reward_content>
+			<shenyi_upgrade_reward_content>亲爱的玩家，你在{activity;%d}中伙伴法阵进阶至%d阶奖励未领取，特此补发！</shenyi_upgrade_reward_content>
+			<daily_love_2_reward_content>你在{activity;%d}中充值{wordsColor;ffff00;%d}元宝，额外赠送你{wordsColor;ffff00;%d}元宝！</daily_love_2_reward_content>
+			<shake_money_reward_content>这是你昨天在疯狂摇钱树未领取的奖励，请注意查收! </shake_money_reward_content>
+			<time_limit_luxury_gifts_content>{r;%d;%s;%d}抓住机会,在{wordsColor;ffc000;限时豪礼}中花费{wordsColor;00ff00;%d元宝}购买了价值{wordsColor;ff0000;%d元宝大礼包}，奖励丰厚，无法想象，机不可失失不再来！</time_limit_luxury_gifts_content>
+			
+			<upgrade_mount_content>你在开服活动-坐骑进阶中有未领取奖励，现通过邮件补发给你。</upgrade_mount_content>		
+			<upgrade_mount_total_content>你在开服活动-全服坐骑进阶中有未领取奖励，现通过邮件补发给你。</upgrade_mount_total_content>	
+
+			<yaoshi_upgrade>你在腰饰进阶活动中将腰饰进阶至{yaoshi;%d}，特此发放奖励，请及时领取。</yaoshi_upgrade>
+			<toushi_upgrade>你在头饰进阶活动中将头饰进阶至{toushi;%d}，特此发放奖励，请及时领取。</toushi_upgrade>
+			<qilinbi_upgrade>你在麒麟臂进阶活动中将麒麟臂进阶至{qilinbi;%d}，特此发放奖励，请及时领取。</qilinbi_upgrade>
+			<mask_upgrade>你在面具进阶活动中将面具进阶至{mask;%d}，特此发放奖励，请及时领取。</mask_upgrade>
+			<xianbao_upgrade>你在仙宝进阶活动中将仙宝进阶至{xianbao;%d}，特此发放奖励，请及时领取。</xianbao_upgrade>
+			<lingzhu_upgrade>你在灵珠进阶活动中将灵珠进阶至{lingzhu;%d}，特此发放奖励，请及时领取。</lingzhu_upgrade>
+
+			<double_chongzhi_content>恭喜！这是你在{activity;%d}活动中获得的奖励，请及时领取！</double_chongzhi_content>
+			
+			<guagua_reward_content>{r;%d;%s;%d}在{wordsColor;ffff00;刮刮乐}中手气暴涨，获得{i;%d}，真是羡煞旁人。</guagua_reward_content>
+			<guagua_acc_reward_mail>您在刮刮乐活动中累计刮卡次数达标，但没有领取奖励。现通过邮件发放，请注意查收！</guagua_acc_reward_mail>
+
+			<chongzhi_crazy_rebate_content>您已成功充值{wordsColor;ffff00;%d}元宝！狂返元宝活动期间，额外赠送您{wordsColor;ffff00;%d}元宝！</chongzhi_crazy_rebate_content>
+			
+			<offline_single_charge_reward_content>你在狂欢·单笔充值活动中充值%d元宝，特此发放活动礼包奖励，请注意查收！</offline_single_charge_reward_content>
+			<offline_total_charge_reward_content>你在狂欢·累计充值活动中累计充值%d元宝，特此发放奖励，请注意查收！</offline_total_charge_reward_content>
+		
+			<check_reward_mail_common>亲爱的玩家，您在{activity;%d}中有未领取的奖励，现给您补发，请注意查收！</check_reward_mail_common>
+			<version_continue_mail_content>亲爱的玩家，你在{activity;%d}的奖励未领取，现在给你邮件补发。</version_continue_mail_content>
+			<planting_tree_canyu_reward>亲爱的玩家，这是您在{activity;%d}中获得的参与奖，请注意查收！</planting_tree_canyu_reward>
+			<planting_tree_planting_reward>亲爱的玩家，恭喜您在{activity;%d}中共吹气球%d次，排名第%d，特此发放奖励，请注意查收！</planting_tree_planting_reward>
+			<planting_tree_watering_reward>亲爱的玩家，恭喜您在{activity;%d}中共放飞%d次气球，排名第%d，特此发放奖励，请注意查收！</planting_tree_watering_reward>
+			<crazy_gift_mail_content>亲爱的玩家，您在{activity;%d}中购买了礼包，由于背包空间不足，特此邮件发放，请注意查收！</crazy_gift_mail_content>
+		</RandActivity>
+
+		<Wushuang>
+			<pass_reward_content>由于你背包空间不足，封神殿通关奖励通过邮件发放！</pass_reward_content>
+		</Wushuang>
+
+		<FishPool>
+			<be_steal_fish_content>你的{wordsColor;ffff00;%d级}{fish;%d}被{r;%d;%s;%d}偷走了!返还部分奖励，下次养殖注意及时收获减少损失哦！</be_steal_fish_content>
+		</FishPool>
+
+		<WorldEvent>
+			<event_reward_content>你在世界事件中贡献了自己的力量，请收下这份奖励!</event_reward_content>
+			<set_yurenka_appearance>你把%s变成了怪物！成功愚弄了%s</set_yurenka_appearance>
+			<be_set_yurenka_appearance>你被%s变成了怪物！赶紧寻找愚人卡进行报复吧</be_set_yurenka_appearance>
+		</WorldEvent>
+
+		<RedPaper>
+			<fetch_succ_notice>{r;%d;%s;%d}领取了{r;%d;%s;%d}发的红包：%d元宝！</fetch_succ_notice>
+			<fetch_over_notice>{r;%d;%s;%d}发的红包瞬间被抢光！</fetch_over_notice>
+			<lucky_user_notice>{r;%d;%s;%d}发的红包瞬间被抢光！这次的幸运王是{r;%d;%s;%d}，领取了%d元宝！</lucky_user_notice>
+			<give_left_money_content>本次红包还有%d元宝没有领取，现予以退回</give_left_money_content>
+			<create_notice>壕气冲天的{r;%d;%s;%d}发送了{red_paper;%d;%d;%d}，大家快去抢呀！数量有限，手快有手慢无！</create_notice>
+			<create_notice2>壕气冲天的{r;%d;%s;%d}发送了{red_paper;%d;%d;%d}，大家快去抢呀！人人有份，永不落空！</create_notice2>
+			<singal_chat_notice>你有仙盟红包忘记发放啦！快来给大伙发元宝吧！</singal_chat_notice>
+		</RedPaper>
+
+		<YiZhanDaoDi>
+			<buff_broast>{r;%d;%s;%d}{wordsColor;b7d3f9;在战场中获得超强BUFF，大家注意了！！}</buff_broast>
+			<finish_broacast>{wordsColor;b7d3f9;今日一战封神活动已经结束，恭喜}{r;%d;%s;%d}{wordsColor;b7d3f9;一路厮杀，成功}{wordsColor;ffff00;浴血封神}{wordsColor;b7d3f9;！}</finish_broacast>
+			<broast_cur_role_num>{wordsColor;b7d3f9;战场中还剩下}{wordsColor;ffff00;%d}{wordsColor;b7d3f9;个玩家，最终的胜利者将会获得}{title;%d}{wordsColor;b7d3f9;称号}</broast_cur_role_num>
+			<reward_subject>一战封神奖励</reward_subject>
+			<reward_rankcontent>恭喜你在一战封神中，名列前茅，获得第%d名，获得{i;%d}和%d的荣誉，请再接再厉！</reward_rankcontent>
+			<reward_norankcontent>你在一战封神中，名列20名之后，获得{i;%d}和%d荣誉，请再接再厉！</reward_norankcontent>
+			<jisha_count_notice>{wordsColor;b7d3f9;风云变色，}{r;%d;%s;%d}{wordsColor;b7d3f9;已经达成}{wordsColor;ffff00;%d}{wordsColor;b7d3f9;杀，无人能挡！}</jisha_count_notice>
+			<lucky_notice>{wordsColor;b7d3f9;恭喜}%s{wordsColor;b7d3f9;获得本轮幸运奖励，下一轮幸运奖励会是你吗？}</lucky_notice>
+			<lucky_reward_mail>
+					<subject>一战封神幸运奖励</subject>
+					<content>恭喜！你在一战封神活动中人品爆棚，获得幸运奖励！</content>
+			</lucky_reward_mail>
+
+			<dead_times_reward_content>你在一战封神活动中死亡%d次，屡败屡战，获赠礼包奖励，更有气血BUFF加成，助你战到最后！</dead_times_reward_content>
+
+			<kickout_notice>{r;%d;%s;%d}{wordsColor;b7d3f9;在一战封神中失利，惨遭淘汰，已经被清出战场！}</kickout_notice>
+		</YiZhanDaoDi>
+
+		<TeamTowerdefend>
+			<teammate_level_limit>{r;%d;%s;%d}等级不足不能进入副本</teammate_level_limit>
+			<teammate_can_not_enter>{r;%d;%s;%d}不能进入副本</teammate_can_not_enter>
+			<teammate_join_times_limit>{r;%d;%s;%d}进入副本次数已用完</teammate_join_times_limit>
+			<teammate_attr_type_error>{r;%d;%s;%d}的属性加成类型错误副本</teammate_attr_type_error>
+			<team_pass_wave>%s在守卫仙迹的战斗中已守卫%d波</team_pass_wave>
+			<team_pass_reward>恭喜获得守卫仙迹通关奖励</team_pass_reward>
+		</TeamTowerdefend>
+
+		<ZhuanzhiFB>
+			<teammate_can_not_enter>你的队友{r;%d;%s;%d}不能进入副本</teammate_can_not_enter>
+		</ZhuanzhiFB>
+
+		<ActivityWuXingGuaJi>
+			<kill_boss>{r;%d;%s;%d}的队伍成功击杀{wordsColor;ffd493;%s}，从身上搜出了极其珍贵的宝物！</kill_boss>
+			<boss_flush>{showpos;3} 突然天地变色，{wordsColor;ffff37;%s}出现了！请众仙友合力将其击杀！</boss_flush>
+			<reward_subject>补发奖励</reward_subject>
+			<reward_content>你在五行修炼活动有奖励未领取，现给你补发奖励！</reward_content>
+			<lucky_notice>恭喜%s获得本轮幸运奖励，下一轮幸运奖励会是你吗？</lucky_notice>
+			<lucky_reward_mail>
+					<subject>五行修炼幸运奖励</subject>
+					<content>恭喜！你在五行修炼活动中人品爆棚，获得幸运奖励！</content>
+			</lucky_reward_mail>
+		</ActivityWuXingGuaJi>
+
+		<YaoShouGuangChang>
+			<reward_notice>由于你不在线，妖兽广场奖励通过邮件补发到你！</reward_notice>
+		</YaoShouGuangChang>
+
+		<SuoYaoTa>
+			<reward_notice>由于你不在线，锁妖塔奖励通过邮件补发到你！</reward_notice>
+		</SuoYaoTa>
+
+		<GuildLuckyInfo>
+			<create_notice>{r;%d;%s;%d}祝福了{r;%d;%s;%d}，把{r;%d;%s;%d}的运势提升到了五星！</create_notice>
+		</GuildLuckyInfo>
+
+		<RoleChangeCamp>
+			<change_camp_notice>据江湖小道消息传闻，{r;%d;%s;%d}悄悄退出{camp;%d}，加入{camp;%d}。</change_camp_notice>
+		</RoleChangeCamp>
+
+		<card>
+			<uplevel_notice>{r;%d;%s;%d}费尽心思，终于把{card;%d;%d}卡牌升级到{card_color;%d}，战力大幅提升！</uplevel_notice>
+		</card>
+
+		<welcome_mail>
+			<content>欢迎来到《{gamename;}》！{newline;}世界有你更加精彩，每天登陆领取好礼啦！{newline;}{wordsColor;ffff37;【七天登陆】}带你开启魔幻传奇篇章！{newline;}{wordsColor;ffff37;【超级首充】}、{wordsColor;ffff37;【百倍返利】}等超值活动带你狂飙战力！</content>
+		</welcome_mail>
+		<Cardzu>
+			<cardzu_active>{r;%d;%s;%d}成功解锁{wordsColor;ffff37;【神域】}之{cardzu;%d}，令人羡慕！</cardzu_active>
+		</Cardzu>
+		<JingHuaHusong>
+			<jinghua_refresh_notice>新的{jinghua;%d}已刷新，大家前往采集{point;%s;%d;%d;%d;%d}</jinghua_refresh_notice>
+			<jinghua_gather>玩家{r;%d;%s;%d}在风水宝地{sceneid;%d}采集了大量的{wordsColor;ff3b3b;天地灵石}，功力大增，羡煞旁人！</jinghua_gather>
+			<jinghua_husong_timeout_subject>护送任务超时</jinghua_husong_timeout_subject>
+			<jinghua_husong_timeout_content>很遗憾本次护送任务已超时，你将获得部分奖励</jinghua_husong_timeout_content>
+		</JingHuaHusong>
+		<Mysteriousshop>
+			<mysteriousshop_refresh>神秘商人云游四海，携带大量宝物出现，大家快来抢购吧！{sceneid;%d}</mysteriousshop_refresh>
+		</Mysteriousshop>
+
+		<Mysteriousshopinmall>
+			<mysteriousshop_refresh_good_item>{r;%d;%s;%d}运气暴涨，在神秘商店中发现了珍贵的{i;%d}{openLink;91}</mysteriousshop_refresh_good_item>
+			<mysteriousshop_buy_good_item>{r;%d;%s;%d}从神秘商店中%d折购买了{i;%d}，满载而归{openLink;91}</mysteriousshop_buy_good_item>
+		</Mysteriousshopinmall>
+
+		<ShenZhuang>
+			<downlevel>{r;%d;%s;%d}和{r;%d;%s;%d}巅峰对决，不慎落败，掉落{i;%d} x %d</downlevel>
+			<jinjie>{r;%d;%s;%d}的{shenzhuang;%d;%d}神装进阶至%d阶，战力直线飙升，快来顶礼膜拜吧！{openLink;21}</jinjie>
+		</ShenZhuang>
+		<ShenzhouWeapon>
+			<gather_content>{r;%d;%s;%d}在{wordsColor;ffff37;远古遗迹}发现刻有神秘纹路的石头，传说可能鉴定出魂器{openLink;37}</gather_content>
+			<gather_top_class_stone>恭喜{r;%d;%s;%d}在{wordsColor;00ff00;远古遗迹}意外获得稀有{wordsColor;ffff37;紫金矿石}</gather_top_class_stone>
+			<gather_refresh_content>{visible_level;%d}神秘纹路的石头,在{wordsColor;ffff37;远古遗迹}刷新了{openLink;37}</gather_refresh_content>
+			<shenzhou_help_box_reward>你成功协助了好友共同开启魂器宝藏，共同分享宝藏奖励！</shenzhou_help_box_reward>
+			<active_shenzhou_weapon>{r;%d;%s;%d}成功激活{shenzhou_weapon;%d}，获得{shenzhou_skill;%d}技能，PK更胜一筹</active_shenzhou_weapon>
+			<weapon_skill_level_up>{r;%d;%s;%d}将{shenzhou_weapon;%d}提升至{wordsColor;00ff00;%d}级，{shenzhou_skill;%d}威力大幅提升</weapon_skill_level_up>
+			<weapon_identify_level_up>驾轻就熟！{r;%d;%s;%d}在魂器鉴定中鉴定等级到达了{identify_level;%d;%d}，令人惊叹不已！{openLink;47}</weapon_identify_level_up>
+			<weapon_lianhun_active>皇天不负有心人，{r;%d;%s;%d}成功激活{shenzhou_weapon;%d}，战力大幅提升!</weapon_lianhun_active>
+			<weapon_lianhun_level_up>{r;%d;%s;%d}凝聚魂力，成功将{shenzhou_weapon;%d}的{element_name;%d}提升至{wordsColor;00ff00;%d}级</weapon_lianhun_level_up>
+			<weapon_xilian>{r;%d;%s;%d}人品无敌，{wordsColor;ffff37;魂器炼魂}获得{wordsColor;#00ff00;%d}星属性，战力狂飙，突破天际！{openLink;113}</weapon_xilian>
+		</ShenzhouWeapon>
+
+		<TuHaoJin>
+			<tuhaojin_notice>{r;%d;%s;%d}激活了{wordsColor;ffff37;聊天土豪金}闪耀特效！</tuhaojin_notice>
+		</TuHaoJin>
+
+		<BigChatFace>
+			<bigchatface_notice>{r;%d;%s;%d}激活了{wordsColor;ffff37;聊天大表情}闪耀特效！</bigchatface_notice>
+		</BigChatFace>
+
+		<EquipSuit>
+			<equip_suit_shishi_active_content>恭喜{r;%d;%s;%d}成功激活{equipsuit_ss;%d}属性，战力暴涨!</equip_suit_shishi_active_content>
+			<equip_suit_chuanshuo_active_content>恭喜{r;%d;%s;%d}成功激活{equipsuit_cs;%d}属性，战力暴涨!</equip_suit_chuanshuo_active_content>
+		</EquipSuit>
+
+		<Baby>
+			<upgrade_mail>你的伴侣将孩子的学识进阶到了{wordsColor;#ffff37;%d}阶，彼此战力得到了提升！</upgrade_mail>
+			<uplevel_mail>你的伴侣将孩子的资质等级提升到了{wordsColor;#ffff37;%d}级，彼此战力得到了提升！</uplevel_mail>
+			<upgrade>百尺竿头，更进一步！{r;%d;%s;%d}的孩子学识达到了{chinese_num;%d}{wordsColor;ffff00;阶}！受到了大家的称赞！</upgrade>
+			<subject>宠物提升通知</subject>
+			<qifu_succ>{r;%d;%s;%d}和{r;%d;%s;%d}同床共枕结出爱的结晶，孵育出{wordsColor;ffff37;金宝宝}，快为他们送上祝福吧！</qifu_succ>
+			<sup_baby_create_succ>您的伴侣为您购买了超级宝宝,请注意查收</sup_baby_create_succ>
+		</Baby>
+
+		<Pet>
+			<pet_upgrade>灵光忽一闪，灵器又成长！{r;%d;%s;%d}将灵器成功进阶到{chinese_num;%d}{wordsColor;ffff00;阶}，战力直线飙升，快来围观吧！</pet_upgrade>
+			<rewardcontent>灵器在手，天下我有！{r;%d;%s;%d}幸运地抽到{i;%d}，让人羡慕不已。{openLink;55}</rewardcontent>
+			<activesuit>风云变色，乾坤震烁！仙友{r;%d;%s;%d}历经艰辛，集齐{pet_suit_seq;%d}，成功激活{pet_suit_seq;%d}组合效果！{openLink;55}</activesuit>
+		</Pet>
+
+		<molong_rewardcontent>这是您在绝版羽翼活动获得的奖励，请注意查收！</molong_rewardcontent>
+
+		<PastureSpirit>
+			<lucky_draw_content>恭喜{r;%d;%s;%d}在宠物寻宝中，抽中了{i;%d}，真是太幸运了！{openLink;59}</lucky_draw_content>
+		</PastureSpirit>
+
+		<MultiMount>
+			<upgrade>{r;%d;%s;%d}把他的{multimount;%d}进阶到{chinese_num;%d}阶！{openLink;60}</upgrade>
+		</MultiMount>
+
+		<PersonalizeWindow>
+			<bubble_rim_active_content>{r;%d;%s;%d}成功激活{bubble;%d}，从此聊天界面更加萌萌哒！</bubble_rim_active_content>
+			<avatar_rim_active_content>{r;%d;%s;%d}成功激活{avatar;%d}，从此聊天界面更加萌萌哒！</avatar_rim_active_content>
+		</PersonalizeWindow>
+
+		<magic_card>
+			<rewardcontent>恭喜{r;%d;%s;%d}福星高照，在魔卡抽奖中获得{magic_card;%d}！{openLink;61}</rewardcontent>
+		</magic_card>
+
+		<JingLing>
+			<jingling_halo_upgrade_notice>{r;%d;%s;%d}的仙宠光环进阶到{wordsColor;#ffff37;%d}阶，战力飙升!{openLink;62}</jingling_halo_upgrade_notice>
+			<jingling_fazhen_upgrade_notice>{r;%d;%s;%d}的仙宠法阵进阶到{wordsColor;#ffff37;%d}阶，战力飙升!{openLink;67}</jingling_fazhen_upgrade_notice>
+			<jingling_wuxing_notice1>醍醐灌顶，{r;%d;%s;%d}的座下仙宠{jingling;%d}悟性达到%d级，成长更上一层楼！{openLink;90}</jingling_wuxing_notice1>
+			<jingling_wuxing_notice2>历经重重磨炼，{r;%d;%s;%d}的仙宠{jingling;%d}突破仙宠界限，进化成{wuxing_title;%d}！{openLink;90}</jingling_wuxing_notice2>
+			<jingling_card>恭喜{r;%d;%s;%d}成功将仙宠图鉴总等级提升至%d级，仙宠称号焕然一新</jingling_card>
+			<jingling_refresh_purple>天降奇遇，{r;%d;%s;%d}在捕捉仙宠时发现了稀有仙宠的踪迹，速度前往捕捉。{openLink;107}</jingling_refresh_purple>
+			<cz_upgrade_notic>{r;%d;%s;%d}的仙宠成长进阶至{wordsColor;#ffff37;%d}阶，战力飙升！{openLink;115}</cz_upgrade_notic>
+			<wx_upgrade_notice>{r;%d;%s;%d}的仙宠悟性进阶至{wordsColor;#ffff37;%d}阶，战力飙升！{openLink;116}</wx_upgrade_notice>
+		</JingLing>
+
+		<zhuansheng>
+			<zhuansheng_levle_up_notice>惊闻一声天雷，{r;%d;%s;%d}神力逆天，霸气冲天，成功进阶到{wordsColor;ffff37;天神%d阶}!{openLink;68}</zhuansheng_levle_up_notice>
+			<zhuansheng_notice>电闪雷鸣，{r;%d;%s;%d}突破界限到达%d转，穿戴转生装备，将更显王者气概！</zhuansheng_notice>
+		</zhuansheng>
+
+		<FriendGift>
+			<friend_gift_shou_content>你的好友{r;%d;%s;%d}向你赠送了一份礼物，请查收。</friend_gift_shou_content>
+			<friend_gift_chat_content>千里送礼包，礼轻情意重，送你一个好友礼包，打开看看哟</friend_gift_chat_content>
+			<friend_song_hua_chat_content>今天心情不错，送你一朵玫瑰花！</friend_song_hua_chat_content>
+			<friend_song_hua_content>你的好友很喜欢你的玫瑰花，给你送了一个小礼物，请查收。</friend_song_hua_content>
+			<friend_heli_songhua_content>你给{r;%d;%s;%d}真诚地送上一束鲜花，希望他能沐浴花香，经验+{wordsColor;#00ff00;%d}</friend_heli_songhua_content>
+			<friend_heli_egg_content>你对{r;%d;%s;%d}羡慕嫉妒恨，甩出一颗鸡蛋以示回应，经验+{wordsColor;#00ff00;%d}</friend_heli_egg_content>
+		</FriendGift>
+
+		<Shuijing>
+			<big_shuijing_refresh>{wordsColor;33e45d;%d秒}{wordsColor;f08229;后刷新至尊水晶}</big_shuijing_refresh>
+			<big_shuijing_already_refresh>{wordsColor;ffff00;至尊水晶}已经刷新！采集可获得丰厚的多种奖励！</big_shuijing_already_refresh>
+			<big_shuijing_gather>可喜可贺！恭喜{r;%d;%s;%d}采集到了{wordsColor;ffff00;至尊水晶}，收获丰厚回报！</big_shuijing_gather>
+			<gather_type_shuijing>恭喜{r;%d;%s;%d}采集到了大水晶，战力又能大幅提升了！</gather_type_shuijing>
+			<finish_shuijing_task>{r;%d;%s;%d}完成了水晶任务，获得丰厚奖励</finish_shuijing_task>
+		</Shuijing>
+
+		<team>
+			<team_create_notice>{showpos;2}诚邀各位大侠加入我的队伍，齐心协力，共创辉煌。{team;加入队伍;%d}</team_create_notice>
+		</team>
+
+		<daily_fb>
+			<dailyfb_cant_enter_fb>{r;%d;%s;%d}不能进入副本</dailyfb_cant_enter_fb>
+		</daily_fb>
+
+		<team_equip_fb>
+			<team_equip_fb_notice>{r;%d;%s;%d}不能进入副本</team_equip_fb_notice>
+		</team_equip_fb>
+
+		<pata_fb>
+			<pata_fb_pass_layer>{r;%d;%s;%d}一路过关斩将，轻松击败%d层爬塔BOSS，单枪匹马，一骑当千！{openLink;75}</pata_fb_pass_layer>
+		</pata_fb>
+
+
+		<magical_precious>
+			<finish_chapter>恭喜{r;%d;%s;%d}完成嘉年华目标，获得伙伴激活卡、炫酷形象 ，彰显强者风范。{openLink;85}</finish_chapter>
+		</magical_precious>
+
+		<chongjihaoli>冲级达人！{r;%d;%s;%d}先人一步，飞速到达200级，领取了丰厚的冲级礼包。</chongjihaoli>
+
+		<active_degree>活跃达人！{r;%d;%s;%d}自强不息，今天活跃度达到%d，收获海量的炫酷聊天卡片！</active_degree>
+
+		<be_killed>
+			<be_killed_by_role_in_static_scene>实力压制！{r;%d;%s;%d}勇猛威武，击败了{r;%d;%s;%d}，以强者姿态傲立于天下。</be_killed_by_role_in_static_scene>
+			<be_killed_in_boss_scene>战力鼎盛！{r;%d;%s;%d}强势击杀了{r;%d;%s;%d}，霸主气息扑面而来！</be_killed_in_boss_scene>
+		</be_killed>
+
+		<friend_exp_bottle>
+			<search_friend>{r;%d;%s;%d}向全世界发出征集好友信息，寻找知心朋友{openLink;92;%d}</search_friend>
+		</friend_exp_bottle>
+
+		<command_speaker>
+			<create_command>{r;%d;%s;%d}发送了口令喇叭，发送口令可以抢红包，口令是：%s</create_command>
+		</command_speaker>
+
+		<convertshop>
+			<guild_notice>{r;%d;%s;%d}成功兑换道具{i;%d}{openLink;102;%d}</guild_notice>
+			<world_notice>{r;%d;%s;%d}成功兑换绝版物品{i;%d}，战力暴增{openLink;102;%d}</world_notice>
+			<red_equip_convert_succ_notice>{r;%d;%s;%d}成功兑换三星红装{eq;%d;%s}，战力暴增!{openLink;135}</red_equip_convert_succ_notice>
+		</convertshop>
+
+		<shenshou>
+			<compose_content>恭喜{r;%d;%s;%d}成功合成{wordsColor;ffff00;3星}{shenshou_compose_id;%d}，令人羡慕不已！</compose_content>
+			<huanling>{r;%d;%s;%d}在{wordsColor;ffff00;唤魔}中抽到{i;%d}，魔神战力疯狂提升，风云变色{openLink;108}</huanling>
+		</shenshou>
+
+		<circulation_chongzhi_not_ra_reward_content>亲爱的玩家，你在{wordsColor;ffff00;送装备}的奖励未领取，现在给你邮件补发。</circulation_chongzhi_not_ra_reward_content>
+		<Shenqi>
+			<special_image_active_content>恭喜{r;%d;%s;%d}激活形象{shenqi_type;%d;%d}，神器护体，威震宇内!</special_image_active_content>
+		</Shenqi>
+
+		<greate_soldier>
+			<draw_content>{r;%d;%s;%d}在名将请酒中，邀请到了{i;%d} ，征服天下指日可待！</draw_content>
+			<greate_soldier_active>将魂不灭，{r;%d;%s;%d}激活了名将{wordsColor;FFFF00;%s}，国士无双，所向披靡。</greate_soldier_active>
+		</greate_soldier>
+		<Guild>
+			<GuildTianCiTongBiCloseNotice>{wordsColor;#ffff37;【%s】}仙盟圆满结束了摇钱树，以{r;%d;%s;%d}为首的群雄们豪取了大量魔晶、绑元，真是群英荟萃啊！</GuildTianCiTongBiCloseNotice>
+			<GuildTowerDefendRewardSubject>仙盟守护奖励</GuildTowerDefendRewardSubject>
+			<GuildTowerDefendRewardContent>消灭%d波，获得{i;%d}一份！</GuildTowerDefendRewardContent>
+			<GuildTowerDefendCloseNotice>{wordsColor;#ffff37;【%s】}仙盟的群雄们在{wordsColor;#ffff00;仙盟守护}中力压{wordsColor;#ffff00;%d波}魔怪，豪取了大量{wordsColor;#ffff00;龙魂和珍宝}，真是群英荟萃啊！</GuildTowerDefendCloseNotice>
+			<GuildTowerDefendRewardSubject>仙盟守护奖励</GuildTowerDefendRewardSubject>
+			<GuildTowerDefendRewardContent>消灭%d波，获得{i;%d}一份！</GuildTowerDefendRewardContent>
+			<GuildTianCiTongBiNotice>天道酬勤！{wordsColor;#ffff37;【%s】}仙盟开启了{wordsColor;#ffff37;【摇钱树】}活动,参与可获得海量{wordsColor;#ffff37;魔晶、绑元}奖励！</GuildTianCiTongBiNotice>
+		</Guild>
+		<tianshenhuti>
+			<combine_notice>雷霆霹雳，风云滚滚，{r;%d;%s;%d}成功合成了{tianshenhuti_equip;%d}，战斗力直线飙升，来顶礼膜拜吧！{openLink;126}</combine_notice>
+		</tianshenhuti>
+
+		<weekend_boss>
+			<weekend_score_boss_rank_reward>恭喜在无双领主排行榜奖励中获得%d积分，请领取排行榜的奖励。</weekend_score_boss_rank_reward>
+		</weekend_boss>
+
+		<LittlePet>
+			<choujiang_broadcast_content>号外号外！{r;%d;%s;%d}在宠物商店中人品爆发，抽中萌萌哒的{i;%d}，迷倒众生！</choujiang_broadcast_content>
+			<top_rank_get_title_content>恭喜你昨日获得小宠物战力排行榜第一名，获得小宠物称号：{title;%d}！</top_rank_get_title_content>
+		</LittlePet>
+
+		<RedEquipCollect>
+			<red_equip_collect_notice_content>恭喜{r;%d;%s;%d}，历尽千辛终于集齐{red_equip_name;%d}，激活强力套装属性！</red_equip_collect_notice_content>
+			<red_equip_collect_act_reward_mail_content>您在红装收集活动中有奖励未领取，特此补发!</red_equip_collect_act_reward_mail_content>
+			<red_equip_collect_fetch_title_notice_content>红光闪耀！{r;%d;%s;%d}成功集齐{red_equip_name;%d}，获得强力称号{title;%d}，众人羡慕不已！</red_equip_collect_fetch_title_notice_content>
+		</RedEquipCollect>
+
+		<OrangeEquipCollect>
+			<orange_equip_collect_notice_content>>恭喜{r;%d;%s;%d}，历尽千辛终于集齐{orange_equip_name;%d}，激活强力套装属性！</orange_equip_collect_notice_content>
+		</OrangeEquipCollect>
+		
+		<jinjiesys>
+			<reward_active>{r;%d;%s;%d}成功激活{wordsColor;ffff00;超级}{jinjie;%d}，{jinjie;%d}进阶属性暴涨%d%%。神武如我，征伐如风，劫掠如火！</reward_active>
+			<reward_mail_content>恭喜您在{wordsColor;ffff00;超级}{jinjie;%d}活动中完成小目标，这是您未领取的奖励，请注意查收！</reward_mail_content>
+		</jinjiesys>
+
+	</GameWorld>
+	<Cross>
+		<cross_xiuluo_tower>
+			<xiuluo_tower_reward_content>恭喜你在跨服修罗塔活动中大放光彩，勇往直前达到第{wordsColor;ffff00;%d}层。</xiuluo_tower_reward_content>
+			<xiuluo_tower_rank_reward_content>从万敌之中杀出一条血路，斩获第{wordsColor;ffff00;%d}名！这是给予的奖励，下次再接再厉！</xiuluo_tower_rank_reward_content>
+			<xiuluo_tower_up_layer_notice>恭喜{r;%d;%s;%d}登上{wordsColor;ffff37; 修罗塔第%d层 }，获得额外奖励，一时名声大震！</xiuluo_tower_up_layer_notice>
+			<xiuluo_tower_finish_notice>恭喜{r;%d;%s;%d}登上{wordsColor;ffff37; 修罗塔第%d层 }，成功通关修罗塔，获得大量奖励！</xiuluo_tower_finish_notice>
+			<xiuluo_tower_get_buff>恭喜 %d服 玩家{r;%d;%s;%d}获得宝藏！</xiuluo_tower_get_buff>
+			<xiuluo_tower_rap_buff>恭喜 {wordsColor;ffff00;%d}服 玩家{r;%d;%s;%d}成功从 {wordsColor;ffff00;%d}服 玩家{r;%d;%s;%d}手中抢走宝藏！</xiuluo_tower_rap_buff>
+			<xiuluo_tower_get_reward>{r;%d;%s;%d}{wordsColor;b7d3f9;成功采集}{wordsColor;f08229;黄金宝箱}{wordsColor;b7d3f9;，获得巨额奖励}</xiuluo_tower_get_reward>
+			<xiuluo_tower_reward_subject>修罗塔宝藏奖励</xiuluo_tower_reward_subject>
+			<xiuluo_tower_first_reward_subject>修罗塔首通奖励</xiuluo_tower_first_reward_subject>
+			<xiuluo_tower_kill_boss>{r;%d;%s;%d}{wordsColor;b7d3f9;成功击杀}{monster;%d}{wordsColor;b7d3f9;，获得巨额奖励}</xiuluo_tower_kill_boss>
+			<xiuluo_tower_boss_refresh>{wordsColor;33e45d;%dS}{wordsColor;b7d3f9;后刷新}{monster;%d}</xiuluo_tower_boss_refresh>
+			<xiuluo_tower_boss_already_refresh>{monster;%d}{wordsColor;b7d3f9;已刷新}</xiuluo_tower_boss_already_refresh>
+			<xiuluo_tower_gold_box_reward_mail_content>亲爱的玩家，在跨服修罗塔采集获得{i;%d}，由于你背包空间不足，特此邮件补发！</xiuluo_tower_gold_box_reward_mail_content>
+		</cross_xiuluo_tower>
+		<cross_1v1>
+			<dur_kill_notice>{r;%d;%s;%d}过五关斩六将，一气之下连夺{wordsColor;#ffff37;%d连胜}！</dur_kill_notice>
+			<end_dur_kill_notice>{r;%d;%s;%d}横刀立马，终结了{r;%d;%s;%d}的{wordsColor;#ffff37;%d连胜}！</end_dur_kill_notice>
+			<xiazhu_reward_subject>跨服下注达成奖励</xiazhu_reward_subject>
+			<xiazhu_reward_content>恭喜你在本次跨服战中达成%d连胜，获得丰厚奖励，请查收</xiazhu_reward_content>
+			<activity_close_notice>今日巅峰竞技已结束，恭喜{wordsColor;#ffff37;%s}以绝对优势荣登今日{wordsColor;#ffff37;跨服名人榜}！傲视天下！</activity_close_notice>
+			<join_reward_subject>王者竞技参与奖</join_reward_subject>
+			<join_reward_content>这是你在巅峰竞技的结算奖励，请查收！</join_reward_content>
+			<week_score_reward_subject>巅峰竞技每周荣耀奖励，请查收！</week_score_reward_subject>
+			<week_score_reward_content>恭喜你在巅峰竞技中获得%d积分，特此奖励%d荣耀，祝你游戏愉快！</week_score_reward_content>
+			<week_rank_reward_content>恭喜你在巅峰竞技中排名第%d，获得以下奖励！</week_rank_reward_content>
+		</cross_1v1>
+		<cross_multiuser_challenge>
+			<MultiuserChallengeScoreRankRewardSubject>3V3积分排行奖励</MultiuserChallengeScoreRankRewardSubject>
+			<MultiuserChallengeScoreRankRewardContent>亲爱的玩家，截止到本周日24:00，你的跨服3V3评分在全服排名第%d名，获得%d点跨服荣誉奖励！</MultiuserChallengeScoreRankRewardContent>
+			<activity_open_notice>{wordsColor;#ffff37;群仙汇聚，荣耀之战！跨服3V3正式开启！}</activity_open_notice>
+			<activity_close_notice>{wordsColor;#ffff37;今日跨服3V3已结束!请诸仙友下次来战！}</activity_close_notice>
+			<day_reward_mail_content>你今日完成5次跨服3V3比赛，获得奖励{wordsColor;#ffff37;%d}跨服荣誉</day_reward_mail_content>
+		</cross_multiuser_challenge>
+		<cross_rank>
+			<week_reward>恭喜你在{cross_rank;%d}中排名{wordsColor;ffff00;%d}, 特发{i;%d}表示奖励！时装武器奖励有效期至下周日，请尽快使用！</week_reward>
+		</cross_rank>
+		g_rand_activity_fanfan_reward_item_content<cross_tuanzhan>
+			<occupy_pilla_content>{cross_tuanzhan_side;%d}{r;%d;%s;%d}以一己之力，夺得通天柱，该方阵营士气大振</occupy_pilla_content>
+			<reward_winner_content>恭喜你所在阵营取得此次神界危机的胜利，根据你在战场中的表现，特此发此奖以资鼓励，且获得胜利方额外荣誉奖励</reward_winner_content>
+			<reward_rank_winner_content>恭喜你所在阵营取得此次神界危机的胜利，且在此次胜利之战中名列第%d，除荣誉之外，特发额外的前十奖励以资鼓励</reward_rank_winner_content>
+			<reward_loser_content>感谢你参与此次的神界危机，你所在的阵营未能取得胜利。根据你在战场中的表现，特此发放此奖励</reward_loser_content>
+			<kill_num_content>十步杀一人，千里不留行，{r;%d;%s;%d}修为逆天，在战场中完成了%d连杀</kill_num_content>
+		</cross_tuanzhan>
+
+		<cross_boss>
+			<refresh_boss>忽电闪雷鸣，风云变色！荒兽洞穴出现了BOSS，各位仙友快去降服，维护天下和平。</refresh_boss>
+		</cross_boss>
+
+		<cross_fishing>
+        	<cross_fishing_get_treasure>{r;%d;%s;%d}运气逆天，钓到一个年代久远的宝箱！</cross_fishing_get_treasure>
+        	<cross_fishing_be_robbed>{r;%d;%s;%d}被强盗抢走了{cross_fish;%d}X%d，真让我替你感到心碎！</cross_fishing_be_robbed>
+        	<cross_fishing_get_fish>{r;%d;%s;%d}钓术真是太棒了，居然让他钓到了{cross_fish;%d}X%d！</cross_fishing_get_fish>
+        	<cross_fishing_activity_notice_content>本次{activity;%d}即将结束,请尽快前往鱼篓兑换奖励!</cross_fishing_activity_notice_content>
+        	<cross_fishing_treasure_reward_content>这是您在{activity;%d}中获得的宝箱奖励，由于您背包不足现邮件发放，请查收!</cross_fishing_treasure_reward_content>
+			<cross_fishing_score_reward_mail_content>恭喜您在{activity;%d}中积分达到{wordsColor;FFFF00;%d}，特此发放奖励，请查收!</cross_fishing_score_reward_mail_content>
+			<cross_fishing_score_item_reward_mail_content>亲爱的玩家，您在{activity;%d}活动中的积分达到%d，奖励未领取，特此补发，请注意查收！</cross_fishing_score_item_reward_mail_content>
+			<cross_fishing_end_notice>还有%d分钟活动就要结束了，记得去鱼篓兑换奖励哦！</cross_fishing_end_notice>
+		</cross_fishing>
+
+		<cross_team_fb>
+			<find_mate_notice>{r;%d;%s;%d}正在寻找一起挑战[{cross_team_fb;%d}]的队友，要求战力{wordsColor;1eff00;[%d]}！{openLink;65;%d;%d}</find_mate_notice>
+			<find_mate_not_capa_notice>{r;%d;%s;%d}正在寻找一起挑战[{cross_team_fb;%d}]的队友！{openLink;65;%d;%d}</find_mate_not_capa_notice>
+		</cross_team_fb>
+
+		<cross_guild_battle>
+		  <own_flag_succ>{wordsColor;#F0F172;%d}服-{wordsColor;#F0F172;%s}仙盟浴血奋战，成功占领{sceneid;%d}的{monster;%d}！</own_flag_succ>
+	      <own_city_succ>英勇无比，{wordsColor;#F0F172;%d}服-{wordsColor;#F0F172;%s}仙盟强势出击，成功占领{sceneid;%d}！</own_city_succ>
+	      <on_attack_warning>{wordsColor;ff0000;仙盟占领的}{monster;%d}{wordsColor;ff0000;正在受到攻击，请及时前往守卫！}</on_attack_warning>
+		  <on_flag_hp_warning>{wordsColor;ff0000;旗帜血量剩余%d%%，请及时前往守卫！}</on_flag_hp_warning>
+		</cross_guild_battle>
+
+		<cross_rand_activity>
+			<chongzhi_rank_join_reward>恭喜你所在的服在{activity;%d}中获得排行榜第{wordsColor;#ffff37;%d}名，你充值额度达到参与奖要求，特此发放参与奖</chongzhi_rank_join_reward>
+			<chongzhi_rank_mvp_reward>恭喜你所在的服在{activity;%d}中获得排行榜第{wordsColor;#ffff37;%d}名，你是这个区充值最高的土豪，特发此奖励</chongzhi_rank_mvp_reward>
+			<cloud_purchase_return_gold>你在{activity;%d}活动中参与的购买{i;%d}未达成开奖条件，这是返还给你的元宝，请及时领取。</cloud_purchase_return_gold>
+			<cloud_purchase_reward_score>很抱歉你在{activity;%d}活动中没有抽中珍稀道具，这是返还给你的元宝，请及时领取。</cloud_purchase_reward_score>
+			<cloud_purchase_get_reward>恭喜！这是你在{activity;%d}活动中抽中的奖励{i;%d}，可喜可贺！</cloud_purchase_get_reward>
+			<cloud_purchase_reward_notic>恭喜{wordsColor;#ffff37;%s_s%d}在{activity;%d}活动中夺得{i;%d}!</cloud_purchase_reward_notic>
+			<cloud_purchase_act_close>亲爱的玩家，{activity;%d}活动已结束，您剩余的抢购券%d张，返还元宝%d,请注意查收!</cloud_purchase_act_close>
+		</cross_rand_activity>
+		
+		<cross_mining>
+        	<cross_mining_item_reward_content>您在跨服挖矿中获得了大量矿石，现通过邮件发放给您！</cross_mining_item_reward_content>
+        	<cross_mining_score_item_reward_content>亲爱的玩家，您在{activity;%d}中有奖励未领取，特此对您发放奖励。</cross_mining_score_item_reward_content>
+        	<cross_mining_combos_content>{r;%d;%s;%d}技艺高超，连击达到{wordsColor;ff0000;%d连击}，获得%d积分积分奖励!</cross_mining_combos_content>
+        	<cross_mining_score_reward_mail_content>亲爱的玩家，您在{activity;%d}活动中挖矿积分高达%d，特此对您发放奖励，请注意查收！</cross_mining_score_reward_mail_content>
+        	<cross_mining_reward_item_content>恭喜{r;%d;%s;%d}在矿洞中挖到了无名宝藏，获得{i;%d}X%d</cross_mining_reward_item_content>
+        	<cross_mining_create_monster_content>天呐噜，{r;%d;%s;%d}把矿洞挖塌了，出现一只{monster;%d}，快去消灭吧！</cross_mining_create_monster_content>
+        	<cross_mining_be_stolen_content>{r;%d;%s;%d}被强盗打劫{cross_mineral;%d;%d}，真让我替你感到心碎。</cross_mining_be_stolen_content>
+        	<cross_mining_double_reward_content>{r;%d;%s;%d}运气真不错，额外奖励%d挖矿次数。</cross_mining_double_reward_content>
+			<cross_mining_end_notice>还有%d分钟活动就要结束了，记得去矿包兑换奖励哦！</cross_mining_end_notice>
+        </cross_mining>
+
+        <cross_shuijing>
+        	<bigshuijing_before_refresh_notice>{wordsColor;33e45d;%d秒}{wordsColor;f08229;后刷新人皇巨像}</bigshuijing_before_refresh_notice>
+        	<shuijing_gather_notice_content>可喜可贺！恭喜{r;%d;%s;%d}得到{gather;%d}的赐福，获得丰厚奖励！</shuijing_gather_notice_content>
+        </cross_shuijing>
+        
+	</Cross>
+</GameString>

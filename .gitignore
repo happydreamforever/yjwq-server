@@ -1,0 +1,12 @@
+# Build products
+src/linuxproject/
+src/*/EXE*
+*.gch
+*.o
+*.start
+
+# Leak binaries excluded from source repo
+server_release/
+
+# OS junk
+.DS_Store

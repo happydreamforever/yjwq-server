@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+	<plat_name>37w</plat_name>
+	<config_type>0</config_type>
+	<rand_act_zhuanfu_type>1</rand_act_zhuanfu_type>
+	<is_check_server_id>0</is_check_server_id>
+	<allow_server_id_list>
+		<server_id>2046</server_id>
+	</allow_server_id_list>
+	<open_cross>1</open_cross>
+	<is_hidden_server>1</is_hidden_server>
+</config>
+

@@ -1,0 +1,1 @@
+ALTER TABLE `role_attr_detail2` MODIFY COLUMN `xiannv_data` varbinary(2048) NOT NULL DEFAULT '' AFTER `maze_data`;

@@ -1,0 +1,5 @@
+# 清空竞技场全局数据
+UPDATE worldstatus SET challenge_field_data = '';
+
+# 清空竞技场个人数据
+DELETE FROM challengeruser;

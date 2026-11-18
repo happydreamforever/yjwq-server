@@ -1,0 +1,9 @@
+#2017-11-15
+#扩展公会宝箱
+ALTER TABLE `offlineregister`
+	CHANGE COLUMN `guild_box_info` `guild_box_info` VARBINARY(512) NOT NULL DEFAULT '' AFTER `qingyuan_bless_days`;
+
+#2017-11-15
+#扩展一折抢购
+ALTER TABLE `role_attr_detail3`
+	CHANGE COLUMN `discount_buy_data` `discount_buy_data` VARBINARY(768) NOT NULL DEFAULT '' AFTER `role_id`;

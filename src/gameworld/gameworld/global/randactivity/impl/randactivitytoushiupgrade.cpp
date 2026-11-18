@@ -1,0 +1,12 @@
+#include "randactivitytoushiupgrade.hpp"
+
+RandActivityTouShiUpgrade::RandActivityTouShiUpgrade(RandActivityManager *rand_activity_manager) : RandActivity(rand_activity_manager, RAND_ACTIVITY_TYPE_TOUSHI_UPGRADE)
+{
+
+}
+
+RandActivityTouShiUpgrade::~RandActivityTouShiUpgrade()
+{
+
+}
+

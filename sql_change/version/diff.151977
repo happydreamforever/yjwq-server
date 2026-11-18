@@ -1,0 +1,3 @@
+#2018-06-26
+#升星助力
+ALTER TABLE `role_attr_detail6` ADD COLUMN `shengxingzhuli`  varbinary(32) NOT NULL DEFAULT '' AFTER `couple_mount_data`;

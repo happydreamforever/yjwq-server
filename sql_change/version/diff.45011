@@ -1,0 +1,2 @@
+ALTER TABLE `role_attr_detail4`
+	DROP COLUMN `molongzhange_data`;
